@@ -643,7 +643,8 @@ ul.fancy-list li::before{
   top:.35rem;
 }
 
-/* HORIZONTAL CARDS — catalog only */
+/* HORIZONTAL CARDS — hair + catalog */
+#hair .product-card,
 #catalog .product-card{
   display:flex;
   flex-direction:row;
@@ -651,7 +652,9 @@ ul.fancy-list li::before{
   padding:0;
   overflow:hidden;
 }
+#hair .product-card::after,
 #catalog .product-card::after{display:none}
+#hair .pc-left,
 #catalog .pc-left{
   width:230px;
   flex-shrink:0;
@@ -662,6 +665,7 @@ ul.fancy-list li::before{
   flex-direction:column;
   gap:.6rem;
 }
+#hair .pc-right,
 #catalog .pc-right{
   flex:1;
   min-width:0;
@@ -670,13 +674,19 @@ ul.fancy-list li::before{
   flex-direction:column;
   gap:.7rem;
 }
+#hair .product-name,
 #catalog .product-name{font-size:.95rem}
+#hair .product-meta,
 #catalog .product-meta{margin:0}
+#hair .product-details,
 #catalog .product-details{gap:.55rem}
+#hair .shop-links,
 #catalog .shop-links{margin-top:auto;padding-top:.5rem}
 
 @media(max-width:640px){
+  #hair .product-card,
   #catalog .product-card{flex-direction:column}
+  #hair .pc-left,
   #catalog .pc-left{width:100%;border-right:none;border-bottom:1px solid var(--bdr2)}
 }
 </style>
@@ -776,16 +786,14 @@ ul.fancy-list li::before{
 
   <div class="divider"></div>
   <h3 class="gold-label">Your Hair Products</h3>
-  <div class="grid-2">
 
-    <div class="product-card">
-      <div class="product-header">
-        <div class="product-name">Emeron Nutritive Shampoo Anti Ketombe <br><span style="color:var(--txt2);font-size:.85em">(BT21 Edition)</span></div>
-        <span class="product-badge">Shampoo</span>
-      </div>
-      <div class="product-meta">
-        <span class="tag">Anti-Dandruff</span><span class="tag">Nourishing</span><span class="tag">All Hair Types</span>
-      </div>
+  <div class="product-card">
+    <div class="pc-left">
+      <div class="product-name">Emeron Nutritive Shampoo Anti Ketombe <span style="color:var(--txt2);font-size:.85em">(BT21 Edition)</span></div>
+      <span class="product-badge">Shampoo</span>
+      <div class="product-meta"><span class="tag">Anti-Dandruff</span><span class="tag">Nourishing</span><span class="tag">All Hair Types</span></div>
+    </div>
+    <div class="pc-right">
       <div class="product-details">
         <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Controls dandruff, nourishes scalp & strands, leaves hair fragrant and clean without stripping moisture</span></div>
         <div class="detail-row"><span class="detail-icon">🧪</span><span class="detail-label">Key Ingredients</span><span class="detail-text">Zinc Pyrithione (anti-fungal / anti-dandruff), nutritive vitamins, mild surfactants</span></div>
@@ -797,19 +805,19 @@ ul.fancy-list li::before{
         <a href="https://shopee.co.id/search?keyword=emeron+nutritive+shampoo+anti+ketombe+bt21" target="_blank" class="shop-btn shopee">🛒 Shopee</a>
       </div>
     </div>
+  </div>
 
-    <div class="product-card">
-      <div class="product-header">
-        <div class="product-name">Pantene Pro-Vitamin Conditioner</div>
-        <span class="product-badge">Conditioner</span>
-      </div>
-      <div class="product-meta">
-        <span class="tag">Strengthening</span><span class="tag">Detangling</span><span class="tag">Shine-Boosting</span>
-      </div>
+  <div class="product-card">
+    <div class="pc-left">
+      <div class="product-name">Pantene Pro-Vitamin Conditioner</div>
+      <span class="product-badge">Conditioner</span>
+      <div class="product-meta"><span class="tag">Strengthening</span><span class="tag">Detangling</span><span class="tag">Shine-Boosting</span></div>
+    </div>
+    <div class="pc-right">
       <div class="product-details">
         <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Reduces breakage up to 98%, deeply nourishes, detangles, adds luminous shine, and leaves hair soft and manageable</span></div>
         <div class="detail-row"><span class="detail-icon">🧪</span><span class="detail-label">Key Ingredients</span><span class="detail-text">Pro-Vitamin B5 (Panthenol) — penetrates the hair shaft to plump and strengthen from within</span></div>
-        <div class="detail-row"><span class="detail-icon">⚠️</span><span class="detail-label">Application</span><span class="detail-text">Roots to mid-length only. Never on scalp to avoid greasiness. Rinse with cool water for best shine.</span></div>
+        <div class="detail-row"><span class="detail-icon">⚠️</span><span class="detail-label">Application</span><span class="detail-text">Mid-lengths to ends only. Never on scalp to avoid greasiness. Rinse with cool water for best shine.</span></div>
         <div class="detail-row"><span class="detail-icon">💡</span><span class="detail-label">Pro Tip</span><span class="detail-text">Use a wide-tooth comb to distribute through strands during the 2–3 min wait time</span></div>
       </div>
       <div class="shop-links">
@@ -817,15 +825,15 @@ ul.fancy-list li::before{
         <a href="https://shopee.co.id/search?keyword=pantene+pro+vitamin+conditioner" target="_blank" class="shop-btn shopee">🛒 Shopee</a>
       </div>
     </div>
+  </div>
 
-    <div class="product-card">
-      <div class="product-header">
-        <div class="product-name">Emeron Hair Vitamin Soft & Smooth <span style="color:var(--mag3);">(🩷 Pink)</span></div>
-        <span class="product-badge purp">Leave-In</span>
-      </div>
-      <div class="product-meta">
-        <span class="tag">Leave-In</span><span class="tag">Anti-Frizz</span><span class="tag">Softening</span>
-      </div>
+  <div class="product-card">
+    <div class="pc-left">
+      <div class="product-name">Emeron Hair Vitamin Soft &amp; Smooth <span style="color:var(--mag3);">🩷 Pink</span></div>
+      <span class="product-badge purp">Leave-In</span>
+      <div class="product-meta"><span class="tag">Leave-In</span><span class="tag">Anti-Frizz</span><span class="tag">Softening</span></div>
+    </div>
+    <div class="pc-right">
       <div class="product-details">
         <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Smooths frizz, softens strands, adds a protective layer to hair cuticles, makes hair silky and easy to manage</span></div>
         <div class="detail-row"><span class="detail-icon">🧪</span><span class="detail-label">Key Ingredients</span><span class="detail-text">Hair vitamins, conditioning agents, light silicones for smoothing and shine</span></div>
@@ -837,15 +845,15 @@ ul.fancy-list li::before{
         <a href="https://shopee.co.id/search?keyword=emeron+hair+vitamin+soft+smooth+pink" target="_blank" class="shop-btn shopee">🛒 Shopee</a>
       </div>
     </div>
+  </div>
 
-    <div class="product-card">
-      <div class="product-header">
-        <div class="product-name">TSUBAKI Premium Ex Repair Mask</div>
-        <span class="product-badge gold">Mask</span>
-      </div>
-      <div class="product-meta">
-        <span class="tag">Deep Repair</span><span class="tag">Japanese Formula</span><span class="tag">Weekly</span><span class="tag">Camellia Oil</span>
-      </div>
+  <div class="product-card">
+    <div class="pc-left">
+      <div class="product-name">TSUBAKI Premium Ex Repair Mask</div>
+      <span class="product-badge gold">Mask</span>
+      <div class="product-meta"><span class="tag">Deep Repair</span><span class="tag">Japanese Formula</span><span class="tag">Weekly</span><span class="tag">Camellia Oil</span></div>
+    </div>
+    <div class="pc-right">
       <div class="product-details">
         <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Intensely repairs damage, restores elasticity, adds mirror-like shine, reduces split ends, and deeply moisturizes each strand</span></div>
         <div class="detail-row"><span class="detail-icon">🧪</span><span class="detail-label">Key Ingredients</span><span class="detail-text">Tsubaki (Camellia) Oil — rich in Oleic acid which mimics hair's natural lipids and penetrates the cortex; Japanese botanical extracts</span></div>
@@ -857,15 +865,15 @@ ul.fancy-list li::before{
         <a href="https://shopee.co.id/search?keyword=tsubaki+premium+ex+repair+mask" target="_blank" class="shop-btn shopee">🛒 Shopee</a>
       </div>
     </div>
+  </div>
 
-    <div class="product-card">
-      <div class="product-header">
-        <div class="product-name">TRESemmé Keratin Smooth Shine Serum</div>
-        <span class="product-badge">Finishing</span>
-      </div>
-      <div class="product-meta">
-        <span class="tag">Keratin</span><span class="tag">Heat Protection</span><span class="tag">Anti-Frizz</span><span class="tag">Shine</span>
-      </div>
+  <div class="product-card">
+    <div class="pc-left">
+      <div class="product-name">TRESemmé Keratin Smooth Shine Serum</div>
+      <span class="product-badge">Finishing</span>
+      <div class="product-meta"><span class="tag">Keratin</span><span class="tag">Heat Protection</span><span class="tag">Anti-Frizz</span><span class="tag">Shine</span></div>
+    </div>
+    <div class="pc-right">
       <div class="product-details">
         <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Smooths frizz for up to 72h, imparts glossy shine, provides heat protection during blow-drying or styling, strengthens hair surface</span></div>
         <div class="detail-row"><span class="detail-icon">🧪</span><span class="detail-label">Key Ingredients</span><span class="detail-text">Keratin — fills gaps in damaged cuticles; silicones coat and smooth the hair shaft surface</span></div>
@@ -1364,20 +1372,26 @@ ul.fancy-list li::before{
     </div>
     <div class="product-details">
       <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Full coverage, glass-skin satin finish, skin-adhering formula that doesn't transfer, long-wearing, buildable</span></div>
-      <div class="detail-row"><span class="detail-icon">👗</span><span class="detail-label">Your Shade</span><span class="detail-text"><strong style="color:var(--gold2)">★ 17C Porcelain</strong> — the coolest, fairest shade in the range. C = Cool undertone (pink/neutral cool).</span></div>
+      <div class="detail-row"><span class="detail-icon">👗</span><span class="detail-label">Your Shade</span><span class="detail-text"><strong style="color:var(--gold2)">★ 17C Porcelain</strong> — Fairest cool-undertone shade. C = cool (pink/neutral cool).</span></div>
     </div>
     <div class="gold-label" style="margin-top:.8rem;margin-bottom:.4rem">Available Shades</div>
     <div class="shade-grid">
-      <div class="shade"><div class="shade-dot" style="background:#f5ede8"></div><div class="shade-name">17N</div></div>
-      <div class="shade"><div class="shade-dot owned" style="background:#f4ebe9"></div><div class="shade-name owned">17C ★</div></div>
-      <div class="shade"><div class="shade-dot" style="background:#f0e4dc"></div><div class="shade-name">18N</div></div>
-      <div class="shade"><div class="shade-dot" style="background:#ead8c8"></div><div class="shade-name">21N</div></div>
-      <div class="shade"><div class="shade-dot" style="background:#ead5c0"></div><div class="shade-name">21W</div></div>
-      <div class="shade"><div class="shade-dot" style="background:#e3cbb8"></div><div class="shade-name">23N</div></div>
-      <div class="shade"><div class="shade-dot" style="background:#d8c0a8"></div><div class="shade-name">25N</div></div>
-      <div class="shade"><div class="shade-dot" style="background:#ccb098"></div><div class="shade-name">27N</div></div>
-      <div class="shade"><div class="shade-dot" style="background:#c0a088"></div><div class="shade-name">29N</div></div>
-      <div class="shade"><div class="shade-dot" style="background:#a88060"></div><div class="shade-name">35N</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#f8f0ec"></div><div class="shade-name">13C Fair</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#f6eee6"></div><div class="shade-name">13N Fair Ivory</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#f5ece8"></div><div class="shade-name">15C Fair Porcelain</div></div>
+      <div class="shade"><div class="shade-dot owned" style="background:#f4ebe9"></div><div class="shade-name owned">17C Porcelain ★</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#f3e8e0"></div><div class="shade-name">17N Vanilla</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#f0e2d8"></div><div class="shade-name">21C Cool Ivory</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#eeddd4"></div><div class="shade-name">21N Ivory</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#ead8cc"></div><div class="shade-name">21W Natural Ivory</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#e4ceba"></div><div class="shade-name">23N Sand</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#ddc8b0"></div><div class="shade-name">24N Latte</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#dac4aa"></div><div class="shade-name">24W Soft Beige</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#d4bca0"></div><div class="shade-name">25N Mocha</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#c8ae90"></div><div class="shade-name">27C Cool Beige</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#c4a888"></div><div class="shade-name">27N Camel</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#b89878"></div><div class="shade-name">29N Natural Beige</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#a88060"></div><div class="shade-name">30N Rich Honey</div></div>
     </div>
     <div class="shop-links">
       <a href="https://www.tokopedia.com/search?st=product&q=tirtir+mask+fit+red+cushion" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
@@ -1392,14 +1406,18 @@ ul.fancy-list li::before{
     </div>
     <div class="product-details">
       <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Glow-filter radiant finish, medium-full buildable coverage, comfortable wear, skin-care infused formula</span></div>
-      <div class="detail-row"><span class="detail-icon">👗</span><span class="detail-label">Your Shade</span><span class="detail-text"><strong style="color:var(--gold2)">★ Vanilla</strong> — Light fair shade with warm-neutral undertone</span></div>
+      <div class="detail-row"><span class="detail-icon">👗</span><span class="detail-label">Your Shade</span><span class="detail-text"><strong style="color:var(--gold2)">★ 01 Vanilla</strong> — Light fair shade with warm-neutral undertone</span></div>
     </div>
     <div class="gold-label" style="margin-top:.8rem;margin-bottom:.4rem">Available Shades</div>
     <div class="shade-grid">
-      <div class="shade"><div class="shade-dot" style="background:#f6ebe2"></div><div class="shade-name">Ivory</div></div>
-      <div class="shade"><div class="shade-dot owned" style="background:#f2e4d5"></div><div class="shade-name owned">Vanilla ★</div></div>
-      <div class="shade"><div class="shade-dot" style="background:#e8d4be"></div><div class="shade-name">Sand</div></div>
-      <div class="shade"><div class="shade-dot" style="background:#dcc6a8"></div><div class="shade-name">Beige</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#f8f0ea"></div><div class="shade-name">00 Porcelain</div></div>
+      <div class="shade"><div class="shade-dot owned" style="background:#f2e4d5"></div><div class="shade-name owned">01 Vanilla ★</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#eddbca"></div><div class="shade-name">02 Ivory</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#f0ddd8"></div><div class="shade-name">03 Petal</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#d8c0a8"></div><div class="shade-name">03A Almond</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#d4b898"></div><div class="shade-name">04 Beige</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#c8a880"></div><div class="shade-name">05 Sand</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#b89068"></div><div class="shade-name">06 Honey</div></div>
     </div>
     <div class="shop-links">
       <a href="https://www.tokopedia.com/search?st=product&q=skintific+cover+glow+perfect+cushion" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
@@ -1414,14 +1432,18 @@ ul.fancy-list li::before{
     </div>
     <div class="product-details">
       <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Matte, long-wear, pore-blurring finish — excellent for humid weather and oily T-zones. Comfortable satin-matte effect.</span></div>
-      <div class="detail-row"><span class="detail-icon">👗</span><span class="detail-label">Your Shades</span><span class="detail-text"><strong style="color:var(--gold2)">★ Bare</strong> (lightest) and <strong style="color:var(--gold2)">★ Creme</strong> (slightly deeper warm)</span></div>
+      <div class="detail-row"><span class="detail-icon">👗</span><span class="detail-label">Your Shades</span><span class="detail-text"><strong style="color:var(--gold2)">★ 00 Bare</strong> (lightest) and <strong style="color:var(--gold2)">★ 01 Creme</strong> (slightly deeper warm)</span></div>
     </div>
     <div class="gold-label" style="margin-top:.8rem;margin-bottom:.4rem">Available Shades</div>
     <div class="shade-grid">
-      <div class="shade"><div class="shade-dot owned" style="background:#f5eade"></div><div class="shade-name owned">Bare ★</div></div>
-      <div class="shade"><div class="shade-dot owned" style="background:#f0e0cc"></div><div class="shade-name owned">Creme ★</div></div>
-      <div class="shade"><div class="shade-dot" style="background:#e6d0b8"></div><div class="shade-name">Natural</div></div>
-      <div class="shade"><div class="shade-dot" style="background:#d8c0a2"></div><div class="shade-name">Sand</div></div>
+      <div class="shade"><div class="shade-dot owned" style="background:#f5eade"></div><div class="shade-name owned">00 Bare ★</div></div>
+      <div class="shade"><div class="shade-dot owned" style="background:#f0e0cc"></div><div class="shade-name owned">01 Creme ★</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#e8d4bc"></div><div class="shade-name">02 Birch</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#ddc4a8"></div><div class="shade-name">03 Fawn</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#d8bc98"></div><div class="shade-name">03W Warm Fawn</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#ceb090"></div><div class="shade-name">04 Beige</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#b89070"></div><div class="shade-name">05 Tan</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#8a6048"></div><div class="shade-name">06 Cacao</div></div>
     </div>
     <div class="shop-links">
       <a href="https://www.tokopedia.com/search?st=product&q=timephoria+timeless+lumina+matte+cushion" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
@@ -1440,11 +1462,16 @@ ul.fancy-list li::before{
     </div>
     <div class="gold-label" style="margin-top:.8rem;margin-bottom:.4rem">Available Shades</div>
     <div class="shade-grid">
-      <div class="shade"><div class="shade-dot" style="background:#f8ede0"></div><div class="shade-name">Cream</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#f8f0e8"></div><div class="shade-name">Milkshake</div></div>
       <div class="shade"><div class="shade-dot owned" style="background:#f3e4d3"></div><div class="shade-name owned">Vanilla ★</div></div>
-      <div class="shade"><div class="shade-dot" style="background:#e8d3be"></div><div class="shade-name">Sand</div></div>
-      <div class="shade"><div class="shade-dot" style="background:#dcc5aa"></div><div class="shade-name">Beige</div></div>
-      <div class="shade"><div class="shade-dot" style="background:#c9a888"></div><div class="shade-name">Caramel</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#eed8bc"></div><div class="shade-name">Custard</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#e0c8a8"></div><div class="shade-name">Granola</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#d4b48a"></div><div class="shade-name">Caramel</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#ccaa80"></div><div class="shade-name">Biscuit</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#c49870"></div><div class="shade-name">Pancake</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#a07858"></div><div class="shade-name">Truffle</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#906848"></div><div class="shade-name">Toffee</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#785840"></div><div class="shade-name">Latte</div></div>
     </div>
     <div class="shop-links">
       <a href="https://www.tokopedia.com/search?st=product&q=esqa+minimalist+blurring+serum+skin+tint" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
@@ -1463,10 +1490,18 @@ ul.fancy-list li::before{
     </div>
     <div class="gold-label" style="margin-top:.8rem;margin-bottom:.4rem">Available Shades</div>
     <div class="shade-grid">
-      <div class="shade"><div class="shade-dot" style="background:#d4808a"></div><div class="shade-name">01</div></div>
-      <div class="shade"><div class="shade-dot" style="background:#c85870"></div><div class="shade-name">02</div></div>
-      <div class="shade"><div class="shade-dot" style="background:#b03050"></div><div class="shade-name">03</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#e8a0a8"></div><div class="shade-name">01 Calyptra</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#e07858"></div><div class="shade-name">02 Solaris</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#c8607a"></div><div class="shade-name">03 Luxia</div></div>
       <div class="shade"><div class="shade-dot owned" style="background:#8a1830"></div><div class="shade-name owned">04 Cherrion ★</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#d03878"></div><div class="shade-name">05 Electra</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#a02860"></div><div class="shade-name">06 Nerose</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#c84888"></div><div class="shade-name">07 Quanta</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#b83850"></div><div class="shade-name">08 Rubion</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#783060"></div><div class="shade-name">09 Enigma</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#903048"></div><div class="shade-name">10 Axion</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#c06870"></div><div class="shade-name">11 Futura</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#e05880"></div><div class="shade-name">12 Pulse</div></div>
     </div>
     <div class="shop-links">
       <a href="https://www.tokopedia.com/search?st=product&q=time+phoria+stellar+dust+lip+stain" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
@@ -1481,7 +1516,17 @@ ul.fancy-list li::before{
     </div>
     <div class="product-details">
       <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Lip brightening, hydrating serum-gloss hybrid, fades lip pigmentation with continued use, glossy finish</span></div>
-      <div class="detail-row"><span class="detail-icon">👗</span><span class="detail-label">Your Shade</span><span class="detail-text"><strong style="color:var(--gold2)">★ Pumpkin Frost</strong> — Warm peachy-orange with a frosty sheen, brightening effect</span></div>
+      <div class="detail-row"><span class="detail-icon">👗</span><span class="detail-label">Your Shade</span><span class="detail-text"><strong style="color:var(--gold2)">★ Pumpkin Frost</strong> — Muted coral-peach with a frosty sheen, brightening effect</span></div>
+    </div>
+    <div class="gold-label" style="margin-top:.8rem;margin-bottom:.4rem">Available Shades</div>
+    <div class="shade-grid">
+      <div class="shade"><div class="shade-dot" style="background:#f29aaa"></div><div class="shade-name">Strawberry Glaze</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#f0b898"></div><div class="shade-name">Peach Pie</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#a05878"></div><div class="shade-name">Berry Soda</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#f0e8e0;border-color:var(--bdr2)"></div><div class="shade-name">Pearl Sparkle</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#9a7890"></div><div class="shade-name">Grape Jelly</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#c83050"></div><div class="shade-name">Cherry Pop</div></div>
+      <div class="shade"><div class="shade-dot owned" style="background:#c8806a"></div><div class="shade-name owned">Pumpkin Frost ★</div></div>
     </div>
     <div class="shop-links">
       <a href="https://www.tokopedia.com/search?st=product&q=glad2glow+brightening+lip+serum" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
@@ -1500,11 +1545,9 @@ ul.fancy-list li::before{
     </div>
     <div class="gold-label" style="margin-top:.8rem;margin-bottom:.4rem">Available Shades</div>
     <div class="shade-grid">
-      <div class="shade"><div class="shade-dot" style="background:#c8a878"></div><div class="shade-name">Soft Brown</div></div>
-      <div class="shade"><div class="shade-dot" style="background:#a07848"></div><div class="shade-name">Brown</div></div>
-      <div class="shade"><div class="shade-dot owned" style="background:#703820"></div><div class="shade-name owned">Dark Brown ★</div></div>
-      <div class="shade"><div class="shade-dot" style="background:#987068"></div><div class="shade-name">Taupe</div></div>
-      <div class="shade"><div class="shade-dot" style="background:#282018"></div><div class="shade-name">Soft Black</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#6a6870"></div><div class="shade-name">Ash</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#8a6040"></div><div class="shade-name">Brown</div></div>
+      <div class="shade"><div class="shade-dot owned" style="background:#503018"></div><div class="shade-name owned">Dark Brown ★</div></div>
     </div>
     <div class="shop-links">
       <a href="https://www.tokopedia.com/search?st=product&q=luxcrime+eyebrow+pencil" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
@@ -1519,13 +1562,13 @@ ul.fancy-list li::before{
     </div>
     <div class="product-details">
       <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Ultra-fine micro tip for super precise hair-stroke application, waterproof, long-wearing, buildable</span></div>
-      <div class="detail-row"><span class="detail-icon">👗</span><span class="detail-label">Your Shade</span><span class="detail-text"><strong style="color:var(--gold2)">★ Eyeppucino</strong> — Warm medium brown, cappuccino-inspired tone</span></div>
+      <div class="detail-row"><span class="detail-icon">👗</span><span class="detail-label">Your Shade</span><span class="detail-text"><strong style="color:var(--gold2)">★ 01 Eyeppuccino</strong> — Warm medium brown, cappuccino-inspired tone</span></div>
     </div>
     <div class="gold-label" style="margin-top:.8rem;margin-bottom:.4rem">Available Shades</div>
     <div class="shade-grid">
-      <div class="shade"><div class="shade-dot" style="background:#c8b090"></div><div class="shade-name">Brownie</div></div>
-      <div class="shade"><div class="shade-dot owned" style="background:#9a7050"></div><div class="shade-name owned">Eyeppucino ★</div></div>
-      <div class="shade"><div class="shade-dot" style="background:#603828"></div><div class="shade-name">Dark Brown</div></div>
+      <div class="shade"><div class="shade-dot owned" style="background:#9a7050"></div><div class="shade-name owned">01 Eyeppuccino ★</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#7a5030"></div><div class="shade-name">02 Eyecchiato</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#3c2010"></div><div class="shade-name">03 Eyespresso</div></div>
     </div>
     <div class="shop-links">
       <a href="https://www.tokopedia.com/search?st=product&q=azarine+oh+my+brow+definer" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
@@ -1544,9 +1587,9 @@ ul.fancy-list li::before{
     </div>
     <div class="gold-label" style="margin-top:.8rem;margin-bottom:.4rem">Available Shades</div>
     <div class="shade-grid">
+      <div class="shade"><div class="shade-dot" style="background:#181008"></div><div class="shade-name">Black</div></div>
       <div class="shade"><div class="shade-dot owned" style="background:#9a7858"></div><div class="shade-name owned">Brown ★</div></div>
-      <div class="shade"><div class="shade-dot" style="background:#684030"></div><div class="shade-name">Dark Brown</div></div>
-      <div class="shade"><div class="shade-dot" style="background:#201810"></div><div class="shade-name">Black</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#c0a080"></div><div class="shade-name">Light Brown</div></div>
     </div>
     <div class="shop-links">
       <a href="https://www.tokopedia.com/search?st=product&q=hanasui+eyebrowtiful+pencil" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
@@ -1912,12 +1955,21 @@ ul.fancy-list li::before{
     <div class="pc-left">
       <div class="product-name">Second Date Loose Powder — Translucent</div>
       <span class="product-badge">Setting Powder</span>
-      <div class="product-meta"><span class="tag">Translucent</span><span class="tag">Mattifying</span><span class="tag">Setting</span></div>
+      <div class="product-meta"><span class="tag">Translucent</span><span class="tag">Mattifying</span><span class="tag">★ N00 Translucent</span></div>
     </div>
     <div class="pc-right">
       <div class="product-details">
         <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Locks foundation in place, reduces shine on T-zone, prevents creasing under eyes, universally flattering translucent finish that doesn't alter base shade.</span></div>
         <div class="detail-row"><span class="detail-icon">📋</span><span class="detail-label">Usage</span><span class="detail-text">Dip fluffy brush, tap off excess, press/buff onto T-zone and wherever foundation needs setting. Less on cheeks to maintain dewy glow.</span></div>
+        <div class="detail-row"><span class="detail-icon">👗</span><span class="detail-label">Your Shade</span><span class="detail-text"><strong style="color:var(--gold2)">★ N00 Translucent</strong> — Fully clear, universally flattering, works over any skin tone without shifting colour</span></div>
+      </div>
+      <div class="gold-label" style="margin-top:.6rem;margin-bottom:.4rem">Available Shades</div>
+      <div class="shade-grid">
+        <div class="shade"><div class="shade-dot owned" style="background:linear-gradient(135deg,rgba(255,255,255,.35),rgba(240,230,245,.35));border:2px dashed var(--gold)"></div><div class="shade-name owned">N00 Translucent ★</div></div>
+        <div class="shade"><div class="shade-dot" style="background:#f5e8d8"></div><div class="shade-name">N10 Light Beige</div></div>
+        <div class="shade"><div class="shade-dot" style="background:#e8d0b0"></div><div class="shade-name">N20 Warm Beige</div></div>
+        <div class="shade"><div class="shade-dot" style="background:#f8ece0"></div><div class="shade-name">C10 Light Ivory</div></div>
+        <div class="shade"><div class="shade-dot" style="background:#f0d8d8"></div><div class="shade-name">N00P Rose Radiance</div></div>
       </div>
       <div class="shop-links">
         <a href="https://www.tokopedia.com/search?st=product&q=second+date+loose+powder+translucent" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
@@ -1930,14 +1982,22 @@ ul.fancy-list li::before{
 
   <div class="product-card">
     <div class="pc-left">
-      <div class="product-name">Nivea Rich Care &amp; Color — Smoky Rose</div>
+      <div class="product-name">Nivea Rich Care &amp; Color</div>
       <span class="product-badge purp">Tinted Lip Balm</span>
       <div class="product-meta"><span class="tag">Moisturizing</span><span class="tag">Color</span><span class="tag">★ Smoky Rose</span></div>
     </div>
     <div class="pc-right">
       <div class="product-details">
-        <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Deep moisturization with a sheer-medium tint. Smoky Rose gives a muted, cool-toned rosy wash. Great for days when you want tinted color with supreme comfort and hydration.</span></div>
+        <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Deep moisturization with a sheer-medium tint. Great for days when you want tinted color with supreme comfort and hydration.</span></div>
         <div class="detail-row"><span class="detail-icon">👗</span><span class="detail-label">Your Shade</span><span class="detail-text"><strong style="color:var(--gold2)">★ Smoky Rose</strong> — Muted cool rose with a hint of smokiness</span></div>
+      </div>
+      <div class="gold-label" style="margin-top:.6rem;margin-bottom:.4rem">Available Shades</div>
+      <div class="shade-grid">
+        <div class="shade"><div class="shade-dot" style="background:#f0b8c0"></div><div class="shade-name">French Pink</div></div>
+        <div class="shade"><div class="shade-dot owned" style="background:#b87888"></div><div class="shade-name owned">Smoky Rose ★</div></div>
+        <div class="shade"><div class="shade-dot" style="background:#b83040"></div><div class="shade-name">Ruby Red</div></div>
+        <div class="shade"><div class="shade-dot" style="background:#782038"></div><div class="shade-name">Bordeaux</div></div>
+        <div class="shade"><div class="shade-dot" style="background:#d05868"></div><div class="shade-name">Sheer Red</div></div>
       </div>
       <div class="shop-links">
         <a href="https://www.tokopedia.com/search?st=product&q=nivea+rich+care+color+smoky+rose" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
@@ -1948,14 +2008,19 @@ ul.fancy-list li::before{
 
   <div class="product-card">
     <div class="pc-left">
-      <div class="product-name">NPure Power Series Glow Up Oil — Marigold Peach</div>
+      <div class="product-name">NPure Power Series Glow Up Oil</div>
       <span class="product-badge">Lip Oil</span>
       <div class="product-meta"><span class="tag">Glossy</span><span class="tag">Nourishing</span><span class="tag">★ Marigold Peach</span></div>
     </div>
     <div class="pc-right">
       <div class="product-details">
-        <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Glossy, nourishing lip oil that plumps, hydrates, and delivers a warm peachy tint. Marigold extract brightens lips. Great for a glass-lip look.</span></div>
-        <div class="detail-row"><span class="detail-icon">👗</span><span class="detail-label">Your Shade</span><span class="detail-text"><strong style="color:var(--gold2)">★ Marigold Peach</strong> — Warm golden peachy gloss, gives a youthful, luminous look</span></div>
+        <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Glossy, nourishing lip oil that plumps, hydrates, and delivers a warm tint. Marigold extract brightens lips. Great for a glass-lip look.</span></div>
+        <div class="detail-row"><span class="detail-icon">👗</span><span class="detail-label">Your Shade</span><span class="detail-text"><strong style="color:var(--gold2)">★ Marigold Peach</strong> — Warm golden peachy gloss, youthful and luminous</span></div>
+      </div>
+      <div class="gold-label" style="margin-top:.6rem;margin-bottom:.4rem">Available Shades</div>
+      <div class="shade-grid">
+        <div class="shade"><div class="shade-dot" style="background:#f4b0c0"></div><div class="shade-name">Rose Pink</div></div>
+        <div class="shade"><div class="shade-dot owned" style="background:#f0a870"></div><div class="shade-name owned">Marigold Peach ★</div></div>
       </div>
       <div class="shop-links">
         <a href="https://www.tokopedia.com/search?st=product&q=npure+power+series+glow+up+oil+marigold+peach" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
@@ -1968,12 +2033,31 @@ ul.fancy-list li::before{
     <div class="pc-left">
       <div class="product-name">SOMETHINC Ceraplump Tinted Lip Balm SPF 25 PA++++</div>
       <span class="product-badge gold">Lip SPF</span>
-      <div class="product-meta"><span class="tag">SPF 25 PA++++</span><span class="tag">Plumping</span><span class="tag">Tinted Balm</span></div>
+      <div class="product-meta"><span class="tag">SPF 25 PA++++</span><span class="tag">Plumping</span><span class="tag">★ 06 Valentine</span></div>
     </div>
     <div class="pc-right">
       <div class="product-details">
         <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Rare PA++++ rated lip product = extremely high UVA protection. Ceraplump technology plumps and smooths lip texture. Tinted for a natural color wash. Keeps lips hydrated and shielded from sun damage.</span></div>
         <div class="detail-row"><span class="detail-icon">💡</span><span class="detail-label">Why It's Special</span><span class="detail-text">Most lip products neglect sun protection. PA++++ is the highest PA rating — this actively fights lip hyperpigmentation from UV exposure.</span></div>
+        <div class="detail-row"><span class="detail-icon">👗</span><span class="detail-label">Your Shade</span><span class="detail-text"><strong style="color:var(--gold2)">★ 06 Valentine</strong> — A romantic rosy-red, perfect for a sweet flush of color</span></div>
+      </div>
+      <div class="gold-label" style="margin-top:.6rem;margin-bottom:.4rem">Available Shades</div>
+      <div class="shade-grid">
+        <div class="shade"><div class="shade-dot" style="background:#f5c0c0"></div><div class="shade-name">01 Rabbit</div></div>
+        <div class="shade"><div class="shade-dot" style="background:#f0a898"></div><div class="shade-name">02 Sorbet</div></div>
+        <div class="shade"><div class="shade-dot" style="background:#c89070"></div><div class="shade-name">03 Pecan</div></div>
+        <div class="shade"><div class="shade-dot" style="background:#f0d0c8"></div><div class="shade-name">04 Lace</div></div>
+        <div class="shade"><div class="shade-dot" style="background:#8a2038"></div><div class="shade-name">05 Sangria</div></div>
+        <div class="shade"><div class="shade-dot owned" style="background:#c83060"></div><div class="shade-name owned">06 Valentine ★</div></div>
+        <div class="shade"><div class="shade-dot" style="background:#e8a0b0"></div><div class="shade-name">07 Ballet</div></div>
+        <div class="shade"><div class="shade-dot" style="background:#d87890"></div><div class="shade-name">08 Ribbon</div></div>
+        <div class="shade"><div class="shade-dot" style="background:#f0b8c0"></div><div class="shade-name">09 Sakura</div></div>
+        <div class="shade"><div class="shade-dot" style="background:#a06858"></div><div class="shade-name">10 Walnut</div></div>
+        <div class="shade"><div class="shade-dot" style="background:#703048"></div><div class="shade-name">11 Raisin</div></div>
+        <div class="shade"><div class="shade-dot" style="background:#e898a8"></div><div class="shade-name">12 Coquette</div></div>
+        <div class="shade"><div class="shade-dot" style="background:#d85878"></div><div class="shade-name">13 Flirty</div></div>
+        <div class="shade"><div class="shade-dot" style="background:#f0c8d0"></div><div class="shade-name">15 Petal</div></div>
+        <div class="shade"><div class="shade-dot" style="background:#c03050"></div><div class="shade-name">16 Cherry</div></div>
       </div>
       <div class="shop-links">
         <a href="https://www.tokopedia.com/search?st=product&q=somethinc+ceraplump+tinted+lip+balm+spf+25" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
