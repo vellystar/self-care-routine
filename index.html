@@ -1,0 +1,2088 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>✦ My Self-Care Sanctuary ✦</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Jost:wght@300;400;500;600&family=Cinzel:wght@400;600&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+:root{
+  --bg:#08020f;
+  --bg2:#110520;
+  --bg3:#1a0828;
+  --card:#1e0d2e;
+  --card2:#261040;
+  --mag:#c8185e;
+  --mag2:#f04d9a;
+  --mag3:#ff80bb;
+  --gold:#e0b84a;
+  --gold2:#f5d880;
+  --burg:#7a1040;
+  --purp:#6a1fa8;
+  --txt:#f5ecf8;
+  --txt2:#cca8dc;
+  --txt3:#8a6a9a;
+  --bdr:#3d1555;
+  --bdr2:#7a1550;
+  --glow:rgba(200,24,94,.25);
+  --glow2:rgba(224,184,74,.2);
+  --shadow:0 4px 30px rgba(0,0,0,.5);
+}
+[data-theme="light"]{
+  --bg:#fdf0f8;
+  --bg2:#f5e0f0;
+  --bg3:#fff0fa;
+  --card:#ffffff;
+  --card2:#fce8f5;
+  --txt:#2d0a3a;
+  --txt2:#7b1090;
+  --txt3:#9a509a;
+  --bdr:#e0a8d0;
+  --bdr2:#c8185e;
+  --glow:rgba(200,24,94,.12);
+  --shadow:0 4px 20px rgba(120,0,80,.1);
+}
+
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg);
+  color:var(--txt);
+  font-family:'Jost',sans-serif;
+  font-weight:300;
+  line-height:1.7;
+  min-height:100vh;
+  overflow-x:hidden;
+  transition:background .4s,color .4s;
+}
+
+/* SPIDER WEB DECORATIONS */
+body::before{
+  content:'';
+  position:fixed;
+  top:0;left:0;
+  width:180px;height:180px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Cg stroke='%23c8185e' stroke-width='.6' opacity='.2' fill='none'%3E%3Ccircle cx='0' cy='0' r='40'/%3E%3Ccircle cx='0' cy='0' r='80'/%3E%3Ccircle cx='0' cy='0' r='120'/%3E%3Ccircle cx='0' cy='0' r='160'/%3E%3Cline x1='0' y1='0' x2='180' y2='0'/%3E%3Cline x1='0' y1='0' x2='180' y2='90'/%3E%3Cline x1='0' y1='0' x2='180' y2='180'/%3E%3Cline x1='0' y1='0' x2='90' y2='180'/%3E%3Cline x1='0' y1='0' x2='0' y2='180'/%3E%3C/g%3E%3C/svg%3E") no-repeat;
+  pointer-events:none;z-index:0;opacity:.5;
+}
+body::after{
+  content:'';
+  position:fixed;
+  bottom:0;right:0;
+  width:180px;height:180px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Cg stroke='%23c8185e' stroke-width='.6' opacity='.2' fill='none'%3E%3Ccircle cx='180' cy='180' r='40'/%3E%3Ccircle cx='180' cy='180' r='80'/%3E%3Ccircle cx='180' cy='180' r='120'/%3E%3Ccircle cx='180' cy='180' r='160'/%3E%3Cline x1='180' y1='180' x2='0' y2='180'/%3E%3Cline x1='180' y1='180' x2='0' y2='90'/%3E%3Cline x1='180' y1='180' x2='0' y2='0'/%3E%3Cline x1='180' y1='180' x2='90' y2='0'/%3E%3Cline x1='180' y1='180' x2='180' y2='0'/%3E%3C/g%3E%3C/svg%3E") no-repeat;
+  pointer-events:none;z-index:0;opacity:.5;
+}
+
+/* HEADER */
+.header{
+  text-align:center;
+  padding:3rem 1rem 2rem;
+  position:relative;
+  z-index:1;
+  background:linear-gradient(180deg,rgba(122,16,64,.18) 0%,transparent 100%);
+  border-bottom:1px solid var(--bdr);
+}
+.header-sparkle{
+  font-size:.85rem;
+  letter-spacing:.35em;
+  color:var(--gold);
+  text-transform:uppercase;
+  font-weight:500;
+  margin-bottom:.5rem;
+  animation:fadeInDown .8s ease both;
+}
+.header h1{
+  font-family:'Cinzel',serif;
+  font-size:clamp(1.8rem,5vw,3.2rem);
+  font-weight:600;
+  background:linear-gradient(135deg,var(--mag) 0%,var(--mag2) 40%,var(--gold) 70%,var(--mag3) 100%);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  background-clip:text;
+  letter-spacing:.04em;
+  animation:fadeInDown .8s .1s ease both;
+  filter:drop-shadow(0 0 20px var(--glow));
+}
+.header p{
+  color:var(--txt2);
+  font-size:.95rem;
+  margin-top:.6rem;
+  font-style:italic;
+  animation:fadeInDown .8s .2s ease both;
+  font-family:'Playfair Display',serif;
+}
+
+/* DARK MODE TOGGLE */
+.theme-toggle{
+  background:transparent;
+  border:1px solid var(--bdr2);
+  border-radius:50px;
+  padding:.35rem .85rem;
+  cursor:pointer;
+  font-size:.78rem;
+  color:var(--txt2);
+  display:flex;align-items:center;gap:.4rem;
+  transition:all .25s;
+  font-family:'Jost',sans-serif;
+  font-weight:500;
+  white-space:nowrap;
+  flex-shrink:0;
+}
+.theme-toggle:hover{
+  background:var(--mag);
+  border-color:var(--mag);
+  color:#fff;
+  box-shadow:0 0 12px var(--glow);
+}
+.toggle-icon{font-size:.9rem}
+
+/* NAV BAR */
+.section-nav{
+  position:sticky;
+  top:0;z-index:99;
+  background:rgba(8,2,15,.85);
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--bdr);
+  padding:.5rem .8rem;
+  display:flex;
+  align-items:center;
+  gap:.6rem;
+  overflow:hidden;
+}
+[data-theme="light"] .section-nav{background:rgba(253,240,248,.88)}
+.nav-scroll{
+  display:flex;
+  align-items:center;
+  gap:.3rem;
+  overflow-x:auto;
+  scrollbar-width:none;
+  flex:1;
+  min-width:0;
+}
+.nav-scroll::-webkit-scrollbar{display:none}
+.nav-scroll{
+  display:flex;
+  gap:.3rem;
+  overflow-x:auto;
+  scrollbar-width:none;
+  flex:1;
+  align-items:center;
+  padding:.1rem 0;
+}
+.nav-scroll::-webkit-scrollbar{display:none}
+.nav-btn{
+  background:transparent;
+  border:1px solid transparent;
+  border-radius:50px;
+  padding:.35rem .85rem;
+  font-size:.78rem;
+  font-family:'Jost',sans-serif;
+  font-weight:500;
+  color:var(--txt3);
+  cursor:pointer;
+  white-space:nowrap;
+  transition:all .25s;
+  letter-spacing:.03em;
+  flex-shrink:0;
+}
+.nav-btn:hover,.nav-btn.active{
+  background:var(--mag);
+  color:#fff;
+  border-color:var(--mag);
+  box-shadow:0 0 12px var(--glow);
+}
+
+/* MAIN */
+main{max-width:1100px;margin:0 auto;padding:2rem 1.2rem 4rem;position:relative;z-index:1}
+
+/* SECTIONS */
+.section{
+  display:none;
+  animation:sectionFadeIn .5s ease both;
+}
+.section.active{display:block}
+@keyframes sectionFadeIn{
+  from{opacity:0;transform:translateY(16px)}
+  to{opacity:1;transform:translateY(0)}
+}
+@keyframes fadeInDown{
+  from{opacity:0;transform:translateY(-14px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+/* SECTION TITLE */
+.section-title{
+  font-family:'Cinzel',serif;
+  font-size:clamp(1.2rem,3vw,1.7rem);
+  font-weight:600;
+  color:var(--mag2);
+  display:flex;
+  align-items:center;
+  gap:.7rem;
+  margin-bottom:1.8rem;
+  padding-bottom:.7rem;
+  border-bottom:1px solid var(--bdr);
+}
+.section-title::after{
+  content:'';
+  flex:1;
+  height:1px;
+  background:linear-gradient(90deg,var(--mag) 0%,transparent 100%);
+}
+.section-icon{font-size:1.4rem}
+
+/* CARDS */
+.card{
+  background:var(--card);
+  border:1px solid var(--bdr);
+  border-radius:18px;
+  padding:1.4rem 1.6rem;
+  margin-bottom:1.2rem;
+  transition:all .3s;
+  position:relative;
+  overflow:hidden;
+}
+.card::before{
+  content:'';
+  position:absolute;
+  top:0;left:0;
+  width:3px;height:100%;
+  background:linear-gradient(180deg,var(--mag),var(--purp));
+  border-radius:18px 0 0 18px;
+}
+.card:hover{
+  border-color:var(--bdr2);
+  box-shadow:0 6px 28px var(--glow);
+  transform:translateY(-2px);
+}
+
+/* PRODUCT CARD */
+.product-card{
+  background:var(--card);
+  border:1px solid var(--bdr);
+  border-radius:18px;
+  padding:1.4rem 1.6rem;
+  margin-bottom:1.1rem;
+  transition:all .3s;
+  position:relative;
+  overflow:hidden;
+}
+.product-card::after{
+  content:'';
+  position:absolute;
+  inset:0;
+  border-radius:18px;
+  background:linear-gradient(135deg,rgba(200,24,94,.06) 0%,transparent 60%);
+  pointer-events:none;
+}
+.product-card:hover{
+  border-color:var(--mag);
+  box-shadow:0 6px 32px var(--glow);
+  transform:translateY(-3px);
+}
+.product-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:1rem;
+  flex-wrap:wrap;
+  margin-bottom:.9rem;
+}
+.product-name{
+  font-family:'Playfair Display',serif;
+  font-size:1.05rem;
+  font-weight:600;
+  color:var(--txt);
+  line-height:1.3;
+}
+.product-badge{
+  background:linear-gradient(135deg,var(--burg),var(--mag));
+  color:#fff;
+  font-size:.65rem;
+  font-weight:600;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  padding:.25rem .65rem;
+  border-radius:50px;
+  white-space:nowrap;
+  flex-shrink:0;
+}
+.product-badge.gold{background:linear-gradient(135deg,#8a6010,var(--gold))}
+.product-badge.purp{background:linear-gradient(135deg,#3a1090,var(--purp))}
+
+.product-meta{
+  display:flex;flex-wrap:wrap;gap:.5rem;
+  margin-bottom:.9rem;
+}
+.tag{
+  background:var(--bg2);
+  border:1px solid var(--bdr);
+  border-radius:50px;
+  padding:.18rem .6rem;
+  font-size:.72rem;
+  color:var(--txt2);
+  font-weight:500;
+}
+
+.product-details{display:grid;gap:.7rem}
+.detail-row{display:flex;gap:.7rem;align-items:flex-start}
+.detail-icon{
+  width:22px;
+  flex-shrink:0;
+  font-size:.9rem;
+  margin-top:.05rem;
+}
+.detail-label{
+  font-size:.72rem;
+  font-weight:600;
+  text-transform:uppercase;
+  letter-spacing:.06em;
+  color:var(--mag);
+  min-width:80px;
+  flex-shrink:0;
+}
+.detail-text{
+  font-size:.84rem;
+  color:var(--txt2);
+  line-height:1.6;
+}
+
+/* ROUTINE STEPS */
+.steps-container{display:grid;gap:.9rem}
+.step{
+  display:flex;gap:1rem;align-items:flex-start;
+  background:var(--card);
+  border:1px solid var(--bdr);
+  border-radius:14px;
+  padding:1rem 1.2rem;
+  transition:all .3s;
+}
+.step:hover{border-color:var(--bdr2);box-shadow:0 4px 18px var(--glow)}
+.step-num{
+  width:36px;height:36px;
+  flex-shrink:0;
+  background:linear-gradient(135deg,var(--burg),var(--mag));
+  border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Cinzel',serif;
+  font-size:.8rem;
+  font-weight:600;
+  color:#fff;
+  box-shadow:0 2px 10px var(--glow);
+}
+.step-content{}
+.step-title{
+  font-weight:600;
+  font-size:.92rem;
+  color:var(--txt);
+  margin-bottom:.25rem;
+}
+.step-desc{font-size:.83rem;color:var(--txt2);line-height:1.65}
+.step-product{
+  display:inline-block;
+  margin-top:.4rem;
+  font-size:.72rem;
+  color:var(--mag2);
+  background:rgba(200,24,94,.1);
+  border:1px solid rgba(200,24,94,.25);
+  border-radius:50px;
+  padding:.18rem .6rem;
+  font-weight:500;
+}
+
+/* SHADE DISPLAY */
+.shade-grid{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.5rem}
+.shade{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:.3rem;
+  text-align:center;
+}
+.shade-dot{
+  width:32px;height:32px;
+  border-radius:50%;
+  border:2px solid var(--bdr2);
+  box-shadow:0 2px 8px rgba(0,0,0,.3);
+  transition:transform .2s;
+}
+.shade-dot:hover{transform:scale(1.15)}
+.shade-dot.owned{border-color:var(--gold);box-shadow:0 0 10px var(--glow2)}
+.shade-name{font-size:.67rem;color:var(--txt3);max-width:60px;line-height:1.2}
+.shade-name.owned{color:var(--gold2);font-weight:600}
+
+/* SHOP LINKS */
+.shop-links{
+  display:flex;gap:.5rem;flex-wrap:wrap;
+  margin-top:.8rem;
+}
+.shop-btn{
+  display:inline-flex;
+  align-items:center;
+  gap:.35rem;
+  padding:.32rem .75rem;
+  border-radius:50px;
+  font-size:.73rem;
+  font-weight:500;
+  font-family:'Jost',sans-serif;
+  text-decoration:none;
+  transition:all .25s;
+  border:1px solid;
+}
+.shop-btn.tokped{
+  background:rgba(255,106,0,.08);
+  border-color:rgba(255,106,0,.3);
+  color:#ff8c38;
+}
+.shop-btn.tokped:hover{background:rgba(255,106,0,.18);border-color:#ff6a00}
+.shop-btn.shopee{
+  background:rgba(238,83,42,.08);
+  border-color:rgba(238,83,42,.3);
+  color:#f57547;
+}
+.shop-btn.shopee:hover{background:rgba(238,83,42,.18);border-color:#ee532a}
+
+/* SKIN INFO */
+.info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin-bottom:1.5rem}
+.info-card{
+  background:var(--card);
+  border:1px solid var(--bdr);
+  border-radius:14px;
+  padding:1.1rem 1.3rem;
+  text-align:center;
+  transition:all .3s;
+}
+.info-card:hover{border-color:var(--bdr2);box-shadow:0 4px 18px var(--glow)}
+.info-card-icon{font-size:1.8rem;margin-bottom:.5rem}
+.info-card-title{
+  font-family:'Playfair Display',serif;
+  font-size:.95rem;
+  font-weight:600;
+  color:var(--mag2);
+  margin-bottom:.4rem;
+}
+.info-card p{font-size:.8rem;color:var(--txt2)}
+
+/* TIP BOX */
+.tip-box{
+  background:linear-gradient(135deg,rgba(122,16,64,.2),rgba(106,31,168,.15));
+  border:1px solid var(--bdr2);
+  border-radius:14px;
+  padding:1rem 1.3rem;
+  margin-bottom:1.2rem;
+  display:flex;gap:.7rem;align-items:flex-start;
+}
+.tip-icon{font-size:1.1rem;flex-shrink:0;margin-top:.1rem}
+.tip-text{font-size:.83rem;color:var(--txt2);line-height:1.65}
+.tip-text strong{color:var(--gold2)}
+
+/* GRID LAYOUTS */
+.grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.1rem}
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+
+/* MAKEUP LOOK */
+.makeup-step{
+  display:flex;gap:1rem;align-items:flex-start;
+  background:var(--card);
+  border:1px solid var(--bdr);
+  border-radius:14px;
+  padding:1rem 1.3rem;
+  margin-bottom:.8rem;
+  transition:all .3s;
+}
+.makeup-step:hover{border-color:var(--bdr2);box-shadow:0 4px 18px var(--glow)}
+.makeup-icon{
+  font-size:1.4rem;
+  width:42px;height:42px;
+  border-radius:12px;
+  background:linear-gradient(135deg,var(--burg),var(--mag));
+  display:flex;align-items:center;justify-content:center;
+  flex-shrink:0;
+}
+.makeup-info{}
+.makeup-title{font-weight:600;font-size:.92rem;color:var(--txt);margin-bottom:.2rem}
+.makeup-desc{font-size:.81rem;color:var(--txt2);line-height:1.6}
+
+/* DIVIDER */
+.divider{
+  height:1px;
+  background:linear-gradient(90deg,transparent,var(--bdr2),transparent);
+  margin:1.5rem 0;
+}
+
+/* GOLD HEADING */
+.gold-label{
+  font-family:'Cinzel',serif;
+  font-size:.75rem;
+  font-weight:600;
+  letter-spacing:.1em;
+  color:var(--gold);
+  text-transform:uppercase;
+  margin-bottom:.5rem;
+  display:block;
+}
+
+/* ROUTINE CARD HEADER */
+.routine-header{
+  background:linear-gradient(135deg,rgba(200,24,94,.15),rgba(106,31,168,.1));
+  border:1px solid var(--bdr2);
+  border-radius:16px;
+  padding:1.2rem 1.5rem;
+  margin-bottom:1.5rem;
+  text-align:center;
+}
+.routine-header h3{
+  font-family:'Playfair Display',serif;
+  font-size:1.3rem;
+  font-weight:600;
+  color:var(--txt);
+  margin-bottom:.4rem;
+}
+.routine-header p{font-size:.84rem;color:var(--txt2)}
+
+/* COLLAPSE / ACCORDION */
+details{margin-bottom:.6rem}
+details summary{
+  display:flex;justify-content:space-between;align-items:center;
+  background:var(--card);
+  border:1px solid var(--bdr);
+  border-radius:12px;
+  padding:.85rem 1.2rem;
+  cursor:pointer;
+  font-weight:500;
+  font-size:.9rem;
+  color:var(--txt);
+  transition:all .25s;
+  list-style:none;
+}
+details summary::-webkit-details-marker{display:none}
+details summary:hover{border-color:var(--bdr2);background:var(--card2)}
+details[open] summary{
+  border-color:var(--mag);
+  border-radius:12px 12px 0 0;
+  color:var(--mag2);
+}
+details[open] summary::after{content:'▲';font-size:.65rem}
+details summary::after{content:'▼';font-size:.65rem;color:var(--txt3)}
+.details-body{
+  background:var(--card);
+  border:1px solid var(--mag);
+  border-top:none;
+  border-radius:0 0 12px 12px;
+  padding:1rem 1.2rem;
+  font-size:.83rem;
+  color:var(--txt2);
+  line-height:1.7;
+  animation:sectionFadeIn .3s ease;
+}
+
+/* SCROLL BAR */
+::-webkit-scrollbar{width:6px;height:6px}
+::-webkit-scrollbar-track{background:var(--bg)}
+::-webkit-scrollbar-thumb{background:var(--burg);border-radius:6px}
+::-webkit-scrollbar-thumb:hover{background:var(--mag)}
+
+/* RESPONSIVE */
+@media(max-width:600px){
+  main{padding:1.5rem .9rem 4rem}
+  .header{padding:2.5rem .9rem 1.5rem}
+  .section-nav{justify-content:flex-start}
+  .nav-btn{font-size:.72rem;padding:.3rem .65rem}
+  .product-header{flex-direction:column;gap:.5rem}
+  .detail-label{min-width:65px;font-size:.68rem}
+  .detail-text{font-size:.8rem}
+  .grid-2,.grid-3{grid-template-columns:1fr}
+}
+
+/* GLOW TEXT */
+.glow-text{
+  color:var(--mag2);
+  text-shadow:0 0 18px rgba(200,24,94,.45);
+}
+
+/* PILL */
+.pill{
+  display:inline-block;
+  padding:.22rem .7rem;
+  border-radius:50px;
+  font-size:.72rem;
+  font-weight:500;
+}
+.pill-pink{background:rgba(200,24,94,.15);color:var(--mag2);border:1px solid rgba(200,24,94,.3)}
+.pill-gold{background:rgba(224,184,74,.15);color:var(--gold2);border:1px solid rgba(224,184,74,.3)}
+.pill-purp{background:rgba(106,31,168,.2);color:#b888f0;border:1px solid rgba(106,31,168,.35)}
+.pill-green{background:rgba(34,139,80,.15);color:#6fe09a;border:1px solid rgba(34,139,80,.3)}
+
+/* NOTICE */
+.notice{
+  background:rgba(224,184,74,.08);
+  border:1px solid rgba(224,184,74,.25);
+  border-radius:10px;
+  padding:.75rem 1rem;
+  font-size:.8rem;
+  color:var(--gold2);
+  margin:.8rem 0;
+}
+
+ul.fancy-list{padding-left:0;list-style:none}
+ul.fancy-list li{
+  padding:.25rem 0 .25rem 1.4rem;
+  position:relative;
+  font-size:.83rem;
+  color:var(--txt2);
+}
+ul.fancy-list li::before{
+  content:'✦';
+  position:absolute;
+  left:0;
+  color:var(--mag);
+  font-size:.65rem;
+  top:.35rem;
+}
+
+/* HORIZONTAL CARDS — catalog only */
+#catalog .product-card{
+  display:flex;
+  flex-direction:row;
+  gap:0;
+  padding:0;
+  overflow:hidden;
+}
+#catalog .product-card::after{display:none}
+#catalog .pc-left{
+  width:230px;
+  flex-shrink:0;
+  background:linear-gradient(160deg,rgba(122,16,64,.25) 0%,rgba(30,13,46,.9) 100%);
+  border-right:1px solid var(--bdr2);
+  padding:1.2rem 1.1rem;
+  display:flex;
+  flex-direction:column;
+  gap:.6rem;
+}
+#catalog .pc-right{
+  flex:1;
+  min-width:0;
+  padding:1.2rem 1.4rem;
+  display:flex;
+  flex-direction:column;
+  gap:.7rem;
+}
+#catalog .product-name{font-size:.95rem}
+#catalog .product-meta{margin:0}
+#catalog .product-details{gap:.55rem}
+#catalog .shop-links{margin-top:auto;padding-top:.5rem}
+
+@media(max-width:640px){
+  #catalog .product-card{flex-direction:column}
+  #catalog .pc-left{width:100%;border-right:none;border-bottom:1px solid var(--bdr2)}
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <p class="header-sparkle">✦ a curated beauty sanctuary ✦</p>
+  <h1>My Self-Care Ritual</h1>
+  <p>Hair · Skin · Makeup · All in One Darling Place 🕷️</p>
+</header>
+
+<!-- SECTION NAV -->
+<nav class="section-nav" id="sectionNav">
+  <div class="nav-scroll">
+    <button class="nav-btn active" onclick="showSection('hair',this)">💇 Hair Care</button>
+    <button class="nav-btn" onclick="showSection('skin',this)">🧬 Skin Guide</button>
+    <button class="nav-btn" onclick="showSection('morning',this)">☀️ Morning</button>
+    <button class="nav-btn" onclick="showSection('evening',this)">🌙 Evening</button>
+    <button class="nav-btn" onclick="showSection('midday',this)">🕐 Mid-Day</button>
+    <button class="nav-btn" onclick="showSection('makeup',this)">💄 Makeup</button>
+    <button class="nav-btn" onclick="showSection('catalog',this)">🛍️ Catalog</button>
+  </div>
+  <button class="theme-toggle" onclick="toggleTheme()" id="themeBtn">
+    <span class="toggle-icon" id="themeIcon">☀️</span>
+    <span id="themeLabel">Light</span>
+  </button>
+</nav>
+
+<main>
+
+<!-- ═══════════════════════ HAIR CARE ═══════════════════════ -->
+<section class="section active" id="hair">
+  <h2 class="section-title"><span class="section-icon">💇</span> Hair Care Routine</h2>
+
+  <div class="routine-header">
+    <h3>Your Wash Day Ritual</h3>
+    <p>A step-by-step guide to your hair products — from shampoo to finishing serum.</p>
+  </div>
+
+  <div class="tip-box">
+    <span class="tip-icon">💡</span>
+    <p class="tip-text"><strong>Wash Day Order:</strong> Shampoo → Conditioner → (Weekly) Hair Mask → Rinse → Apply Hair Vitamin while damp → Finishing Serum on dry/damp hair.</p>
+  </div>
+
+  <h3 class="gold-label">Step-by-Step Wash Day</h3>
+  <div class="steps-container">
+    <div class="step">
+      <div class="step-num">1</div>
+      <div class="step-content">
+        <div class="step-title">Pre-Wash — Wet Hair Thoroughly</div>
+        <div class="step-desc">Rinse hair completely with lukewarm water before applying shampoo. Warm water opens the hair cuticle and loosens buildup for a more effective cleanse.</div>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <div class="step-content">
+        <div class="step-title">Shampoo — Emeron Nutritive Shampoo Anti Ketombe (BT21 Edition)</div>
+        <div class="step-desc">Dispense a coin-sized amount (or more for longer hair). Lather between palms first, then apply to scalp. Massage gently with fingertips (not nails) in circular motions for 1–2 minutes to stimulate circulation and lift buildup. Rinse thoroughly.</div>
+        <span class="step-product">✦ Emeron BT21 Anti-Dandruff Shampoo</span>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <div class="step-content">
+        <div class="step-title">Condition — Pantene Pro-Vitamin Conditioner</div>
+        <div class="step-desc">Apply from mid-lengths to ends only — avoid the scalp to prevent greasiness. Leave on for 2–3 minutes while you do other shower tasks. Use a wide-tooth comb to distribute evenly if detangling. Rinse with cool water (seals the cuticle and adds shine).</div>
+        <span class="step-product">✦ Pantene Pro-Vitamin Conditioner</span>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">4</div>
+      <div class="step-content">
+        <div class="step-title">🗓️ Weekly Treatment — TSUBAKI Premium Ex Repair Mask <span class="pill pill-gold">1–2× per week</span></div>
+        <div class="step-desc">After shampooing (skip conditioner on mask days), apply generously from mid-lengths to tips. Leave on for 3–5 minutes. The camellia oil penetrates deeply to repair and restore shine. Rinse completely with cool water.</div>
+        <span class="step-product">✦ TSUBAKI Premium Ex Repair Mask</span>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">5</div>
+      <div class="step-content">
+        <div class="step-title">Post-Wash — Emeron Hair Vitamin Soft & Smooth (Pink) <span class="pill pill-pink">Leave-in</span></div>
+        <div class="step-desc">Gently towel-blot hair (no rubbing!). While hair is still damp, apply a small amount of the hair vitamin focusing on mid-lengths and ends. Do NOT rinse. This acts as a leave-in treatment to smooth frizz and protect during drying.</div>
+        <span class="step-product">✦ Emeron Hair Vitamin Soft & Smooth</span>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">6</div>
+      <div class="step-content">
+        <div class="step-title">Finishing — TRESemmé Keratin Smooth Shine Serum</div>
+        <div class="step-desc">Apply to damp or dry hair. Warm a pea-sized amount between palms and work through mid-lengths to ends. Avoid roots. Can be applied before blow-drying (heat protection), before styling, or after styling to tame frizz and boost shine. A little goes a long way!</div>
+        <span class="step-product">✦ TRESemmé Keratin Smooth Shine Serum</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+  <h3 class="gold-label">Your Hair Products</h3>
+  <div class="grid-2">
+
+    <div class="product-card">
+      <div class="product-header">
+        <div class="product-name">Emeron Nutritive Shampoo Anti Ketombe <br><span style="color:var(--txt2);font-size:.85em">(BT21 Edition)</span></div>
+        <span class="product-badge">Shampoo</span>
+      </div>
+      <div class="product-meta">
+        <span class="tag">Anti-Dandruff</span><span class="tag">Nourishing</span><span class="tag">All Hair Types</span>
+      </div>
+      <div class="product-details">
+        <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Controls dandruff, nourishes scalp & strands, leaves hair fragrant and clean without stripping moisture</span></div>
+        <div class="detail-row"><span class="detail-icon">🧪</span><span class="detail-label">Key Ingredients</span><span class="detail-text">Zinc Pyrithione (anti-fungal / anti-dandruff), nutritive vitamins, mild surfactants</span></div>
+        <div class="detail-row"><span class="detail-icon">🕐</span><span class="detail-label">How Often</span><span class="detail-text">2–3× per week, or as needed</span></div>
+        <div class="detail-row"><span class="detail-icon">💡</span><span class="detail-label">Pro Tip</span><span class="detail-text">Focus lather on scalp, not lengths. Double cleanse if hair is very dirty or has heavy product buildup</span></div>
+      </div>
+      <div class="shop-links">
+        <a href="https://www.tokopedia.com/search?st=product&q=emeron+nutritive+shampoo+anti+ketombe+bt21" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
+        <a href="https://shopee.co.id/search?keyword=emeron+nutritive+shampoo+anti+ketombe+bt21" target="_blank" class="shop-btn shopee">🛒 Shopee</a>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <div class="product-header">
+        <div class="product-name">Pantene Pro-Vitamin Conditioner</div>
+        <span class="product-badge">Conditioner</span>
+      </div>
+      <div class="product-meta">
+        <span class="tag">Strengthening</span><span class="tag">Detangling</span><span class="tag">Shine-Boosting</span>
+      </div>
+      <div class="product-details">
+        <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Reduces breakage up to 98%, deeply nourishes, detangles, adds luminous shine, and leaves hair soft and manageable</span></div>
+        <div class="detail-row"><span class="detail-icon">🧪</span><span class="detail-label">Key Ingredients</span><span class="detail-text">Pro-Vitamin B5 (Panthenol) — penetrates the hair shaft to plump and strengthen from within</span></div>
+        <div class="detail-row"><span class="detail-icon">⚠️</span><span class="detail-label">Application</span><span class="detail-text">Roots to mid-length only. Never on scalp to avoid greasiness. Rinse with cool water for best shine.</span></div>
+        <div class="detail-row"><span class="detail-icon">💡</span><span class="detail-label">Pro Tip</span><span class="detail-text">Use a wide-tooth comb to distribute through strands during the 2–3 min wait time</span></div>
+      </div>
+      <div class="shop-links">
+        <a href="https://www.tokopedia.com/search?st=product&q=pantene+pro+vitamin+conditioner" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
+        <a href="https://shopee.co.id/search?keyword=pantene+pro+vitamin+conditioner" target="_blank" class="shop-btn shopee">🛒 Shopee</a>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <div class="product-header">
+        <div class="product-name">Emeron Hair Vitamin Soft & Smooth <span style="color:var(--mag3);">(🩷 Pink)</span></div>
+        <span class="product-badge purp">Leave-In</span>
+      </div>
+      <div class="product-meta">
+        <span class="tag">Leave-In</span><span class="tag">Anti-Frizz</span><span class="tag">Softening</span>
+      </div>
+      <div class="product-details">
+        <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Smooths frizz, softens strands, adds a protective layer to hair cuticles, makes hair silky and easy to manage</span></div>
+        <div class="detail-row"><span class="detail-icon">🧪</span><span class="detail-label">Key Ingredients</span><span class="detail-text">Hair vitamins, conditioning agents, light silicones for smoothing and shine</span></div>
+        <div class="detail-row"><span class="detail-icon">⚠️</span><span class="detail-label">Important</span><span class="detail-text">DO NOT rinse out. Apply to damp hair after towel-blotting</span></div>
+        <div class="detail-row"><span class="detail-icon">💡</span><span class="detail-label">Pro Tip</span><span class="detail-text">Avoid roots. Concentrate on ends where hair is driest and most prone to frizz</span></div>
+      </div>
+      <div class="shop-links">
+        <a href="https://www.tokopedia.com/search?st=product&q=emeron+hair+vitamin+soft+smooth+pink" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
+        <a href="https://shopee.co.id/search?keyword=emeron+hair+vitamin+soft+smooth+pink" target="_blank" class="shop-btn shopee">🛒 Shopee</a>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <div class="product-header">
+        <div class="product-name">TSUBAKI Premium Ex Repair Mask</div>
+        <span class="product-badge gold">Mask</span>
+      </div>
+      <div class="product-meta">
+        <span class="tag">Deep Repair</span><span class="tag">Japanese Formula</span><span class="tag">Weekly</span><span class="tag">Camellia Oil</span>
+      </div>
+      <div class="product-details">
+        <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Intensely repairs damage, restores elasticity, adds mirror-like shine, reduces split ends, and deeply moisturizes each strand</span></div>
+        <div class="detail-row"><span class="detail-icon">🧪</span><span class="detail-label">Key Ingredients</span><span class="detail-text">Tsubaki (Camellia) Oil — rich in Oleic acid which mimics hair's natural lipids and penetrates the cortex; Japanese botanical extracts</span></div>
+        <div class="detail-row"><span class="detail-icon">🕐</span><span class="detail-label">How Often</span><span class="detail-text">1–2× per week. Use in place of conditioner on mask days</span></div>
+        <div class="detail-row"><span class="detail-icon">💡</span><span class="detail-label">Pro Tip</span><span class="detail-text">Apply, then wrap hair in a warm towel or shower cap for 5 mins to amplify penetration. Rinse cold for max shine.</span></div>
+      </div>
+      <div class="shop-links">
+        <a href="https://www.tokopedia.com/search?st=product&q=tsubaki+premium+ex+repair+mask" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
+        <a href="https://shopee.co.id/search?keyword=tsubaki+premium+ex+repair+mask" target="_blank" class="shop-btn shopee">🛒 Shopee</a>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <div class="product-header">
+        <div class="product-name">TRESemmé Keratin Smooth Shine Serum</div>
+        <span class="product-badge">Finishing</span>
+      </div>
+      <div class="product-meta">
+        <span class="tag">Keratin</span><span class="tag">Heat Protection</span><span class="tag">Anti-Frizz</span><span class="tag">Shine</span>
+      </div>
+      <div class="product-details">
+        <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Smooths frizz for up to 72h, imparts glossy shine, provides heat protection during blow-drying or styling, strengthens hair surface</span></div>
+        <div class="detail-row"><span class="detail-icon">🧪</span><span class="detail-label">Key Ingredients</span><span class="detail-text">Keratin — fills gaps in damaged cuticles; silicones coat and smooth the hair shaft surface</span></div>
+        <div class="detail-row"><span class="detail-icon">⚠️</span><span class="detail-label">Application</span><span class="detail-text">Warm 1–2 pumps between palms, smooth through mid-lengths to tips on damp OR dry hair</span></div>
+        <div class="detail-row"><span class="detail-icon">💡</span><span class="detail-label">Pro Tip</span><span class="detail-text">Less is more! Avoid roots. On non-wash days, rub a tiny amount on palms to tame flyaways</span></div>
+      </div>
+      <div class="shop-links">
+        <a href="https://www.tokopedia.com/search?st=product&q=tresemme+keratin+smooth+shine+serum" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
+        <a href="https://shopee.co.id/search?keyword=tresemme+keratin+smooth+shine+serum" target="_blank" class="shop-btn shopee">🛒 Shopee</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ SKIN GUIDE ═══════════════════════ -->
+<section class="section" id="skin">
+  <h2 class="section-title"><span class="section-icon">🧬</span> Combination Skin Guide</h2>
+
+  <div class="info-grid">
+    <div class="info-card">
+      <div class="info-card-icon">🫦</div>
+      <div class="info-card-title">T-Zone (Oily)</div>
+      <p>Forehead, nose & chin produce excess sebum. Prone to enlarged pores, blackheads, and shine throughout the day.</p>
+    </div>
+    <div class="info-card">
+      <div class="info-card-icon">🌸</div>
+      <div class="info-card-title">Cheeks (Normal to Dry)</div>
+      <p>Cheeks may feel tight, rough, or flaky, especially in AC environments. They need hydration without added oil.</p>
+    </div>
+    <div class="info-card">
+      <div class="info-card-icon">⚖️</div>
+      <div class="info-card-title">The Challenge</div>
+      <p>Products that moisturize the dry zones may clog oily areas. Balancing act is key — hydrate without overgreasing.</p>
+    </div>
+    <div class="info-card">
+      <div class="info-card-icon">💧</div>
+      <div class="info-card-title">Main Goal</div>
+      <p>Keep all zones hydrated, control T-zone oil, strengthen skin barrier, and brighten/even skin tone.</p>
+    </div>
+  </div>
+
+  <div class="tip-box">
+    <span class="tip-icon">🕷️</span>
+    <p class="tip-text"><strong>Combination Skin Golden Rules:</strong> Always use <strong>low pH cleansers</strong> to preserve your barrier. Layer from <strong>thinnest to thickest</strong> consistency. Use <strong>lightweight gel moisturizers</strong> on T-zone and slightly richer ones on dry cheeks. <strong>Sunscreen every single day</strong> — non-negotiable, darling.</p>
+  </div>
+
+  <h3 class="gold-label">Ingredient Guide for Your Skin</h3>
+  <div class="grid-2">
+    <div class="card">
+      <div style="font-weight:600;color:var(--mag2);margin-bottom:.7rem;font-family:'Playfair Display',serif;">💚 Loves Your Skin</div>
+      <ul class="fancy-list">
+        <li><strong>Centella Asiatica</strong> — Calms, heals, and strengthens barrier (great for combo/acne-prone)</li>
+        <li><strong>Niacinamide</strong> — Controls sebum, minimizes pores, brightens dark spots</li>
+        <li><strong>Hyaluronic Acid</strong> — Hydrates all zones without adding oil</li>
+        <li><strong>Ceramides</strong> — Rebuilds and maintains the protective skin barrier</li>
+        <li><strong>Snail Mucin</strong> — Repairs, hydrates, and evens skin texture gently</li>
+        <li><strong>Low pH formulas</strong> — Preserve your skin's natural acid mantle (4.5–5.5)</li>
+        <li><strong>Gel textures</strong> — Hydrate without heaviness, perfect for combo skin</li>
+        <li><strong>Betaine</strong> — Gentle humectant, draws moisture into skin without greasiness</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div style="font-weight:600;color:var(--mag2);margin-bottom:.7rem;font-family:'Playfair Display',serif;">⚠️ Use With Care</div>
+      <ul class="fancy-list">
+        <li><strong>Heavy oils & butters</strong> — Can clog pores in T-zone (use on dry cheeks only if needed)</li>
+        <li><strong>Alcohol-heavy toners</strong> — Can strip moisture and trigger more oil production</li>
+        <li><strong>Thick, occlusive creams</strong> — Great for dry patches but use sparingly on T-zone</li>
+        <li><strong>Over-exfoliating</strong> — Disrupts barrier; limit to 1–2× per week max</li>
+        <li><strong>Skipping sunscreen</strong> — Makes hyperpigmentation and oiliness worse</li>
+        <li><strong>Multiple actives at once</strong> — Introduce one new active at a time to avoid irritation</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+  <h3 class="gold-label">Product Suitability for Your Skin</h3>
+  <div class="notice">✨ All your current products are well-suited for combination skin. Here's why each one works for your skin type:</div>
+  <div class="grid-2">
+    <div class="card">
+      <div style="font-weight:600;color:var(--gold2);margin-bottom:.5rem">🧴 Cleansers</div>
+      <ul class="fancy-list">
+        <li><strong>SOME BY MI Low pH Gel Cleanser</strong> — pH ~5.5, won't strip your barrier ✓</li>
+        <li><strong>Somethinc Low pH Gentle Cleanser</strong> — Gentle formula, maintains acid mantle ✓</li>
+        <li><strong>Pond's Biome Gel Cera-Hyamino</strong> — Ceramides protect the barrier while cleansing ✓</li>
+        <li><strong>Glad2Glow Micellar Water</strong> — Perfect first cleanse, non-stripping ✓</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div style="font-weight:600;color:var(--gold2);margin-bottom:.5rem">💧 Toners & Serums</div>
+      <ul class="fancy-list">
+        <li><strong>SOME BY MI Snail Truecica Toner</strong> — Hydrating + repairing, not drying ✓</li>
+        <li><strong>SKIN1004 Centella Ampoule</strong> — Calming, perfect for sensitized combo skin ✓</li>
+        <li><strong>Pond's Bright Miracle Serum</strong> — Brightening for uneven combo skin tone ✓</li>
+        <li><strong>Pond's Night Serum</strong> — Repairs overnight without clogging pores ✓</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div style="font-weight:600;color:var(--gold2);margin-bottom:.5rem">🫙 Moisturizers</div>
+      <ul class="fancy-list">
+        <li><strong>Somethinc Ceramic Skin Gel</strong> — Lightweight gel, ideal for T-zone ✓</li>
+        <li><strong>Originote Hyalucera</strong> — Hydrating without heaviness ✓</li>
+        <li><strong>Glad2Glow Ceramide</strong> — Barrier-building, use on drier cheek areas ✓</li>
+        <li><strong>Skin1004 Capsule Cream</strong> — Lightweight + brightening for overall face ✓</li>
+        <li><strong>Glad2Glow Pomegranate Niacinamide</strong> — Brightening + sebum-control, perfect for combo skin ✓</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div style="font-weight:600;color:var(--gold2);margin-bottom:.5rem">🌞 Sunscreens</div>
+      <ul class="fancy-list">
+        <li><strong>YOU Sunbrella SPF 30 PA+++</strong> — Daily protection, suitable for combo skin ✓</li>
+        <li><strong>Bening's Spray SPF</strong> — Great for reapplication on top of makeup ✓</li>
+        <li><strong>Pond's UV Miracle SPF 35 PA+++</strong> — Protects + brightens in one step ✓</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ MORNING ROUTINE ═══════════════════════ -->
+<section class="section" id="morning">
+  <h2 class="section-title"><span class="section-icon">☀️</span> Morning Skincare Routine</h2>
+
+  <div class="routine-header">
+    <h3>☀️ Rise & Glow</h3>
+    <p>A lightweight, protective morning routine for combination skin — hydrate, protect, repeat.</p>
+  </div>
+
+  <div class="tip-box">
+    <span class="tip-icon">💡</span>
+    <p class="tip-text"><strong>Morning Principle:</strong> Your AM routine focuses on <strong>protecting</strong> what you repaired overnight. Keep it lightweight so makeup layers smoothly on top. Sunscreen is the final & most important step — always.</p>
+  </div>
+
+  <div class="steps-container">
+    <div class="step">
+      <div class="step-num">1</div>
+      <div class="step-content">
+        <div class="step-title">Cleanse <span class="pill pill-purp">Pick ONE</span></div>
+        <div class="step-desc">In the morning, a gentle cleanse (or even just water rinse if skin isn't oily upon waking) is enough. Use a low pH cleanser to not strip the barrier your nighttime routine built.</div>
+        <span class="step-product">Option A — Somethinc Low pH Gentle Cleanser</span><br>
+        <span class="step-product">Option B — Pond's Biome Gel Cera-Hyamino Gentle Cleanser</span><br>
+        <span class="step-product">Option C — SOME BY MI Snail Truecica Low pH Gel Cleanser</span>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <div class="step-content">
+        <div class="step-title">Tone — SOME BY MI Snail Truecica Miracle Repair Toner</div>
+        <div class="step-desc">Pour a few drops on a cotton pad or pat directly with palms onto clean skin. This preps skin to absorb the next layers better, provides hydration, and begins the repair cycle. Pat gently — don't rub.</div>
+        <span class="step-product">✦ SOME BY MI Snail Truecica Toner</span>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <div class="step-content">
+        <div class="step-title">Treat — SKIN1004 Madagascar Centella Ampoule</div>
+        <div class="step-desc">Dispense 2–3 drops and press gently into skin, focusing on any red, irritated, or active breakout areas. The centella asiatica instantly calms and reinforces your skin barrier. Let it absorb for 30 seconds.</div>
+        <span class="step-product">✦ SKIN1004 Madagascar Centella Ampoule</span>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">4</div>
+      <div class="step-content">
+        <div class="step-title">Moisturize <span class="pill pill-purp">Pick ONE or Layer</span></div>
+        <div class="step-desc">Choose a lightweight gel moisturizer for AM. For oily T-zone: use gel formula. For drier cheeks: can layer a bit more. Apply with upward patting motions. Wait 1 min before sunscreen.</div>
+        <span class="step-product">Best for AM — Somethinc Ceramic Skin Moisturizer Gel (lightest)</span><br>
+        <span class="step-product">Alternative — The Originote Hyalucera Moisturizer</span><br>
+        <span class="step-product">Brightening AM Pick — Glad2Glow Pomegranate Niacinamide Moisturizer</span><br>
+        <span class="step-product">Option — Skin1004 Tone Brightening Capsule Cream (moisturizer + brightening)</span>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">5</div>
+      <div class="step-content">
+        <div class="step-title">☀️ SUNSCREEN — The Most Important Step <span class="pill pill-pink">Never Skip</span></div>
+        <div class="step-desc">Apply a generous amount (1/4 teaspoon for face) as the very last skincare step. Wait 2–3 minutes before applying makeup. Sunscreen protects against UV-induced hyperpigmentation, premature aging, and worsening acne. Reapply every 2h when outdoors.</div>
+        <span class="step-product">Best All-Round — Pond's UV Miracle Protect & Repair Bright SPF 35 PA+++ (also brightens!)</span><br>
+        <span class="step-product">Alternative — YOU Sunbrella Sunscreen SPF 30 PA+++</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="notice">⏱️ <strong>Time Estimate:</strong> Full morning routine takes 5–10 minutes. Allow 2–3 minutes between layers for better absorption.</div>
+</section>
+
+<!-- ═══════════════════════ EVENING ROUTINE ═══════════════════════ -->
+<section class="section" id="evening">
+  <h2 class="section-title"><span class="section-icon">🌙</span> Evening Skincare Routine</h2>
+
+  <div class="routine-header">
+    <h3>🌙 Repair & Restore</h3>
+    <p>Your PM routine is all about cleansing the day away and feeding your skin while you sleep.</p>
+  </div>
+
+  <div class="tip-box">
+    <span class="tip-icon">🌟</span>
+    <p class="tip-text"><strong>Evening Principle:</strong> Skin repairs itself from 10pm–2am. Use this window wisely — a <strong>double cleanse</strong> removes every trace of SPF & makeup, then layering from thin to thick allows active ingredients to work overnight without interference.</p>
+  </div>
+
+  <div class="steps-container">
+    <div class="step">
+      <div class="step-num">1</div>
+      <div class="step-content">
+        <div class="step-title">First Cleanse — Makeup & SPF Removal</div>
+        <div class="step-desc">Saturate a cotton pad with micellar water and gently sweep across face, eyes, and lips. No harsh rubbing — let the micellar molecules lift makeup away. Repeat until the cotton pad comes away clean. No rinse needed (or rinse lightly with water).</div>
+        <span class="step-product">✦ Glad2Glow Cherry Blossom Betaine Micellar Water</span>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <div class="step-content">
+        <div class="step-title">Second Cleanse — Deep Clean <span class="pill pill-purp">Pick ONE</span></div>
+        <div class="step-desc">Wet face, apply cleanser, gently massage for 60 seconds to remove any residual makeup, SPF, sebum, and pollution. Rinse thoroughly with lukewarm water. This two-cleanse method ensures nothing is left to clog pores overnight.</div>
+        <span class="step-product">Best — SOME BY MI Snail Truecica Low pH Gel Cleanser (repairs while cleansing)</span><br>
+        <span class="step-product">Gentle Alt — Pond's Biome Gel Cera-Hyamino Gentle Cleanser</span><br>
+        <span class="step-product">Alternative — Somethinc Low pH Gentle Cleanser</span>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <div class="step-content">
+        <div class="step-title">Tone — SOME BY MI Snail Truecica Miracle Repair Toner</div>
+        <div class="step-desc">Pat onto skin while slightly damp for better penetration. Balances skin's pH after cleansing, hydrates, and preps for active serums. The snail mucin starts the repair process immediately.</div>
+        <span class="step-product">✦ SOME BY MI Snail Truecica Toner</span>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">4</div>
+      <div class="step-content">
+        <div class="step-title">Ampoule — SKIN1004 Centella Ampoule</div>
+        <div class="step-desc">Press 2–3 drops into skin. Especially beneficial after a long day — it calms any inflammation, redness, or irritation from sun exposure or pollution.</div>
+        <span class="step-product">✦ SKIN1004 Madagascar Centella Ampoule</span>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">5</div>
+      <div class="step-content">
+        <div class="step-title">Brightening Serum — Pond's Bright Miracle Ultimate Clarity Night Serum</div>
+        <div class="step-desc">Apply 2–3 drops or the recommended amount to entire face. The night serum works while you sleep to fade dark spots, even skin tone, and boost cell turnover. Specifically formulated with nighttime repair in mind. Let absorb 1 minute.</div>
+        <span class="step-product">✦ Pond's Bright Miracle Ultimate Clarity Night Serum</span>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">6</div>
+      <div class="step-content">
+        <div class="step-title">Moisturize <span class="pill pill-purp">Pick ONE or Combine</span></div>
+        <div class="step-desc">PM is the time to use slightly richer moisturizers. Apply to whole face. For very dry cheeks, layer a bit more on those areas. For T-zone, a lighter application is fine.</div>
+        <span class="step-product">Richer — Glad2Glow Ceramide Moisturizer (rebuilds barrier overnight)</span><br>
+        <span class="step-product">Balanced — The Originote Hyalucera Moisturizer (hydrating, all zones)</span><br>
+        <span class="step-product">Brightening — Glad2Glow Pomegranate Niacinamide Moisturizer (pairs with night serum)</span><br>
+        <span class="step-product">Brightening — Skin1004 Tone Brightening Capsule Cream</span>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">7</div>
+      <div class="step-content">
+        <div class="step-title">Final Seal (Optional) — Pond's Bright Miracle Cream</div>
+        <div class="step-desc">Use as the last step to lock in all the layers beneath. The cream seals moisture and continues brightening work overnight. Apply a thin layer on top of your moisturizer 2–3 nights per week for best results — especially helpful on drier cheek areas.</div>
+        <span class="step-product">✦ Pond's Bright Miracle Ultimate Clarity Cream</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="notice">🌙 <strong>Sweet Dreams Tip:</strong> Change your pillowcase 2× per week. Sleep on your back if possible. A silk or satin pillowcase reduces friction and keeps your products where they belong — on your face, not the pillow.</div>
+</section>
+
+<!-- ═══════════════════════ MID-DAY ═══════════════════════ -->
+<section class="section" id="midday">
+  <h2 class="section-title"><span class="section-icon">🕐</span> Mid-Day Touch-Up & Reapplication</h2>
+
+  <div class="routine-header">
+    <h3>✨ The 2-Hour SPF Reminder</h3>
+    <p>Sun protection only lasts 2 hours of direct sun exposure. Reapplication keeps you protected all day.</p>
+  </div>
+
+  <div class="tip-box">
+    <span class="tip-icon">☀️</span>
+    <p class="tip-text"><strong>When to Reapply:</strong> Every <strong>2 hours outdoors</strong>, after sweating heavily, or after swimming. Indoors near windows — reapply every 4 hours. Your Bening's Spray sunscreen is your best friend here because it goes over makeup without disturbing it.</p>
+  </div>
+
+  <div class="steps-container">
+    <div class="step">
+      <div class="step-num">1</div>
+      <div class="step-content">
+        <div class="step-title">Blot Excess Oil First</div>
+        <div class="step-desc">Use blotting paper or tissue on T-zone to remove excess sebum. Do NOT rub — press and lift. This prevents you from streaking your makeup. Blotting first also helps the sunscreen spray adhere better.</div>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <div class="step-content">
+        <div class="step-title">Reapply Sunscreen Over Makeup</div>
+        <div class="step-desc">Shake the Bening's Sunscreen Spray well. Hold 15–20cm from face, close your eyes, and mist evenly across the face. Let it dry naturally (1–2 min). Do not wipe. This method reapplies SPF without disturbing your makeup.</div>
+        <span class="step-product">✦ Bening's Sunscreen Spray by Dr. Oky Pratama</span>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <div class="step-content">
+        <div class="step-title">Touch Up Makeup (If Needed)</div>
+        <div class="step-desc">Once the spray has dried, do a quick makeup refresh. Light press of cushion on areas that need coverage, a small pat of loose powder on T-zone to mattify. Keep it minimal — less is more for reapplication to avoid cakey buildup.</div>
+        <span class="step-product">Cushion touch-up → TIRTIR, SKINTIFIC, or TIMEPHORIA</span><br>
+        <span class="step-product">Powder touch-up → Second Date Translucent Loose Powder</span>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">4</div>
+      <div class="step-content">
+        <div class="step-title">Lip & Setting Refresh</div>
+        <div class="step-desc">Reapply lip color if needed. Set everything with a light mist of your setting spray — hold 25–30cm away and spritz in a T-motion or circular motion. Do not touch until dry.</div>
+        <span class="step-product">Setting Spray — PIXY Aqua-Beauty Matte-Finish OR L'ORÉAL Infallible 3-Second Mist</span><br>
+        <span class="step-product">Lip Refresh — any lip product from your collection</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+  <h3 class="gold-label">Mid-Day Essentials Pouch Checklist</h3>
+  <div class="card">
+    <ul class="fancy-list">
+      <li>🌞 <strong>Bening's Sunscreen Spray</strong> — SPF reapplication without disturbing makeup</li>
+      <li>📄 <strong>Blotting paper</strong> — Control T-zone shine before reapplication</li>
+      <li>💄 <strong>One cushion</strong> (whichever you're using that day) — spot coverage touch-up</li>
+      <li>🌫️ <strong>Second Date Loose Powder</strong> — quick mattify on T-zone if needed</li>
+      <li>💋 <strong>Lip product of the day</strong> — refresh after meals</li>
+      <li>✨ <strong>Setting mist</strong> (PIXY or L'ORÉAL) — final lock in</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ═══════════════════════ MAKEUP ═══════════════════════ -->
+<section class="section" id="makeup">
+  <h2 class="section-title"><span class="section-icon">💄</span> Makeup Routine</h2>
+
+  <div class="routine-header">
+    <h3>💄 Getting Glam</h3>
+    <p>A detailed step-by-step guide to your full makeup look — from skin prep to the final spritz.</p>
+  </div>
+
+  <div class="tip-box">
+    <span class="tip-icon">🕷️</span>
+    <p class="tip-text"><strong>Makeup Golden Rule:</strong> Always start with completed, fully-set skincare (wait at least 3 minutes after sunscreen). Apply from lightest coverage to highest coverage. Set each layer to prevent migration. Finish with a setting mist to unify everything.</p>
+  </div>
+
+  <!-- FULL MAKEUP STEP BY STEP -->
+  <h3 class="gold-label">Full Glam — Step by Step</h3>
+
+  <div class="makeup-step">
+    <div class="makeup-icon">🎨</div>
+    <div class="makeup-info">
+      <div class="makeup-title">Step 1 — Skin Prep (After Skincare + SPF)</div>
+      <div class="makeup-desc">Skincare must be fully absorbed and set. Wait 3–5 minutes after sunscreen. Your skin should feel comfortable — not too tacky, not too dry. If skin feels tight, apply a tiny bit more moisturizer to dry areas.</div>
+    </div>
+  </div>
+
+  <div class="makeup-step">
+    <div class="makeup-icon">🪄</div>
+    <div class="makeup-info">
+      <div class="makeup-title">Step 2 — Concealer & Base Brightening (ONLYOU Concealer Brightening & Isolating BB Cream)</div>
+      <div class="makeup-desc">This is a concealer and BB cream in one! Apply under eyes, on any blemishes, and on uneven skin tone areas. Blend with fingertips or a damp beauty sponge using a patting motion (not swiping). Can also be used as an all-over base for lighter coverage days.</div>
+    </div>
+  </div>
+
+  <div class="makeup-step">
+    <div class="makeup-icon">✨</div>
+    <div class="makeup-info">
+      <div class="makeup-title">Step 3 — Serum Skin Tint (ESQA Minimalist Blurring Serum Skin Tint — Vanilla)</div>
+      <div class="makeup-desc">Apply 1–2 pumps all over face using fingertips, a brush, or sponge. This gives a lightweight, skin-like finish. Great for skin-first, no-makeup makeup days. Layer with cushion on top for more coverage if needed. The serum formula also hydrates while you wear it.</div>
+    </div>
+  </div>
+
+  <details>
+    <summary>💡 Choosing Your Base: Skin Tint vs Cushion vs Both?</summary>
+    <div class="details-body">
+      <strong style="color:var(--gold2)">Option A — Skin Tint Only (Lightest, most natural):</strong> ESQA Skin Tint alone for a dewy, glass-skin look. Best for low-key days or when skin is behaving well.<br><br>
+      <strong style="color:var(--gold2)">Option B — Cushion Only (Medium coverage):</strong> Skip skin tint and go straight to your cushion of choice. Best for days when you need more coverage.<br><br>
+      <strong style="color:var(--gold2)">Option C — Skin Tint + Cushion (Most common, buildable):</strong> Apply skin tint first as a base, then press cushion on top where needed. This gives skin-like coverage without looking heavy.<br><br>
+      <strong style="color:var(--gold2)">Option D — ONLYOU BB + Cushion:</strong> Use ONLYOU as a targeted concealer/base, then press cushion foundation on top for full coverage blending.
+    </div>
+  </details>
+
+  <div class="makeup-step">
+    <div class="makeup-icon">🌟</div>
+    <div class="makeup-info">
+      <div class="makeup-title">Step 4 — Cushion Foundation <span class="pill pill-pink">Pick ONE per day</span></div>
+      <div class="makeup-desc">
+        Dip the cushion puff into the product and press (never swipe!) onto skin. Start from center face and blend outward. Build coverage by pressing additional layers — don't go back and forth.
+        <br><br>
+        <strong style="color:var(--gold2)">• SKINTIFIC Cover Glow Perfect Cushion (Vanilla)</strong> — Glowy, glow-filter finish. Best for skin-first looks.<br>
+        <strong style="color:var(--gold2)">• TIRTIR Mask Fit Red Cushion (17C Porcelain)</strong> — Glass skin, high-coverage, satin finish. Buildable coverage. Iconic red cushion formula.<br>
+        <strong style="color:var(--gold2)">• TIMEPHORIA Timeless Lumina Matte Perfection Cushion (Bare / Creme)</strong> — Matte finish, controls T-zone. Best for oily/combo skin or humid days.
+      </div>
+    </div>
+  </div>
+
+  <div class="makeup-step">
+    <div class="makeup-icon">🌸</div>
+    <div class="makeup-info">
+      <div class="makeup-title">Step 5 — Setting Powder (Second Date Loose Powder — Translucent)</div>
+      <div class="makeup-desc">Dip a fluffy brush or powder puff, tap off excess, and press onto T-zone (forehead, nose, chin) to lock foundation and prevent creasing. Use sparingly on cheeks to maintain dewiness. A translucent loose powder is universally flattering and won't change your foundation's color.</div>
+    </div>
+  </div>
+
+  <div class="makeup-step">
+    <div class="makeup-icon">🖌️</div>
+    <div class="makeup-info">
+      <div class="makeup-title">Step 6 — Eyebrows <span class="pill pill-purp">Pick Your Tool</span></div>
+      <div class="makeup-desc">
+        Well-groomed brows frame the entire face. Start from the natural brow shape.<br><br>
+        <strong style="color:var(--gold2)">• Luxcrime Eyebrow Pencil (Dark Brown)</strong> — Great for precise hair-stroke technique. Use light, feathery strokes following brow hair direction.<br>
+        <strong style="color:var(--gold2)">• Azarine Oh! My Brow Definer (Eyeppucino)</strong> — Defined, architectural brow. Micro-tip for precision.<br>
+        <strong style="color:var(--gold2)">• Hanasui Eyebrowtiful Pencil (Brown)</strong> — Natural soft look, easy to use for everyday.
+        <br><br>
+        <em style="color:var(--txt3)">Tip: Brush brows upward with a spoolie first, then draw in sparse areas. Less is more for natural brows.</em>
+      </div>
+    </div>
+  </div>
+
+  <div class="makeup-step">
+    <div class="makeup-icon">👁️</div>
+    <div class="makeup-info">
+      <div class="makeup-title">Step 7 — Eyeshadow (JADED Nine-Color Butter Cheese Eyeshadow Palette)</div>
+      <div class="makeup-desc">
+        This 9-pan warm-toned palette (炫丽九色黄油奶酪眼影盘) offers a full range of warm neutrals — from light champagne and creamy beige to warm terracotta, rich brown, and a deep burgundy.<br><br>
+        <strong style="color:var(--gold2)">Simple Everyday Eye:</strong> Champagne/cream all over lid → Medium brown in crease → Blend well → Light shimmer on inner corner<br><br>
+        <strong style="color:var(--gold2)">Deeper Glam Eye:</strong> Mid-brown on lid → Dark brown in outer V → Blend → Terracotta on crease → Deep color on lower lashline → Shimmer on lid center<br><br>
+        <em style="color:var(--txt3)">Always tap off excess pigment from brush before applying. Build color gradually.</em>
+      </div>
+    </div>
+  </div>
+
+  <div class="makeup-step">
+    <div class="makeup-icon">💋</div>
+    <div class="makeup-info">
+      <div class="makeup-title">Step 8 — Lip Products <span class="pill pill-pink">Pick Your Vibe</span></div>
+      <div class="makeup-desc">
+        <strong style="color:var(--gold2)">Natural & Hydrating:</strong><br>
+        • <strong>SOMETHINC Ceraplump Tinted Lip Balm SPF 25 PA++++</strong> — Hydrates, plumps, and gives a tinted glossy look with SPF protection<br>
+        • <strong>Glad2Glow Brightening Lip Serum (Pumpkin Frost)</strong> — A warm peachy-frost that brightens lips<br>
+        • <strong>Nivea Rich Care & Color (Smoky Rose)</strong> — Moisturizing tinted balm in a muted rose tone<br><br>
+        <strong style="color:var(--gold2)">Bold & Statement:</strong><br>
+        • <strong>Time Phoria Stellar Dust Lip Stain (Shade 04 – Cherrion)</strong> — Long-wearing, deeply pigmented cherry stain<br>
+        • <strong>NPure Glow Up Oil (Marigold Peach)</strong> — A glossy, peachy-warm oil that catches the light beautifully
+      </div>
+    </div>
+  </div>
+
+  <div class="makeup-step">
+    <div class="makeup-icon">🌫️</div>
+    <div class="makeup-info">
+      <div class="makeup-title">Step 9 — Setting & Locking <span class="pill pill-purp">Pick ONE</span></div>
+      <div class="makeup-desc">
+        The final step that locks everything in place and melts the makeup together for a seamless finish.<br><br>
+        <strong style="color:var(--gold2)">• PIXY Aqua-Beauty Protecting Mist (Matte-Finish)</strong> — Controls shine, matte setting, great for oily T-zone. Hold 25–30cm, spritz in T or X shape.<br>
+        <strong style="color:var(--gold2)">• L'ORÉAL Paris Infallible 3-Second Setting Mist</strong> — Long-wear lock, natural satin finish. Great for all-day wear guarantee.
+        <br><br>
+        <em style="color:var(--txt3)">Let each mist dry naturally (1–2 min). Do not touch face after misting.</em>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+  <h3 class="gold-label">Makeup Looks by Occasion</h3>
+  <div class="grid-2">
+    <div class="card">
+      <div style="color:var(--mag2);font-weight:600;font-family:'Playfair Display',serif;margin-bottom:.6rem">🌸 No-Makeup Makeup (Daily)</div>
+      <ul class="fancy-list">
+        <li>ONLYOU BB Cream under eyes + blemishes</li>
+        <li>ESQA Skin Tint (Vanilla) all over</li>
+        <li>SKINTIFIC Cushion pressed lightly</li>
+        <li>Second Date Powder on T-zone only</li>
+        <li>Hanasui or Luxcrime brow pencil, natural strokes</li>
+        <li>Glad2Glow Lip Serum (Pumpkin Frost) or Nivea (Smoky Rose)</li>
+        <li>PIXY Matte Setting Mist</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div style="color:var(--mag2);font-weight:600;font-family:'Playfair Display',serif;margin-bottom:.6rem">💫 Full Glam (Events)</div>
+      <ul class="fancy-list">
+        <li>ONLYOU BB Cream concealing + brightening</li>
+        <li>TIRTIR Red Cushion (17C Porcelain) — full coverage</li>
+        <li>Second Date Powder — generous T-zone set</li>
+        <li>JADED eyeshadow — deeper tones, blended well</li>
+        <li>Azarine Brow Definer (Eyeppucino) — defined, sharp brows</li>
+        <li>Time Phoria Lip Stain (Cherrion) — bold, long-wearing</li>
+        <li>L'ORÉAL Setting Mist — lock all day</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+  <h3 class="gold-label">Your Makeup Products & Shades</h3>
+
+  <div class="product-card">
+    <div class="product-header">
+      <div class="product-name">TIRTIR Mask Fit Red Cushion</div>
+      <span class="product-badge gold">Foundation</span>
+    </div>
+    <div class="product-details">
+      <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Full coverage, glass-skin satin finish, skin-adhering formula that doesn't transfer, long-wearing, buildable</span></div>
+      <div class="detail-row"><span class="detail-icon">👗</span><span class="detail-label">Your Shade</span><span class="detail-text"><strong style="color:var(--gold2)">★ 17C Porcelain</strong> — the coolest, fairest shade in the range. C = Cool undertone (pink/neutral cool).</span></div>
+    </div>
+    <div class="gold-label" style="margin-top:.8rem;margin-bottom:.4rem">Available Shades</div>
+    <div class="shade-grid">
+      <div class="shade"><div class="shade-dot" style="background:#f5ede8"></div><div class="shade-name">17N</div></div>
+      <div class="shade"><div class="shade-dot owned" style="background:#f4ebe9"></div><div class="shade-name owned">17C ★</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#f0e4dc"></div><div class="shade-name">18N</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#ead8c8"></div><div class="shade-name">21N</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#ead5c0"></div><div class="shade-name">21W</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#e3cbb8"></div><div class="shade-name">23N</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#d8c0a8"></div><div class="shade-name">25N</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#ccb098"></div><div class="shade-name">27N</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#c0a088"></div><div class="shade-name">29N</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#a88060"></div><div class="shade-name">35N</div></div>
+    </div>
+    <div class="shop-links">
+      <a href="https://www.tokopedia.com/search?st=product&q=tirtir+mask+fit+red+cushion" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
+      <a href="https://shopee.co.id/search?keyword=tirtir+mask+fit+red+cushion" target="_blank" class="shop-btn shopee">🛒 Shopee</a>
+    </div>
+  </div>
+
+  <div class="product-card">
+    <div class="product-header">
+      <div class="product-name">SKINTIFIC Cover Glow Perfect Cushion Foundation</div>
+      <span class="product-badge">Cushion</span>
+    </div>
+    <div class="product-details">
+      <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Glow-filter radiant finish, medium-full buildable coverage, comfortable wear, skin-care infused formula</span></div>
+      <div class="detail-row"><span class="detail-icon">👗</span><span class="detail-label">Your Shade</span><span class="detail-text"><strong style="color:var(--gold2)">★ Vanilla</strong> — Light fair shade with warm-neutral undertone</span></div>
+    </div>
+    <div class="gold-label" style="margin-top:.8rem;margin-bottom:.4rem">Available Shades</div>
+    <div class="shade-grid">
+      <div class="shade"><div class="shade-dot" style="background:#f6ebe2"></div><div class="shade-name">Ivory</div></div>
+      <div class="shade"><div class="shade-dot owned" style="background:#f2e4d5"></div><div class="shade-name owned">Vanilla ★</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#e8d4be"></div><div class="shade-name">Sand</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#dcc6a8"></div><div class="shade-name">Beige</div></div>
+    </div>
+    <div class="shop-links">
+      <a href="https://www.tokopedia.com/search?st=product&q=skintific+cover+glow+perfect+cushion" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
+      <a href="https://shopee.co.id/search?keyword=skintific+cover+glow+perfect+cushion" target="_blank" class="shop-btn shopee">🛒 Shopee</a>
+    </div>
+  </div>
+
+  <div class="product-card">
+    <div class="product-header">
+      <div class="product-name">TIMEPHORIA Timeless Lumina Matte Perfection Cushion</div>
+      <span class="product-badge purp">Cushion</span>
+    </div>
+    <div class="product-details">
+      <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Matte, long-wear, pore-blurring finish — excellent for humid weather and oily T-zones. Comfortable satin-matte effect.</span></div>
+      <div class="detail-row"><span class="detail-icon">👗</span><span class="detail-label">Your Shades</span><span class="detail-text"><strong style="color:var(--gold2)">★ Bare</strong> (lightest) and <strong style="color:var(--gold2)">★ Creme</strong> (slightly deeper warm)</span></div>
+    </div>
+    <div class="gold-label" style="margin-top:.8rem;margin-bottom:.4rem">Available Shades</div>
+    <div class="shade-grid">
+      <div class="shade"><div class="shade-dot owned" style="background:#f5eade"></div><div class="shade-name owned">Bare ★</div></div>
+      <div class="shade"><div class="shade-dot owned" style="background:#f0e0cc"></div><div class="shade-name owned">Creme ★</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#e6d0b8"></div><div class="shade-name">Natural</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#d8c0a2"></div><div class="shade-name">Sand</div></div>
+    </div>
+    <div class="shop-links">
+      <a href="https://www.tokopedia.com/search?st=product&q=timephoria+timeless+lumina+matte+cushion" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
+      <a href="https://shopee.co.id/search?keyword=timephoria+timeless+lumina+matte+perfection+cushion" target="_blank" class="shop-btn shopee">🛒 Shopee</a>
+    </div>
+  </div>
+
+  <div class="product-card">
+    <div class="product-header">
+      <div class="product-name">ESQA Minimalist Blurring Serum Skin Tint</div>
+      <span class="product-badge">Skin Tint</span>
+    </div>
+    <div class="product-details">
+      <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Serum-infused base for a blur-skin effect, lightweight, hydrating, pore-blurring, skin-care crossover</span></div>
+      <div class="detail-row"><span class="detail-icon">👗</span><span class="detail-label">Your Shade</span><span class="detail-text"><strong style="color:var(--gold2)">★ Vanilla</strong> — Light fair with neutral-cool undertone</span></div>
+    </div>
+    <div class="gold-label" style="margin-top:.8rem;margin-bottom:.4rem">Available Shades</div>
+    <div class="shade-grid">
+      <div class="shade"><div class="shade-dot" style="background:#f8ede0"></div><div class="shade-name">Cream</div></div>
+      <div class="shade"><div class="shade-dot owned" style="background:#f3e4d3"></div><div class="shade-name owned">Vanilla ★</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#e8d3be"></div><div class="shade-name">Sand</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#dcc5aa"></div><div class="shade-name">Beige</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#c9a888"></div><div class="shade-name">Caramel</div></div>
+    </div>
+    <div class="shop-links">
+      <a href="https://www.tokopedia.com/search?st=product&q=esqa+minimalist+blurring+serum+skin+tint" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
+      <a href="https://shopee.co.id/search?keyword=esqa+minimalist+blurring+serum+skin+tint" target="_blank" class="shop-btn shopee">🛒 Shopee</a>
+    </div>
+  </div>
+
+  <div class="product-card">
+    <div class="product-header">
+      <div class="product-name">Time Phoria Stellar Dust Lip Stain</div>
+      <span class="product-badge">Lip Stain</span>
+    </div>
+    <div class="product-details">
+      <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Long-wearing stain, buildable intensity, comfortable matte-satin finish, pigmented from first swipe</span></div>
+      <div class="detail-row"><span class="detail-icon">👗</span><span class="detail-label">Your Shade</span><span class="detail-text"><strong style="color:var(--gold2)">★ Shade 04 — Cherrion</strong> — Deep cherry red tone, bold and dramatic</span></div>
+    </div>
+    <div class="gold-label" style="margin-top:.8rem;margin-bottom:.4rem">Available Shades</div>
+    <div class="shade-grid">
+      <div class="shade"><div class="shade-dot" style="background:#d4808a"></div><div class="shade-name">01</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#c85870"></div><div class="shade-name">02</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#b03050"></div><div class="shade-name">03</div></div>
+      <div class="shade"><div class="shade-dot owned" style="background:#8a1830"></div><div class="shade-name owned">04 Cherrion ★</div></div>
+    </div>
+    <div class="shop-links">
+      <a href="https://www.tokopedia.com/search?st=product&q=time+phoria+stellar+dust+lip+stain" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
+      <a href="https://shopee.co.id/search?keyword=time+phoria+stellar+dust+lip+stain" target="_blank" class="shop-btn shopee">🛒 Shopee</a>
+    </div>
+  </div>
+
+  <div class="product-card">
+    <div class="product-header">
+      <div class="product-name">Glad2Glow Brightening Lip Serum</div>
+      <span class="product-badge purp">Lip</span>
+    </div>
+    <div class="product-details">
+      <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Lip brightening, hydrating serum-gloss hybrid, fades lip pigmentation with continued use, glossy finish</span></div>
+      <div class="detail-row"><span class="detail-icon">👗</span><span class="detail-label">Your Shade</span><span class="detail-text"><strong style="color:var(--gold2)">★ Pumpkin Frost</strong> — Warm peachy-orange with a frosty sheen, brightening effect</span></div>
+    </div>
+    <div class="shop-links">
+      <a href="https://www.tokopedia.com/search?st=product&q=glad2glow+brightening+lip+serum" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
+      <a href="https://shopee.co.id/search?keyword=glad2glow+brightening+lip+serum" target="_blank" class="shop-btn shopee">🛒 Shopee</a>
+    </div>
+  </div>
+
+  <div class="product-card">
+    <div class="product-header">
+      <div class="product-name">Luxcrime Eyebrow Pencil</div>
+      <span class="product-badge">Brow</span>
+    </div>
+    <div class="product-meta"><span class="tag">Micro-precision tip</span><span class="tag">Long-wear</span><span class="tag">Natural hair-stroke</span></div>
+    <div class="product-details">
+      <div class="detail-row"><span class="detail-icon">👗</span><span class="detail-label">Your Shade</span><span class="detail-text"><strong style="color:var(--gold2)">★ Dark Brown</strong> — Rich, warm brown that looks natural on warm/neutral skin tones</span></div>
+    </div>
+    <div class="gold-label" style="margin-top:.8rem;margin-bottom:.4rem">Available Shades</div>
+    <div class="shade-grid">
+      <div class="shade"><div class="shade-dot" style="background:#c8a878"></div><div class="shade-name">Soft Brown</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#a07848"></div><div class="shade-name">Brown</div></div>
+      <div class="shade"><div class="shade-dot owned" style="background:#703820"></div><div class="shade-name owned">Dark Brown ★</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#987068"></div><div class="shade-name">Taupe</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#282018"></div><div class="shade-name">Soft Black</div></div>
+    </div>
+    <div class="shop-links">
+      <a href="https://www.tokopedia.com/search?st=product&q=luxcrime+eyebrow+pencil" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
+      <a href="https://shopee.co.id/search?keyword=luxcrime+eyebrow+pencil" target="_blank" class="shop-btn shopee">🛒 Shopee</a>
+    </div>
+  </div>
+
+  <div class="product-card">
+    <div class="product-header">
+      <div class="product-name">Azarine Eyettention Oh! My Brow Definer</div>
+      <span class="product-badge purp">Brow</span>
+    </div>
+    <div class="product-details">
+      <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Ultra-fine micro tip for super precise hair-stroke application, waterproof, long-wearing, buildable</span></div>
+      <div class="detail-row"><span class="detail-icon">👗</span><span class="detail-label">Your Shade</span><span class="detail-text"><strong style="color:var(--gold2)">★ Eyeppucino</strong> — Warm medium brown, cappuccino-inspired tone</span></div>
+    </div>
+    <div class="gold-label" style="margin-top:.8rem;margin-bottom:.4rem">Available Shades</div>
+    <div class="shade-grid">
+      <div class="shade"><div class="shade-dot" style="background:#c8b090"></div><div class="shade-name">Brownie</div></div>
+      <div class="shade"><div class="shade-dot owned" style="background:#9a7050"></div><div class="shade-name owned">Eyeppucino ★</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#603828"></div><div class="shade-name">Dark Brown</div></div>
+    </div>
+    <div class="shop-links">
+      <a href="https://www.tokopedia.com/search?st=product&q=azarine+oh+my+brow+definer" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
+      <a href="https://shopee.co.id/search?keyword=azarine+eyettention+oh+my+brow+definer" target="_blank" class="shop-btn shopee">🛒 Shopee</a>
+    </div>
+  </div>
+
+  <div class="product-card">
+    <div class="product-header">
+      <div class="product-name">Hanasui Eyebrowtiful Pencil</div>
+      <span class="product-badge">Brow</span>
+    </div>
+    <div class="product-details">
+      <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Easy-to-blend formula, soft natural brow look, waterproof, spoolie included for blending</span></div>
+      <div class="detail-row"><span class="detail-icon">👗</span><span class="detail-label">Your Shade</span><span class="detail-text"><strong style="color:var(--gold2)">★ Brown</strong> — Soft natural brown, most versatile for everyday use</span></div>
+    </div>
+    <div class="gold-label" style="margin-top:.8rem;margin-bottom:.4rem">Available Shades</div>
+    <div class="shade-grid">
+      <div class="shade"><div class="shade-dot owned" style="background:#9a7858"></div><div class="shade-name owned">Brown ★</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#684030"></div><div class="shade-name">Dark Brown</div></div>
+      <div class="shade"><div class="shade-dot" style="background:#201810"></div><div class="shade-name">Black</div></div>
+    </div>
+    <div class="shop-links">
+      <a href="https://www.tokopedia.com/search?st=product&q=hanasui+eyebrowtiful+pencil" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
+      <a href="https://shopee.co.id/search?keyword=hanasui+eyebrowtiful+pencil" target="_blank" class="shop-btn shopee">🛒 Shopee</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ PRODUCT CATALOG ═══════════════════════ -->
+<section class="section" id="catalog">
+  <h2 class="section-title"><span class="section-icon">🛍️</span> Full Product Catalog</h2>
+
+  <div class="tip-box">
+    <span class="tip-icon">🕷️</span>
+    <p class="tip-text">Every single product in your collection — complete details, benefits, usage, and shopping links. All available on <strong>Tokopedia</strong> and <strong>Shopee Indonesia</strong>.</p>
+  </div>
+
+  <h3 class="gold-label" style="margin-top:1rem">💧 SKINCARE — Cleansers</h3>
+
+  <div class="product-card">
+    <div class="pc-left">
+      <div class="product-name">Glad2Glow Cherry Blossom Betaine Micellar Water</div>
+      <span class="product-badge purp">1st Cleanse</span>
+      <div class="product-meta"><span class="tag">Micellar Water</span><span class="tag">Makeup Removal</span><span class="tag">Hydrating</span><span class="tag">Combo ✓</span></div>
+    </div>
+    <div class="pc-right">
+      <div class="product-details">
+        <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Removes makeup, SPF, and impurities without rinsing. Betaine attracts and holds moisture in skin. Cherry blossom soothes and brightens. Leaves skin refreshed, not stripped.</span></div>
+        <div class="detail-row"><span class="detail-icon">🧪</span><span class="detail-label">Key Ingredients</span><span class="detail-text">Betaine (humectant), Cherry Blossom Extract (soothing + brightening), Micellar technology</span></div>
+        <div class="detail-row"><span class="detail-icon">📋</span><span class="detail-label">How to Use</span><span class="detail-text">Saturate cotton pad, press onto closed eyes 10 sec, gently swipe. Sweep across face until pad runs clean. Can skip rinsing.</span></div>
+        <div class="detail-row"><span class="detail-icon">🕐</span><span class="detail-label">When</span><span class="detail-text">Every evening as Step 1 (first cleanse)</span></div>
+      </div>
+      <div class="shop-links">
+        <a href="https://www.tokopedia.com/search?st=product&q=glad2glow+cherry+blossom+betaine+micellar+water" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
+        <a href="https://shopee.co.id/search?keyword=glad2glow+cherry+blossom+micellar+water" target="_blank" class="shop-btn shopee">🛒 Shopee</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="product-card">
+    <div class="pc-left">
+      <div class="product-name">SOME BY MI Snail Truecica Miracle Repair Low pH Gel Cleanser</div>
+      <span class="product-badge">Cleanser</span>
+      <div class="product-meta"><span class="tag">Low pH</span><span class="tag">Snail Mucin</span><span class="tag">Repair</span><span class="tag">Combo ✓</span></div>
+    </div>
+    <div class="pc-right">
+      <div class="product-details">
+        <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Low pH (~5.5) cleanses without disrupting the skin's acid mantle. Snail mucin repairs damage and maintains moisture balance. Centella calms irritation. Leaves skin clean but not tight.</span></div>
+        <div class="detail-row"><span class="detail-icon">🧪</span><span class="detail-label">Key Ingredients</span><span class="detail-text">Snail Secretion Filtrate (repair + hydration), Truecica Complex (centella), Tea Tree (anti-bacterial), low pH base</span></div>
+        <div class="detail-row"><span class="detail-icon">📋</span><span class="detail-label">How to Use</span><span class="detail-text">Wet face, pump 1–2 times, lather, massage 60 seconds, rinse thoroughly with lukewarm water.</span></div>
+      </div>
+      <div class="shop-links">
+        <a href="https://www.tokopedia.com/search?st=product&q=some+by+mi+snail+truecica+miracle+repair+low+ph+gel+cleanser" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
+        <a href="https://shopee.co.id/search?keyword=some+by+mi+snail+truecica+low+ph+cleanser" target="_blank" class="shop-btn shopee">🛒 Shopee</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="product-card">
+    <div class="pc-left">
+      <div class="product-name">Somethinc Low pH Gentle Cleanser</div>
+      <span class="product-badge">Cleanser</span>
+      <div class="product-meta"><span class="tag">Low pH</span><span class="tag">Gentle</span><span class="tag">Barrier-Safe</span></div>
+    </div>
+    <div class="pc-right">
+      <div class="product-details">
+        <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Gently removes excess sebum and debris while maintaining skin's pH balance. Non-stripping, appropriate for sensitive and combination skin. Great for AM cleanse or light PM cleanse.</span></div>
+        <div class="detail-row"><span class="detail-icon">🧪</span><span class="detail-label">Key Ingredients</span><span class="detail-text">Mild amino acid surfactants, pH-balanced formula (~5.5)</span></div>
+      </div>
+      <div class="shop-links">
+        <a href="https://www.tokopedia.com/search?st=product&q=somethinc+low+ph+gentle+cleanser" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
+        <a href="https://shopee.co.id/search?keyword=somethinc+low+ph+gentle+cleanser" target="_blank" class="shop-btn shopee">🛒 Shopee</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="product-card">
+    <div class="pc-left">
+      <div class="product-name">Pond's Biome Gel Cera-Hyamino Gentle Cleanser</div>
+      <span class="product-badge">Cleanser</span>
+      <div class="product-meta"><span class="tag">Ceramide</span><span class="tag">Hyaluronic Acid</span><span class="tag">Amino Acids</span><span class="tag">Microbiome</span></div>
+    </div>
+    <div class="pc-right">
+      <div class="product-details">
+        <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Cleanses while actively supporting the skin's moisture barrier. Ceramides prevent TEWL (water loss), hyaluronic acid maintains hydration, amino acids strengthen the microbiome ecosystem on skin.</span></div>
+        <div class="detail-row"><span class="detail-icon">🧪</span><span class="detail-label">Key Ingredients</span><span class="detail-text">Ceramides (barrier), Hyaluronic Acid (hydration), Amino Acids (microbiome support), Gel base</span></div>
+      </div>
+      <div class="shop-links">
+        <a href="https://www.tokopedia.com/search?st=product&q=pond%27s+biome+gel+cera+hyamino+gentle+cleanser" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
+        <a href="https://shopee.co.id/search?keyword=ponds+biome+gel+cera+hyamino+cleanser" target="_blank" class="shop-btn shopee">🛒 Shopee</a>
+      </div>
+    </div>
+  </div>
+
+  <h3 class="gold-label" style="margin-top:1.5rem">💧 SKINCARE — Toner &amp; Ampoule</h3>
+
+  <div class="product-card">
+    <div class="pc-left">
+      <div class="product-name">SOME BY MI Snail Truecica Miracle Repair Toner</div>
+      <span class="product-badge purp">Toner</span>
+      <div class="product-meta"><span class="tag">Snail Mucin</span><span class="tag">Centella</span><span class="tag">Pore-Minimizing</span><span class="tag">Repair</span></div>
+    </div>
+    <div class="pc-right">
+      <div class="product-details">
+        <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Hydrates, repairs post-acne marks, minimizes pore appearance, soothes redness and inflammation. Preps skin for serums to penetrate more deeply.</span></div>
+        <div class="detail-row"><span class="detail-icon">🧪</span><span class="detail-label">Key Ingredients</span><span class="detail-text">Snail Secretion Filtrate (repair + moisture), Truecica Complex (centella + tea tree), Betaine, Niacinamide</span></div>
+        <div class="detail-row"><span class="detail-icon">📋</span><span class="detail-label">How to Use</span><span class="detail-text">Apply with cotton pad or press directly with clean palms. Pat into skin — don't rub. Can layer 2–3 times for extra hydration (7-skin method).</span></div>
+      </div>
+      <div class="shop-links">
+        <a href="https://www.tokopedia.com/search?st=product&q=some+by+mi+snail+truecica+toner" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
+        <a href="https://shopee.co.id/search?keyword=some+by+mi+snail+truecica+toner" target="_blank" class="shop-btn shopee">🛒 Shopee</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="product-card">
+    <div class="pc-left">
+      <div class="product-name">SKIN1004 Madagascar Centella Ampoule</div>
+      <span class="product-badge gold">Ampoule</span>
+      <div class="product-meta"><span class="tag">Centella Asiatica</span><span class="tag">Calming</span><span class="tag">Barrier Repair</span><span class="tag">Sensitive ✓</span></div>
+    </div>
+    <div class="pc-right">
+      <div class="product-details">
+        <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Rapidly calms inflammation and redness. Strengthens skin barrier. Promotes healing of breakouts. Lightweight watery texture absorbs instantly. Suitable for sensitized and combo skin.</span></div>
+        <div class="detail-row"><span class="detail-icon">🧪</span><span class="detail-label">Key Ingredients</span><span class="detail-text">100% Madagascar Centella Asiatica Extract (madecassoside, asiaticoside) — some of the highest centella concentration in K-beauty</span></div>
+        <div class="detail-row"><span class="detail-icon">📋</span><span class="detail-label">How to Use</span><span class="detail-text">3–4 drops after toner. Press gently into face. Focus on irritated or red zones. AM + PM.</span></div>
+      </div>
+      <div class="shop-links">
+        <a href="https://www.tokopedia.com/search?st=product&q=skin1004+madagascar+centella+ampoule" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
+        <a href="https://shopee.co.id/search?keyword=skin1004+madagascar+centella+ampoule" target="_blank" class="shop-btn shopee">🛒 Shopee</a>
+      </div>
+    </div>
+  </div>
+
+  <h3 class="gold-label" style="margin-top:1.5rem">💧 SKINCARE — Serums &amp; Brightening</h3>
+
+  <div class="product-card">
+    <div class="pc-left">
+      <div class="product-name">Pond's Bright Miracle Ultimate Clarity Serum</div>
+      <span class="product-badge">AM/PM Serum</span>
+      <div class="product-meta"><span class="tag">Brightening</span><span class="tag">Dark Spots</span></div>
+    </div>
+    <div class="pc-right">
+      <div class="product-details">
+        <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Fades hyperpigmentation, dark spots, and uneven skin tone. Niacinamide brightens + controls sebum. Vitamin C (or derivatives) adds radiance.</span></div>
+        <div class="detail-row"><span class="detail-icon">📋</span><span class="detail-label">Usage</span><span class="detail-text">2–3 drops after toner, morning or evening. If using PM Night Serum at night, alternate days or layer this first.</span></div>
+      </div>
+      <div class="shop-links">
+        <a href="https://www.tokopedia.com/search?st=product&q=pond%27s+bright+miracle+ultimate+clarity+serum" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
+        <a href="https://shopee.co.id/search?keyword=ponds+bright+miracle+ultimate+clarity+serum" target="_blank" class="shop-btn shopee">🛒 Shopee</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="product-card">
+    <div class="pc-left">
+      <div class="product-name">Pond's Bright Miracle Ultimate Clarity Night Serum</div>
+      <span class="product-badge purp">PM Serum</span>
+      <div class="product-meta"><span class="tag">Overnight Repair</span><span class="tag">Brightening</span></div>
+    </div>
+    <div class="pc-right">
+      <div class="product-details">
+        <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Activates skin's natural overnight repair process. Works on dark spots while you sleep. Wakes up skin looking clearer and more radiant each morning.</span></div>
+        <div class="detail-row"><span class="detail-icon">📋</span><span class="detail-label">Usage</span><span class="detail-text">PM only — after toner and ampoule, before moisturizer.</span></div>
+      </div>
+      <div class="shop-links">
+        <a href="https://www.tokopedia.com/search?st=product&q=pond%27s+bright+miracle+ultimate+clarity+night+serum" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
+        <a href="https://shopee.co.id/search?keyword=ponds+bright+miracle+night+serum" target="_blank" class="shop-btn shopee">🛒 Shopee</a>
+      </div>
+    </div>
+  </div>
+
+  <h3 class="gold-label" style="margin-top:1.5rem">💧 SKINCARE — Moisturizers</h3>
+
+  <div class="product-card">
+    <div class="pc-left">
+      <div class="product-name">Glad2Glow Ceramide Moisturizer</div>
+      <span class="product-badge purp">Moisturizer</span>
+      <div class="product-meta"><span class="tag">Ceramide</span><span class="tag">Barrier Repair</span><span class="tag">Best for PM</span></div>
+    </div>
+    <div class="pc-right">
+      <div class="product-details">
+        <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Rebuilds the skin barrier with ceramide complex, prevents TEWL (transepidermal water loss), suitable for dry patches on cheeks, keeps skin plump and comfortable.</span></div>
+        <div class="detail-row"><span class="detail-icon">📋</span><span class="detail-label">Best Use</span><span class="detail-text">Evening routine, especially on dry cheek areas. Can layer sparingly over ampoule before heavier cream.</span></div>
+      </div>
+      <div class="shop-links">
+        <a href="https://www.tokopedia.com/search?st=product&q=glad2glow+ceramide+moisturizer" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
+        <a href="https://shopee.co.id/search?keyword=glad2glow+ceramide+moisturizer" target="_blank" class="shop-btn shopee">🛒 Shopee</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="product-card">
+    <div class="pc-left">
+      <div class="product-name">The Originote Hyalucera Moisturizer</div>
+      <span class="product-badge">Moisturizer</span>
+      <div class="product-meta"><span class="tag">Hyaluronic Acid</span><span class="tag">Ceramide</span><span class="tag">AM/PM</span></div>
+    </div>
+    <div class="pc-right">
+      <div class="product-details">
+        <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Plumps skin with multi-weight hyaluronic acid, strengthens barrier with ceramides, lightweight enough for combo skin, leaves dewy, bouncy finish.</span></div>
+        <div class="detail-row"><span class="detail-icon">📋</span><span class="detail-label">Best Use</span><span class="detail-text">Both AM and PM. Apply all over face after actives and ampoule.</span></div>
+      </div>
+      <div class="shop-links">
+        <a href="https://www.tokopedia.com/search?st=product&q=the+originote+hyalucera+moisturizer" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
+        <a href="https://shopee.co.id/search?keyword=the+originote+hyalucera+moisturizer" target="_blank" class="shop-btn shopee">🛒 Shopee</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="product-card">
+    <div class="pc-left">
+      <div class="product-name">Somethinc Ceramic Skin Moisturizer Gel</div>
+      <span class="product-badge">Gel Moisturizer</span>
+      <div class="product-meta"><span class="tag">Lightweight Gel</span><span class="tag">Ceramide</span><span class="tag">Best for AM</span><span class="tag">Oily/Combo ✓</span></div>
+    </div>
+    <div class="pc-right">
+      <div class="product-details">
+        <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Gel texture is the lightest moisturizer — perfect for oily T-zone and AM use under makeup. Ceramic-infused for barrier support without any heaviness.</span></div>
+        <div class="detail-row"><span class="detail-icon">📋</span><span class="detail-label">Best Use</span><span class="detail-text">Morning routine. Apply on T-zone especially. Pairs beautifully under sunscreen and makeup.</span></div>
+      </div>
+      <div class="shop-links">
+        <a href="https://www.tokopedia.com/search?st=product&q=somethinc+ceramic+skin+moisturizer+gel" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
+        <a href="https://shopee.co.id/search?keyword=somethinc+ceramic+skin+moisturizer+gel" target="_blank" class="shop-btn shopee">🛒 Shopee</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="product-card">
+    <div class="pc-left">
+      <div class="product-name">Skin1004 Madagascar Centella Tone Brightening Capsule Cream</div>
+      <span class="product-badge gold">Moisturizer</span>
+      <div class="product-meta"><span class="tag">Centella</span><span class="tag">Brightening</span><span class="tag">Lightweight</span></div>
+    </div>
+    <div class="pc-right">
+      <div class="product-details">
+        <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Unique capsule texture that bursts on application, delivering centella and brightening actives in a lightweight cream base. Calms, brightens, and moisturizes simultaneously.</span></div>
+        <div class="detail-row"><span class="detail-icon">📋</span><span class="detail-label">Best Use</span><span class="detail-text">AM or PM. Great as a one-step moisturizer for days you want simplicity but still want brightening benefits.</span></div>
+      </div>
+      <div class="shop-links">
+        <a href="https://www.tokopedia.com/search?st=product&q=skin1004+centella+tone+brightening+capsule+cream" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
+        <a href="https://shopee.co.id/search?keyword=skin1004+madagascar+centella+tone+brightening+capsule+cream" target="_blank" class="shop-btn shopee">🛒 Shopee</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="product-card">
+    <div class="pc-left">
+      <div class="product-name">Glad2Glow Pomegranate Niacinamide Brightening Moisturizer</div>
+      <span class="product-badge">Moisturizer</span>
+      <div class="product-meta"><span class="tag">Niacinamide</span><span class="tag">Pomegranate</span><span class="tag">Brightening</span><span class="tag">Combo ✓</span></div>
+    </div>
+    <div class="pc-right">
+      <div class="product-details">
+        <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Brightens skin tone and fades dark spots with Niacinamide, which also controls sebum and minimizes pore appearance — ideal for combination skin. Pomegranate extract delivers antioxidant protection, fights free radical damage, and boosts skin radiance.</span></div>
+        <div class="detail-row"><span class="detail-icon">🧪</span><span class="detail-label">Key Ingredients</span><span class="detail-text">Niacinamide (Vitamin B3) — brightening + sebum control + pore tightening; Pomegranate Extract — antioxidant + anti-inflammatory + radiance booster</span></div>
+        <div class="detail-row"><span class="detail-icon">📋</span><span class="detail-label">Best Use</span><span class="detail-text">AM or PM. Especially effective in the morning to prep skin for sunscreen + makeup. On PM, pairs with Pond's Night Serum for a double-brightening effect.</span></div>
+        <div class="detail-row"><span class="detail-icon">💡</span><span class="detail-label">Pro Tip</span><span class="detail-text">Niacinamide works cumulatively over 4–8 weeks for visible brightening. Great for targeting T-zone pores and dull cheek patches simultaneously.</span></div>
+        <div class="detail-row"><span class="detail-icon">⚠️</span><span class="detail-label">Pairs With</span><span class="detail-text">Works synergistically with SKIN1004 Centella Ampoule and Pond's Bright Miracle Serum. Avoid layering with Vitamin C at the same time — use one in AM and one in PM.</span></div>
+      </div>
+      <div class="shop-links">
+        <a href="https://www.tokopedia.com/search?st=product&q=glad2glow+pomegranate+niacinamide+brightening+moisturizer" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
+        <a href="https://shopee.co.id/search?keyword=glad2glow+pomegranate+niacinamide+brightening+moisturizer" target="_blank" class="shop-btn shopee">🛒 Shopee</a>
+      </div>
+    </div>
+  </div>
+
+  <h3 class="gold-label" style="margin-top:1.5rem">☀️ SKINCARE — Sunscreens &amp; UV Protection</h3>
+
+  <div class="product-card">
+    <div class="pc-left">
+      <div class="product-name">YOU Sunbrella Sunscreen SPF 30 PA+++</div>
+      <span class="product-badge gold">Sunscreen</span>
+      <div class="product-meta"><span class="tag">SPF 30</span><span class="tag">PA+++</span><span class="tag">Daily Use</span></div>
+    </div>
+    <div class="pc-right">
+      <div class="product-details">
+        <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Broad-spectrum UVA/UVB protection. SPF 30 blocks 97% of UVB rays. PA+++ = high UVA protection. Suitable for daily indoor-outdoor use.</span></div>
+        <div class="detail-row"><span class="detail-icon">📋</span><span class="detail-label">Usage</span><span class="detail-text">Apply as last skincare step. Use 1/4 tsp for face. Reapply every 2h outdoors.</span></div>
+      </div>
+      <div class="shop-links">
+        <a href="https://www.tokopedia.com/search?st=product&q=you+sunbrella+sunscreen+spf+30" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
+        <a href="https://shopee.co.id/search?keyword=you+sunbrella+sunscreen" target="_blank" class="shop-btn shopee">🛒 Shopee</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="product-card">
+    <div class="pc-left">
+      <div class="product-name">Bening's Sunscreen Spray by Dr. Oky Pratama</div>
+      <span class="product-badge">Spray SPF</span>
+      <div class="product-meta"><span class="tag">Spray Formula</span><span class="tag">Reapplication</span><span class="tag">Over Makeup</span></div>
+    </div>
+    <div class="pc-right">
+      <div class="product-details">
+        <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Spray format makes reapplication effortless — even over makeup. Formulated by an Indonesian dermatologist. Easy to carry for on-the-go SPF refresh.</span></div>
+        <div class="detail-row"><span class="detail-icon">📋</span><span class="detail-label">Usage</span><span class="detail-text">Shake well. Hold 15–20cm away, close eyes, mist evenly. Let dry naturally. Best for mid-day SPF reapplication over finished makeup.</span></div>
+      </div>
+      <div class="shop-links">
+        <a href="https://www.tokopedia.com/search?st=product&q=bening%27s+sunscreen+spray+dr+oky+pratama" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
+        <a href="https://shopee.co.id/search?keyword=benings+sunscreen+spray+dr+oky+pratama" target="_blank" class="shop-btn shopee">🛒 Shopee</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="product-card">
+    <div class="pc-left">
+      <div class="product-name">Pond's UV Miracle Protect &amp; Repair Bright SPF 35 PA+++</div>
+      <span class="product-badge gold">Sunscreen</span>
+      <div class="product-meta"><span class="tag">SPF 35</span><span class="tag">PA+++</span><span class="tag">Brightening</span><span class="tag">2-in-1</span></div>
+    </div>
+    <div class="pc-right">
+      <div class="product-details">
+        <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Higher SPF than YOU Sunbrella (SPF 35 vs 30). Double-duty: protects from UV while actively brightening skin tone. Can replace separate moisturizer + SPF for minimal mornings.</span></div>
+        <div class="detail-row"><span class="detail-icon">📋</span><span class="detail-label">Best Use</span><span class="detail-text">Ideal as primary AM sunscreen — especially on days you want a fast-track routine. Apply after moisturizer as last step before makeup.</span></div>
+      </div>
+      <div class="shop-links">
+        <a href="https://www.tokopedia.com/search?st=product&q=pond%27s+uv+miracle+protect+repair+bright+spf+35" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
+        <a href="https://shopee.co.id/search?keyword=ponds+uv+miracle+protect+repair+bright+spf+35" target="_blank" class="shop-btn shopee">🛒 Shopee</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="product-card">
+    <div class="pc-left">
+      <div class="product-name">Pond's Bright Miracle Ultimate Clarity Cream</div>
+      <span class="product-badge">Night Cream</span>
+      <div class="product-meta"><span class="tag">Brightening</span><span class="tag">PM Cream</span></div>
+    </div>
+    <div class="pc-right">
+      <div class="product-details">
+        <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Locks in moisture while delivering brightening actives overnight. Works in tandem with the night serum for a powerful PM brightening system.</span></div>
+        <div class="detail-row"><span class="detail-icon">📋</span><span class="detail-label">Usage</span><span class="detail-text">Use 2–3 nights per week as final sealing layer after moisturizer. Focus on dry cheek areas and any hyperpigmentation.</span></div>
+      </div>
+      <div class="shop-links">
+        <a href="https://www.tokopedia.com/search?st=product&q=pond%27s+bright+miracle+ultimate+clarity+cream" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
+        <a href="https://shopee.co.id/search?keyword=ponds+bright+miracle+ultimate+clarity+cream" target="_blank" class="shop-btn shopee">🛒 Shopee</a>
+      </div>
+    </div>
+  </div>
+
+  <h3 class="gold-label" style="margin-top:1.5rem">💄 MAKEUP — Base &amp; Complexion</h3>
+
+  <div class="product-card">
+    <div class="pc-left">
+      <div class="product-name">ONLYOU Concealer Brightening &amp; Isolating BB Cream</div>
+      <span class="product-badge">Concealer + BB</span>
+      <div class="product-meta"><span class="tag">2-in-1</span><span class="tag">Brightening</span><span class="tag">Coverage</span></div>
+    </div>
+    <div class="pc-right">
+      <div class="product-details">
+        <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Dual-function: acts as a concealer for targeted spots AND as a BB cream base for all-over use. Brightening effect makes skin appear more awake and luminous.</span></div>
+        <div class="detail-row"><span class="detail-icon">📋</span><span class="detail-label">Usage</span><span class="detail-text">Use fingertip to tap under eyes and on blemishes. Can spread all over as BB cream for minimal base days. Blend with damp sponge for most natural finish.</span></div>
+      </div>
+      <div class="shop-links">
+        <a href="https://www.tokopedia.com/search?st=product&q=onlyou+concealer+brightening+isolating+bb+cream" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
+        <a href="https://shopee.co.id/search?keyword=onlyou+concealer+brightening+bb+cream" target="_blank" class="shop-btn shopee">🛒 Shopee</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="product-card">
+    <div class="pc-left">
+      <div class="product-name">Second Date Loose Powder — Translucent</div>
+      <span class="product-badge">Setting Powder</span>
+      <div class="product-meta"><span class="tag">Translucent</span><span class="tag">Mattifying</span><span class="tag">Setting</span></div>
+    </div>
+    <div class="pc-right">
+      <div class="product-details">
+        <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Locks foundation in place, reduces shine on T-zone, prevents creasing under eyes, universally flattering translucent finish that doesn't alter base shade.</span></div>
+        <div class="detail-row"><span class="detail-icon">📋</span><span class="detail-label">Usage</span><span class="detail-text">Dip fluffy brush, tap off excess, press/buff onto T-zone and wherever foundation needs setting. Less on cheeks to maintain dewy glow.</span></div>
+      </div>
+      <div class="shop-links">
+        <a href="https://www.tokopedia.com/search?st=product&q=second+date+loose+powder+translucent" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
+        <a href="https://shopee.co.id/search?keyword=second+date+loose+powder+translucent" target="_blank" class="shop-btn shopee">🛒 Shopee</a>
+      </div>
+    </div>
+  </div>
+
+  <h3 class="gold-label" style="margin-top:1.5rem">💄 MAKEUP — Lips</h3>
+
+  <div class="product-card">
+    <div class="pc-left">
+      <div class="product-name">Nivea Rich Care &amp; Color — Smoky Rose</div>
+      <span class="product-badge purp">Tinted Lip Balm</span>
+      <div class="product-meta"><span class="tag">Moisturizing</span><span class="tag">Color</span><span class="tag">★ Smoky Rose</span></div>
+    </div>
+    <div class="pc-right">
+      <div class="product-details">
+        <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Deep moisturization with a sheer-medium tint. Smoky Rose gives a muted, cool-toned rosy wash. Great for days when you want tinted color with supreme comfort and hydration.</span></div>
+        <div class="detail-row"><span class="detail-icon">👗</span><span class="detail-label">Your Shade</span><span class="detail-text"><strong style="color:var(--gold2)">★ Smoky Rose</strong> — Muted cool rose with a hint of smokiness</span></div>
+      </div>
+      <div class="shop-links">
+        <a href="https://www.tokopedia.com/search?st=product&q=nivea+rich+care+color+smoky+rose" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
+        <a href="https://shopee.co.id/search?keyword=nivea+rich+care+color+smoky+rose" target="_blank" class="shop-btn shopee">🛒 Shopee</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="product-card">
+    <div class="pc-left">
+      <div class="product-name">NPure Power Series Glow Up Oil — Marigold Peach</div>
+      <span class="product-badge">Lip Oil</span>
+      <div class="product-meta"><span class="tag">Glossy</span><span class="tag">Nourishing</span><span class="tag">★ Marigold Peach</span></div>
+    </div>
+    <div class="pc-right">
+      <div class="product-details">
+        <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Glossy, nourishing lip oil that plumps, hydrates, and delivers a warm peachy tint. Marigold extract brightens lips. Great for a glass-lip look.</span></div>
+        <div class="detail-row"><span class="detail-icon">👗</span><span class="detail-label">Your Shade</span><span class="detail-text"><strong style="color:var(--gold2)">★ Marigold Peach</strong> — Warm golden peachy gloss, gives a youthful, luminous look</span></div>
+      </div>
+      <div class="shop-links">
+        <a href="https://www.tokopedia.com/search?st=product&q=npure+power+series+glow+up+oil+marigold+peach" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
+        <a href="https://shopee.co.id/search?keyword=npure+glow+up+oil+marigold+peach" target="_blank" class="shop-btn shopee">🛒 Shopee</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="product-card">
+    <div class="pc-left">
+      <div class="product-name">SOMETHINC Ceraplump Tinted Lip Balm SPF 25 PA++++</div>
+      <span class="product-badge gold">Lip SPF</span>
+      <div class="product-meta"><span class="tag">SPF 25 PA++++</span><span class="tag">Plumping</span><span class="tag">Tinted Balm</span></div>
+    </div>
+    <div class="pc-right">
+      <div class="product-details">
+        <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Rare PA++++ rated lip product = extremely high UVA protection. Ceraplump technology plumps and smooths lip texture. Tinted for a natural color wash. Keeps lips hydrated and shielded from sun damage.</span></div>
+        <div class="detail-row"><span class="detail-icon">💡</span><span class="detail-label">Why It's Special</span><span class="detail-text">Most lip products neglect sun protection. PA++++ is the highest PA rating — this actively fights lip hyperpigmentation from UV exposure.</span></div>
+      </div>
+      <div class="shop-links">
+        <a href="https://www.tokopedia.com/search?st=product&q=somethinc+ceraplump+tinted+lip+balm+spf+25" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
+        <a href="https://shopee.co.id/search?keyword=somethinc+ceraplump+tinted+lip+balm" target="_blank" class="shop-btn shopee">🛒 Shopee</a>
+      </div>
+    </div>
+  </div>
+
+  <h3 class="gold-label" style="margin-top:1.5rem">💄 MAKEUP — Setting &amp; Eyes</h3>
+
+  <div class="product-card">
+    <div class="pc-left">
+      <div class="product-name">PIXY Aqua-Beauty Protecting Mist Matte-Finish</div>
+      <span class="product-badge">Setting Mist</span>
+      <div class="product-meta"><span class="tag">Matte Finish</span><span class="tag">Long-Wear</span></div>
+    </div>
+    <div class="pc-right">
+      <div class="product-details">
+        <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Locks makeup in place, reduces shine for matte-finish look, helps control T-zone oil, hydrating mist formula protects makeup from heat and humidity.</span></div>
+        <div class="detail-row"><span class="detail-icon">📋</span><span class="detail-label">Usage</span><span class="detail-text">Final step after all makeup. Hold 25–30cm from face, close eyes, spritz in T, X, or circular motion. Let dry. Best for oily skin days or hot, humid weather.</span></div>
+      </div>
+      <div class="shop-links">
+        <a href="https://www.tokopedia.com/search?st=product&q=pixy+aqua+beauty+protecting+mist+matte+finish" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
+        <a href="https://shopee.co.id/search?keyword=pixy+aqua+beauty+protecting+mist+matte" target="_blank" class="shop-btn shopee">🛒 Shopee</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="product-card">
+    <div class="pc-left">
+      <div class="product-name">L'ORÉAL Paris Infallible 3-Second Setting Mist</div>
+      <span class="product-badge gold">Setting Mist</span>
+      <div class="product-meta"><span class="tag">Long-Wear</span><span class="tag">Natural Finish</span></div>
+    </div>
+    <div class="pc-right">
+      <div class="product-details">
+        <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Professional-grade setting mist that locks makeup for up to 24 hours. Melts powder products together for a seamless, skin-like finish. Fast-drying. Natural satin finish.</span></div>
+        <div class="detail-row"><span class="detail-icon">💡</span><span class="detail-label">Pro Tip</span><span class="detail-text">Best for event makeup or days when you need your look to last all day. Slightly more dewy finish than PIXY.</span></div>
+      </div>
+      <div class="shop-links">
+        <a href="https://www.tokopedia.com/search?st=product&q=loreal+paris+infallible+3+second+setting+mist" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
+        <a href="https://shopee.co.id/search?keyword=loreal+infallible+3+second+setting+mist" target="_blank" class="shop-btn shopee">🛒 Shopee</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="product-card">
+    <div class="pc-left">
+      <div class="product-name">JADED Nine-Color Butter Cheese Eyeshadow Palette</div>
+      <span class="product-badge purp">Eyeshadow</span>
+      <div class="product-meta"><span class="tag">9 Pans</span><span class="tag">Warm Neutrals</span><span class="tag">Buildable</span></div>
+    </div>
+    <div class="pc-right">
+      <div class="product-details">
+        <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">炫丽九色黄油奶酪眼影盘 — Vibrant Nine-Color Butter Cheese Palette. Smooth buttery texture, highly pigmented, blendable. Warm neutral range from cream to deep brown with shimmer accents.</span></div>
+        <div class="detail-row"><span class="detail-icon">🧪</span><span class="detail-label">Palette Range</span><span class="detail-text">Champagne shimmer · Ivory matte · Warm beige matte · Soft terracotta · Rose brown · Medium brown matte · Deep taupe shimmer · Rich brown · Deep burgundy</span></div>
+        <div class="detail-row"><span class="detail-icon">📋</span><span class="detail-label">Application Tips</span><span class="detail-text">Use flat brush for shimmer packing. Fluffy blending brush for crease. Always tap off excess. Build depth from lightest to darkest. Damp brush intensifies shimmers.</span></div>
+      </div>
+      <div class="shop-links">
+        <a href="https://www.tokopedia.com/search?st=product&q=jaded+nine+color+butter+cheese+eyeshadow+palette" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
+        <a href="https://shopee.co.id/search?keyword=jaded+butter+cheese+eyeshadow+palette" target="_blank" class="shop-btn shopee">🛒 Shopee</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+  <div class="card" style="text-align:center;padding:2rem">
+    <div style="font-size:2rem;margin-bottom:.5rem">🕷️</div>
+    <div style="font-family:'Playfair Display',serif;font-size:1.1rem;color:var(--mag2);margin-bottom:.4rem">Your Self-Care Empire is Complete, Darling</div>
+    <p style="font-size:.83rem;color:var(--txt3)">Every product curated with love. Every routine designed for you. ✦</p>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer style="text-align:center;padding:1.5rem;border-top:1px solid var(--bdr);color:var(--txt3);font-size:.75rem;letter-spacing:.05em;position:relative;z-index:1">
+  ✦ Created with Love & Valentino's Dramatic Flair ✦ &nbsp;|&nbsp; 🕷️ Your Personal Self-Care Grimoire
+</footer>
+
+<script>
+function showSection(id, btn) {
+  document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+  document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  if(btn) btn.classList.add('active');
+  window.scrollTo({top: document.querySelector('.section-nav').offsetTop - 10, behavior:'smooth'});
+}
+
+function toggleTheme() {
+  const html = document.documentElement;
+  const isDark = html.getAttribute('data-theme') === 'dark';
+  html.setAttribute('data-theme', isDark ? 'light' : 'dark');
+  document.getElementById('themeIcon').textContent = isDark ? '🌙' : '☀️';
+  document.getElementById('themeLabel').textContent = isDark ? 'Dark' : 'Light';
+}
+
+// Animate cards on scroll
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if(e.isIntersecting) {
+      e.target.style.animation = 'sectionFadeIn .45s ease both';
+      observer.unobserve(e.target);
+    }
+  });
+}, {threshold: 0.1});
+
+document.querySelectorAll('.product-card, .card, .step, .makeup-step').forEach(el => {
+  observer.observe(el);
+});
+</script>
+</body>
+</html>
