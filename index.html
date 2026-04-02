@@ -4,7 +4,7 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>✦ My Self-Care Sanctuary ✦</title>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Jost:wght@300;400;500;600&family=Cinzel:wght@400;600&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Jost:wght@300;400;500;600&family=Cinzel:wght@400;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;0,6..96,700;1,6..96,400&display=swap" rel="stylesheet"/>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 
@@ -292,7 +292,7 @@ main{max-width:1100px;margin:0 auto;padding:2rem 1.2rem 4rem;position:relative;z
   margin-bottom:.9rem;
 }
 .product-name{
-  font-family:'Playfair Display',serif;
+  font-family:'Cormorant Garamond',serif;
   font-size:1.05rem;
   font-weight:600;
   color:var(--txt);
@@ -328,9 +328,9 @@ main{max-width:1100px;margin:0 auto;padding:2rem 1.2rem 4rem;position:relative;z
 }
 
 .product-details{display:grid;gap:.7rem}
-.detail-row{display:flex;gap:.7rem;align-items:flex-start}
+.detail-row{display:flex;gap:.7rem;align-items:flex-start;min-width:0}
 .detail-icon{
-  width:22px;
+  width:20px;
   flex-shrink:0;
   font-size:.9rem;
   margin-top:.05rem;
@@ -348,6 +348,9 @@ main{max-width:1100px;margin:0 auto;padding:2rem 1.2rem 4rem;position:relative;z
   font-size:.84rem;
   color:var(--txt2);
   line-height:1.6;
+  min-width:0;
+  word-break:break-word;
+  overflow-wrap:break-word;
 }
 
 /* ROUTINE STEPS */
@@ -592,9 +595,35 @@ details summary::after{content:'▼';font-size:.65rem;color:var(--txt3)}
   .section-nav{justify-content:flex-start}
   .nav-btn{font-size:.72rem;padding:.3rem .65rem}
   .product-header{flex-direction:column;gap:.5rem}
-  .detail-label{min-width:65px;font-size:.68rem}
-  .detail-text{font-size:.8rem}
+  .detail-label{min-width:60px;font-size:.67rem}
+  .detail-text{font-size:.79rem}
   .grid-2,.grid-3{grid-template-columns:1fr}
+  .tip-box{flex-direction:column;gap:.4rem}
+  .tip-icon{font-size:.95rem}
+  .info-grid{grid-template-columns:1fr}
+  .step{flex-direction:column;gap:.6rem}
+  .step-num{width:28px;height:28px;font-size:.7rem;flex-shrink:0;align-self:flex-start}
+  .makeup-step{flex-direction:column;gap:.6rem}
+  .makeup-icon{width:36px;height:36px;font-size:1.1rem;flex-shrink:0}
+  .shade-dot{width:26px;height:26px}
+  .shade-name{font-size:.6rem;max-width:52px}
+  .shade-grid{gap:.45rem}
+  .shop-links{gap:.4rem}
+  .shop-btn{font-size:.68rem;padding:.28rem .6rem}
+  .price-display{gap:.35rem}
+  .price-amount{font-size:.78rem}
+  .price-cat{font-size:.58rem;padding:.14rem .45rem}
+  .section-title{font-size:1.1rem;gap:.4rem}
+  .routine-header{padding:.9rem 1rem}
+  .routine-header h3{font-size:1.1rem}
+  .card{padding:1rem 1.1rem}
+  .product-card{border-radius:14px}
+  details summary{font-size:.83rem;padding:.7rem 1rem}
+  .details-body{padding:.8rem 1rem;font-size:.8rem}
+  .gold-label{font-size:.68rem}
+  .pill{font-size:.65rem;padding:.18rem .55rem}
+  .step-product{font-size:.68rem}
+  .tag{font-size:.67rem}
 }
 
 /* GLOW TEXT */
@@ -627,6 +656,39 @@ details summary::after{content:'▼';font-size:.65rem;color:var(--txt3)}
   margin:.8rem 0;
 }
 
+/* PRICE DISPLAY */
+.price-display{
+  display:flex;
+  align-items:center;
+  gap:.5rem;
+  flex-wrap:wrap;
+  margin-top:.2rem;
+}
+.price-amount{
+  font-family:'Bodoni Moda',serif;
+  font-size:.88rem;
+  font-weight:600;
+  letter-spacing:.03em;
+  font-style:italic;
+}
+.price-cat{
+  font-size:.65rem;
+  font-weight:600;
+  letter-spacing:.07em;
+  text-transform:uppercase;
+  padding:.18rem .55rem;
+  border-radius:50px;
+  border:1px solid;
+}
+.price-budget .price-amount{color:#6fe09a}
+.price-budget .price-cat{color:#6fe09a;border-color:rgba(111,224,154,.35);background:rgba(111,224,154,.1)}
+.price-mid .price-amount{color:var(--gold2)}
+.price-mid .price-cat{color:var(--gold2);border-color:rgba(245,216,128,.35);background:rgba(245,216,128,.1)}
+.price-premium .price-amount{color:var(--mag2)}
+.price-premium .price-cat{color:var(--mag2);border-color:rgba(240,77,154,.35);background:rgba(240,77,154,.1)}
+.price-luxury .price-amount{color:#b888f0}
+.price-luxury .price-cat{color:#b888f0;border-color:rgba(184,136,240,.35);background:rgba(184,136,240,.1)}
+
 ul.fancy-list{padding-left:0;list-style:none}
 ul.fancy-list li{
   padding:.25rem 0 .25rem 1.4rem;
@@ -641,6 +703,110 @@ ul.fancy-list li::before{
   color:var(--mag);
   font-size:.65rem;
   top:.35rem;
+}
+
+/* BRUSH CARDS */
+.brush-card{
+  background:var(--card);
+  border:1px solid var(--bdr);
+  border-radius:18px;
+  padding:0;
+  display:flex;
+  flex-direction:row;
+  overflow:hidden;
+  margin-bottom:1rem;
+  transition:all .3s;
+  position:relative;
+}
+.brush-card::after{
+  content:'';
+  position:absolute;
+  inset:0;
+  border-radius:18px;
+  background:linear-gradient(135deg,rgba(200,24,94,.05) 0%,transparent 60%);
+  pointer-events:none;
+}
+.brush-card:hover{
+  border-color:var(--bdr2);
+  box-shadow:0 6px 28px var(--glow);
+  transform:translateY(-2px);
+}
+.brush-icon-col{
+  width:64px;
+  flex-shrink:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:linear-gradient(160deg,rgba(122,16,64,.3) 0%,rgba(30,13,46,.8) 100%);
+  border-right:1px solid var(--bdr2);
+  font-size:1.6rem;
+}
+.brush-body{
+  flex:1;
+  min-width:0;
+  padding:1rem 1.2rem;
+}
+.brush-name{
+  font-family:'Cormorant Garamond',serif;
+  font-size:1rem;
+  font-weight:600;
+  color:var(--txt);
+  margin-bottom:.3rem;
+}
+.brush-uses{
+  display:flex;
+  flex-wrap:wrap;
+  gap:.35rem;
+  margin-bottom:.65rem;
+}
+.brush-use-tag{
+  background:rgba(200,24,94,.12);
+  border:1px solid rgba(200,24,94,.25);
+  border-radius:50px;
+  padding:.16rem .55rem;
+  font-size:.68rem;
+  color:var(--mag2);
+  font-weight:500;
+}
+.brush-rows{display:grid;gap:.5rem}
+.brush-row{display:flex;gap:.6rem;align-items:flex-start;font-size:.81rem;color:var(--txt2);line-height:1.55}
+.brush-row-label{
+  font-size:.67rem;
+  font-weight:700;
+  text-transform:uppercase;
+  letter-spacing:.07em;
+  color:var(--mag);
+  min-width:68px;
+  flex-shrink:0;
+  padding-top:.1rem;
+}
+.brush-tip-box{
+  background:linear-gradient(135deg,rgba(200,24,94,.08),rgba(106,31,168,.06));
+  border:1px solid var(--bdr2);
+  border-radius:10px;
+  padding:.6rem .9rem;
+  font-size:.78rem;
+  color:var(--txt2);
+  margin-top:.5rem;
+  line-height:1.6;
+}
+.brush-tip-box strong{color:var(--gold2)}
+.brush-category-label{
+  font-family:'Cinzel',serif;
+  font-size:.7rem;
+  font-weight:600;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:var(--txt3);
+  margin:1.6rem 0 .7rem;
+  display:flex;
+  align-items:center;
+  gap:.6rem;
+}
+.brush-category-label::after{content:'';flex:1;height:1px;background:linear-gradient(90deg,var(--bdr2),transparent)}
+@media(max-width:640px){
+  .brush-card{flex-direction:column}
+  .brush-icon-col{width:100%;height:52px;border-right:none;border-bottom:1px solid var(--bdr2);font-size:1.4rem}
 }
 
 /* HORIZONTAL CARDS — hair + catalog */
@@ -675,7 +841,7 @@ ul.fancy-list li::before{
   gap:.7rem;
 }
 #hair .product-name,
-#catalog .product-name{font-size:.95rem}
+#catalog .product-name{font-size:1.05rem}
 #hair .product-meta,
 #catalog .product-meta{margin:0}
 #hair .product-details,
@@ -687,7 +853,32 @@ ul.fancy-list li::before{
   #hair .product-card,
   #catalog .product-card{flex-direction:column}
   #hair .pc-left,
-  #catalog .pc-left{width:100%;border-right:none;border-bottom:1px solid var(--bdr2)}
+  #catalog .pc-left{width:100%;border-right:none;border-bottom:1px solid var(--bdr2);border-radius:0}
+  #hair .pc-right,
+  #catalog .pc-right{padding:1rem 1.1rem}
+  #hair .pc-left,
+  #catalog .pc-left{padding:1rem 1.1rem}
+  #hair .product-name,
+  #catalog .product-name{font-size:.98rem}
+}
+
+@media(max-width:400px){
+  .nav-btn{font-size:.68rem;padding:.28rem .55rem}
+  .theme-toggle{font-size:.72rem;padding:.3rem .65rem}
+  #themeLabel{display:none}
+  .header h1{font-size:1.5rem}
+  main{padding:1.2rem .7rem 4rem}
+  .step-num{width:26px;height:26px;font-size:.65rem}
+  .shade-dot{width:22px;height:22px}
+  .shade-name{font-size:.56rem;max-width:44px}
+  .detail-label{min-width:55px;font-size:.65rem}
+  .detail-text{font-size:.76rem}
+  .detail-icon{font-size:.8rem}
+  #hair .pc-right,
+  #catalog .pc-right{padding:.85rem .9rem}
+  #hair .pc-left,
+  #catalog .pc-left{padding:.85rem .9rem}
+  .product-badge{font-size:.6rem;padding:.2rem .5rem}
 }
 </style>
 </head>
@@ -709,6 +900,7 @@ ul.fancy-list li::before{
     <button class="nav-btn" onclick="showSection('evening',this)">🌙 Evening</button>
     <button class="nav-btn" onclick="showSection('midday',this)">🕐 Mid-Day</button>
     <button class="nav-btn" onclick="showSection('makeup',this)">💄 Makeup</button>
+    <button class="nav-btn" onclick="showSection('brushes',this)">🖌️ Brushes</button>
     <button class="nav-btn" onclick="showSection('catalog',this)">🛍️ Catalog</button>
   </div>
   <button class="theme-toggle" onclick="toggleTheme()" id="themeBtn">
@@ -792,6 +984,10 @@ ul.fancy-list li::before{
       <div class="product-name">Emeron Nutritive Shampoo Anti Ketombe <span style="color:var(--txt2);font-size:.85em">(BT21 Edition)</span></div>
       <span class="product-badge">Shampoo</span>
       <div class="product-meta"><span class="tag">Anti-Dandruff</span><span class="tag">Nourishing</span><span class="tag">All Hair Types</span></div>
+      <div class="price-display price-budget">
+      <span class="price-amount">Rp 18.000 – 25.000</span>
+      <span class="price-cat">Budget</span>
+    </div>
     </div>
     <div class="pc-right">
       <div class="product-details">
@@ -812,6 +1008,10 @@ ul.fancy-list li::before{
       <div class="product-name">Pantene Pro-Vitamin Conditioner</div>
       <span class="product-badge">Conditioner</span>
       <div class="product-meta"><span class="tag">Strengthening</span><span class="tag">Detangling</span><span class="tag">Shine-Boosting</span></div>
+      <div class="price-display price-budget">
+      <span class="price-amount">Rp 22.000 – 35.000</span>
+      <span class="price-cat">Budget</span>
+    </div>
     </div>
     <div class="pc-right">
       <div class="product-details">
@@ -832,6 +1032,10 @@ ul.fancy-list li::before{
       <div class="product-name">Emeron Hair Vitamin Soft &amp; Smooth <span style="color:var(--mag3);">🩷 Pink</span></div>
       <span class="product-badge purp">Leave-In</span>
       <div class="product-meta"><span class="tag">Leave-In</span><span class="tag">Anti-Frizz</span><span class="tag">Softening</span></div>
+      <div class="price-display price-budget">
+      <span class="price-amount">Rp 12.000 – 20.000</span>
+      <span class="price-cat">Budget</span>
+    </div>
     </div>
     <div class="pc-right">
       <div class="product-details">
@@ -852,6 +1056,10 @@ ul.fancy-list li::before{
       <div class="product-name">TSUBAKI Premium Ex Repair Mask</div>
       <span class="product-badge gold">Mask</span>
       <div class="product-meta"><span class="tag">Deep Repair</span><span class="tag">Japanese Formula</span><span class="tag">Weekly</span><span class="tag">Camellia Oil</span></div>
+      <div class="price-display price-mid">
+      <span class="price-amount">Rp 75.000 – 100.000</span>
+      <span class="price-cat">Mid-Range</span>
+    </div>
     </div>
     <div class="pc-right">
       <div class="product-details">
@@ -872,6 +1080,10 @@ ul.fancy-list li::before{
       <div class="product-name">TRESemmé Keratin Smooth Shine Serum</div>
       <span class="product-badge">Finishing</span>
       <div class="product-meta"><span class="tag">Keratin</span><span class="tag">Heat Protection</span><span class="tag">Anti-Frizz</span><span class="tag">Shine</span></div>
+      <div class="price-display price-mid">
+      <span class="price-amount">Rp 45.000 – 70.000</span>
+      <span class="price-cat">Mid-Range</span>
+    </div>
     </div>
     <div class="pc-right">
       <div class="product-details">
@@ -1157,7 +1369,8 @@ ul.fancy-list li::before{
       <div class="step-num">1</div>
       <div class="step-content">
         <div class="step-title">Blot Excess Oil First</div>
-        <div class="step-desc">Use blotting paper or tissue on T-zone to remove excess sebum. Do NOT rub — press and lift. This prevents you from streaking your makeup. Blotting first also helps the sunscreen spray adhere better.</div>
+        <div class="step-desc">Press the Clean & Clear Oil Control Film gently onto T-zone (forehead, nose, chin). Do NOT rub — press and lift. The blue film visibly picks up oil and leaves a matte surface, without disturbing makeup. This also helps the SPF spray layer more evenly on top.</div>
+        <span class="step-product">✦ Johnson & Johnson Clean & Clear Oil Control Film (Blue)</span>
       </div>
     </div>
     <div class="step">
@@ -1193,7 +1406,7 @@ ul.fancy-list li::before{
   <div class="card">
     <ul class="fancy-list">
       <li>🌞 <strong>Bening's Sunscreen Spray</strong> — SPF reapplication without disturbing makeup</li>
-      <li>📄 <strong>Blotting paper</strong> — Control T-zone shine before reapplication</li>
+      <li>💙 <strong>Clean & Clear Oil Control Film</strong> — blot T-zone shine before SPF reapplication</li>
       <li>💄 <strong>One cushion</strong> (whichever you're using that day) — spot coverage touch-up</li>
       <li>🌫️ <strong>Second Date Loose Powder</strong> — quick mattify on T-zone if needed</li>
       <li>💋 <strong>Lip product of the day</strong> — refresh after meals</li>
@@ -1371,7 +1584,8 @@ ul.fancy-list li::before{
       <span class="product-badge gold">Foundation</span>
     </div>
     <div class="product-details">
-      <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Full coverage, glass-skin satin finish, skin-adhering formula that doesn't transfer, long-wearing, buildable</span></div>
+      <div class="detail-row"><span class="detail-icon">💰</span><span class="detail-label">Price</span><span class="detail-text"><span class="price-display price-premium" style="display:inline-flex"><span class="price-amount">Rp 220.000 – 320.000</span><span class="price-cat">Premium</span></span></span></div>
+        <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Full coverage, glass-skin satin finish, skin-adhering formula that doesn't transfer, long-wearing, buildable</span></div>
       <div class="detail-row"><span class="detail-icon">👗</span><span class="detail-label">Your Shade</span><span class="detail-text"><strong style="color:var(--gold2)">★ 17C Porcelain</strong> — Fairest cool-undertone shade. C = cool (pink/neutral cool).</span></div>
     </div>
     <div class="gold-label" style="margin-top:.8rem;margin-bottom:.4rem">Available Shades</div>
@@ -1405,7 +1619,8 @@ ul.fancy-list li::before{
       <span class="product-badge">Cushion</span>
     </div>
     <div class="product-details">
-      <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Glow-filter radiant finish, medium-full buildable coverage, comfortable wear, skin-care infused formula</span></div>
+      <div class="detail-row"><span class="detail-icon">💰</span><span class="detail-label">Price</span><span class="detail-text"><span class="price-display price-mid" style="display:inline-flex"><span class="price-amount">Rp 130.000 – 185.000</span><span class="price-cat">Mid-Range</span></span></span></div>
+        <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Glow-filter radiant finish, medium-full buildable coverage, comfortable wear, skin-care infused formula</span></div>
       <div class="detail-row"><span class="detail-icon">👗</span><span class="detail-label">Your Shade</span><span class="detail-text"><strong style="color:var(--gold2)">★ 01 Vanilla</strong> — Light fair shade with warm-neutral undertone</span></div>
     </div>
     <div class="gold-label" style="margin-top:.8rem;margin-bottom:.4rem">Available Shades</div>
@@ -1431,7 +1646,8 @@ ul.fancy-list li::before{
       <span class="product-badge purp">Cushion</span>
     </div>
     <div class="product-details">
-      <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Matte, long-wear, pore-blurring finish — excellent for humid weather and oily T-zones. Comfortable satin-matte effect.</span></div>
+      <div class="detail-row"><span class="detail-icon">💰</span><span class="detail-label">Price</span><span class="detail-text"><span class="price-display price-mid" style="display:inline-flex"><span class="price-amount">Rp 88.000 – 130.000</span><span class="price-cat">Mid-Range</span></span></span></div>
+        <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Matte, long-wear, pore-blurring finish — excellent for humid weather and oily T-zones. Comfortable satin-matte effect.</span></div>
       <div class="detail-row"><span class="detail-icon">👗</span><span class="detail-label">Your Shades</span><span class="detail-text"><strong style="color:var(--gold2)">★ 00 Bare</strong> (lightest) and <strong style="color:var(--gold2)">★ 01 Creme</strong> (slightly deeper warm)</span></div>
     </div>
     <div class="gold-label" style="margin-top:.8rem;margin-bottom:.4rem">Available Shades</div>
@@ -1457,7 +1673,8 @@ ul.fancy-list li::before{
       <span class="product-badge">Skin Tint</span>
     </div>
     <div class="product-details">
-      <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Serum-infused base for a blur-skin effect, lightweight, hydrating, pore-blurring, skin-care crossover</span></div>
+      <div class="detail-row"><span class="detail-icon">💰</span><span class="detail-label">Price</span><span class="detail-text"><span class="price-display price-premium" style="display:inline-flex"><span class="price-amount">Rp 155.000 – 225.000</span><span class="price-cat">Premium</span></span></span></div>
+        <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Serum-infused base for a blur-skin effect, lightweight, hydrating, pore-blurring, skin-care crossover</span></div>
       <div class="detail-row"><span class="detail-icon">👗</span><span class="detail-label">Your Shade</span><span class="detail-text"><strong style="color:var(--gold2)">★ Vanilla</strong> — Light fair with neutral-cool undertone</span></div>
     </div>
     <div class="gold-label" style="margin-top:.8rem;margin-bottom:.4rem">Available Shades</div>
@@ -1485,7 +1702,8 @@ ul.fancy-list li::before{
       <span class="product-badge">Lip Stain</span>
     </div>
     <div class="product-details">
-      <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Long-wearing stain, buildable intensity, comfortable matte-satin finish, pigmented from first swipe</span></div>
+      <div class="detail-row"><span class="detail-icon">💰</span><span class="detail-label">Price</span><span class="detail-text"><span class="price-display price-mid" style="display:inline-flex"><span class="price-amount">Rp 55.000 – 85.000</span><span class="price-cat">Mid-Range</span></span></span></div>
+        <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Long-wearing stain, buildable intensity, comfortable matte-satin finish, pigmented from first swipe</span></div>
       <div class="detail-row"><span class="detail-icon">👗</span><span class="detail-label">Your Shade</span><span class="detail-text"><strong style="color:var(--gold2)">★ Shade 04 — Cherrion</strong> — Deep cherry red tone, bold and dramatic</span></div>
     </div>
     <div class="gold-label" style="margin-top:.8rem;margin-bottom:.4rem">Available Shades</div>
@@ -1515,7 +1733,8 @@ ul.fancy-list li::before{
       <span class="product-badge purp">Lip</span>
     </div>
     <div class="product-details">
-      <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Lip brightening, hydrating serum-gloss hybrid, fades lip pigmentation with continued use, glossy finish</span></div>
+      <div class="detail-row"><span class="detail-icon">💰</span><span class="detail-label">Price</span><span class="detail-text"><span class="price-display price-budget" style="display:inline-flex"><span class="price-amount">Rp 25.000 – 38.000</span><span class="price-cat">Budget</span></span></span></div>
+        <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Lip brightening, hydrating serum-gloss hybrid, fades lip pigmentation with continued use, glossy finish</span></div>
       <div class="detail-row"><span class="detail-icon">👗</span><span class="detail-label">Your Shade</span><span class="detail-text"><strong style="color:var(--gold2)">★ Pumpkin Frost</strong> — Muted coral-peach with a frosty sheen, brightening effect</span></div>
     </div>
     <div class="gold-label" style="margin-top:.8rem;margin-bottom:.4rem">Available Shades</div>
@@ -1541,7 +1760,8 @@ ul.fancy-list li::before{
     </div>
     <div class="product-meta"><span class="tag">Micro-precision tip</span><span class="tag">Long-wear</span><span class="tag">Natural hair-stroke</span></div>
     <div class="product-details">
-      <div class="detail-row"><span class="detail-icon">👗</span><span class="detail-label">Your Shade</span><span class="detail-text"><strong style="color:var(--gold2)">★ Dark Brown</strong> — Rich, warm brown that looks natural on warm/neutral skin tones</span></div>
+      <div class="detail-row"><span class="detail-icon">💰</span><span class="detail-label">Price</span><span class="detail-text"><span class="price-display price-mid" style="display:inline-flex"><span class="price-amount">Rp 65.000 – 95.000</span><span class="price-cat">Mid-Range</span></span></span></div>
+        <div class="detail-row"><span class="detail-icon">👗</span><span class="detail-label">Your Shade</span><span class="detail-text"><strong style="color:var(--gold2)">★ Dark Brown</strong> — Rich, warm brown that looks natural on warm/neutral skin tones</span></div>
     </div>
     <div class="gold-label" style="margin-top:.8rem;margin-bottom:.4rem">Available Shades</div>
     <div class="shade-grid">
@@ -1561,7 +1781,8 @@ ul.fancy-list li::before{
       <span class="product-badge purp">Brow</span>
     </div>
     <div class="product-details">
-      <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Ultra-fine micro tip for super precise hair-stroke application, waterproof, long-wearing, buildable</span></div>
+      <div class="detail-row"><span class="detail-icon">💰</span><span class="detail-label">Price</span><span class="detail-text"><span class="price-display price-mid" style="display:inline-flex"><span class="price-amount">Rp 48.000 – 75.000</span><span class="price-cat">Mid-Range</span></span></span></div>
+        <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Ultra-fine micro tip for super precise hair-stroke application, waterproof, long-wearing, buildable</span></div>
       <div class="detail-row"><span class="detail-icon">👗</span><span class="detail-label">Your Shade</span><span class="detail-text"><strong style="color:var(--gold2)">★ 01 Eyeppuccino</strong> — Warm medium brown, cappuccino-inspired tone</span></div>
     </div>
     <div class="gold-label" style="margin-top:.8rem;margin-bottom:.4rem">Available Shades</div>
@@ -1582,7 +1803,8 @@ ul.fancy-list li::before{
       <span class="product-badge">Brow</span>
     </div>
     <div class="product-details">
-      <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Easy-to-blend formula, soft natural brow look, waterproof, spoolie included for blending</span></div>
+      <div class="detail-row"><span class="detail-icon">💰</span><span class="detail-label">Price</span><span class="detail-text"><span class="price-display price-budget" style="display:inline-flex"><span class="price-amount">Rp 18.000 – 32.000</span><span class="price-cat">Budget</span></span></span></div>
+        <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Easy-to-blend formula, soft natural brow look, waterproof, spoolie included for blending</span></div>
       <div class="detail-row"><span class="detail-icon">👗</span><span class="detail-label">Your Shade</span><span class="detail-text"><strong style="color:var(--gold2)">★ Brown</strong> — Soft natural brown, most versatile for everyday use</span></div>
     </div>
     <div class="gold-label" style="margin-top:.8rem;margin-bottom:.4rem">Available Shades</div>
@@ -1596,6 +1818,262 @@ ul.fancy-list li::before{
       <a href="https://shopee.co.id/search?keyword=hanasui+eyebrowtiful+pencil" target="_blank" class="shop-btn shopee">🛒 Shopee</a>
     </div>
   </div>
+</section>
+
+<!-- ═══════════════════════ BRUSHES ═══════════════════════ -->
+<section class="section" id="brushes">
+  <h2 class="section-title"><span class="section-icon">🖌️</span> Makeup Brush Guide</h2>
+
+  <div class="routine-header">
+    <h3>🖌️ The Right Tool, The Right Result</h3>
+    <p>A guide to every brush type you need, what it does, how to use it, and pro techniques for your routine.</p>
+  </div>
+
+  <div class="tip-box">
+    <span class="tip-icon">✨</span>
+    <p class="tip-text"><strong>Golden Rule:</strong> Always tap off excess product before applying. Use <strong>pressing motions</strong> for intensity, <strong>circular motions</strong> for blending, and <strong>sweeping motions</strong> for light coverage. Clean brushes weekly with brush soap — dirty brushes = patchy makeup.</p>
+  </div>
+
+  <!-- FACE BRUSHES -->
+  <div class="brush-category-label">✦ Face Brushes</div>
+
+  <div class="brush-card">
+    <div class="brush-icon-col">💆</div>
+    <div class="brush-body">
+      <div class="brush-name">Foundation / Cushion Puff</div>
+      <div class="brush-uses">
+        <span class="brush-use-tag">Foundation</span>
+        <span class="brush-use-tag">Cushion</span>
+        <span class="brush-use-tag">BB Cream</span>
+        <span class="brush-use-tag">Skin Tint</span>
+      </div>
+      <div class="brush-rows">
+        <div class="brush-row"><span class="brush-row-label">Type</span>The cushion puff that comes with your TIRTIR, SKINTIFIC, or TIMEPHORIA cushion. For skin tint, use fingertips or a flat foundation brush.</div>
+        <div class="brush-row"><span class="brush-row-label">Technique</span>Dip puff into product, dab off excess on the edge of the cushion case, then <strong>press and stamp</strong> from the centre of your face outward. Never swipe — pressing gives coverage without streaks.</div>
+        <div class="brush-row"><span class="brush-row-label">Build-Up</span>Wait 30 seconds between layers before pressing on more. Each press should be a clean stamp, not a drag.</div>
+      </div>
+      <div class="brush-tip-box">💡 <strong>Pro Tip:</strong> For the most natural finish with your ESQA Skin Tint, warm it between your palms first, then press with fingertips in quick tapping motions — body heat sheers it out beautifully.</div>
+    </div>
+  </div>
+
+  <div class="brush-card">
+    <div class="brush-icon-col">🔆</div>
+    <div class="brush-body">
+      <div class="brush-name">Flat Concealer / Precise Foundation Brush</div>
+      <div class="brush-uses">
+        <span class="brush-use-tag">Concealer</span>
+        <span class="brush-use-tag">BB Cream</span>
+        <span class="brush-use-tag">Spot Coverage</span>
+      </div>
+      <div class="brush-rows">
+        <div class="brush-row"><span class="brush-row-label">Shape</span>Short, flat, densely-packed bristles. Slightly tapered tip for precision under the eye and around the nose.</div>
+        <div class="brush-row"><span class="brush-row-label">Technique</span>Pick up a small amount of your ONLYOU BB Concealer with the brush tip. Pat directly onto blemish, under-eye area, or uneven patches. Blend edges outward with light tapping — never wipe, which removes product instead of blending it.</div>
+        <div class="brush-row"><span class="brush-row-label">Finish</span>Set with a light press of Second Date Loose Powder on top using your finger or a small puff to lock the concealer in place without moving it.</div>
+      </div>
+      <div class="brush-tip-box">💡 <strong>Pro Tip:</strong> For under-eye concealer, apply in a triangle pointing down toward your cheek rather than just under the eye — this brightens the entire area and creates a natural lift effect.</div>
+    </div>
+  </div>
+
+  <div class="brush-card">
+    <div class="brush-icon-col">🌀</div>
+    <div class="brush-body">
+      <div class="brush-name">Large Fluffy Powder Brush</div>
+      <div class="brush-uses">
+        <span class="brush-use-tag">Setting Powder</span>
+        <span class="brush-use-tag">Face Powder</span>
+        <span class="brush-use-tag">All-Over Setting</span>
+      </div>
+      <div class="brush-rows">
+        <div class="brush-row"><span class="brush-row-label">Shape</span>Big, dome-shaped, very fluffy and loosely-packed. The larger the brush, the more diffused and natural the powder application.</div>
+        <div class="brush-row"><span class="brush-row-label">Technique</span>Dip into your Second Date Loose Powder, tap off all excess on the back of your hand or the lid. Swirl lightly on oily T-zone (forehead, nose, chin). Use a feather-light touch on cheeks to preserve the dewy finish from your moisturiser beneath.</div>
+        <div class="brush-row"><span class="brush-row-label">Coverage</span>For heavy setting (long-wear events), press the loaded brush firmly — don't swirl. This "baking" technique locks makeup for hours.</div>
+      </div>
+      <div class="brush-tip-box">💡 <strong>Pro Tip:</strong> Tap off more powder than you think you need. The most common mistake is applying too much — it looks cakey. With Second Date Translucent, less is always more on combination skin.</div>
+    </div>
+  </div>
+
+  <div class="brush-card">
+    <div class="brush-icon-col">🎭</div>
+    <div class="brush-body">
+      <div class="brush-name">Kabuki / Stippling Brush</div>
+      <div class="brush-uses">
+        <span class="brush-use-tag">Powder</span>
+        <span class="brush-use-tag">Buffing</span>
+        <span class="brush-use-tag">Touch-Up</span>
+      </div>
+      <div class="brush-rows">
+        <div class="brush-row"><span class="brush-row-label">Shape</span>Short, dense, flat-topped or dome-topped with tightly-packed fibres. Great for buffing and blending powder products seamlessly.</div>
+        <div class="brush-row"><span class="brush-row-label">Technique</span>Use small, circular buffing motions to work powder into the skin for a skin-like, seamless finish. Excellent for mid-day touch-ups after applying the Bening's SPF Spray — buff lightly to melt everything back together.</div>
+        <div class="brush-row"><span class="brush-row-label">Best For</span>Blending any tide marks between your cushion foundation and bare skin at the hairline and jaw.</div>
+      </div>
+      <div class="brush-tip-box">💡 <strong>Pro Tip:</strong> Clean this brush more often than others — its dense bristles trap product quickly and can cause patchy application if dirty.</div>
+    </div>
+  </div>
+
+  <!-- EYE BRUSHES -->
+  <div class="brush-category-label">✦ Eye Brushes</div>
+
+  <div class="brush-card">
+    <div class="brush-icon-col">✨</div>
+    <div class="brush-body">
+      <div class="brush-name">Flat Shader / Packing Brush</div>
+      <div class="brush-uses">
+        <span class="brush-use-tag">Eyeshadow</span>
+        <span class="brush-use-tag">Shimmer Packing</span>
+        <span class="brush-use-tag">Lid Colour</span>
+      </div>
+      <div class="brush-rows">
+        <div class="brush-row"><span class="brush-row-label">Shape</span>Short, flat, densely-packed with a slightly rounded or straight edge. This is your main colour-deposit brush for the lid.</div>
+        <div class="brush-row"><span class="brush-row-label">Technique</span>For the JADED Butter Cheese palette — press the flat face of the brush onto the shimmer or matte shade. Pat directly onto the lid with pressing motions. Do NOT swipe back and forth — you'll pick up more product than you deposit. Build intensity by pressing in layers.</div>
+        <div class="brush-row"><span class="brush-row-label">Shimmer Tip</span>Dampen the brush slightly with setting spray before picking up shimmer shades — this intensifies the payoff dramatically and prevents shimmer fallout.</div>
+      </div>
+      <div class="brush-tip-box">💡 <strong>Pro Tip:</strong> Use the edge of this brush to press shadow into the lower lashline for a more precise, smudged liner effect using your dark JADED shades.</div>
+    </div>
+  </div>
+
+  <div class="brush-card">
+    <div class="brush-icon-col">🌫️</div>
+    <div class="brush-body">
+      <div class="brush-name">Fluffy Blending Brush</div>
+      <div class="brush-uses">
+        <span class="brush-use-tag">Crease Blending</span>
+        <span class="brush-use-tag">Transition Shades</span>
+        <span class="brush-use-tag">Diffusing</span>
+      </div>
+      <div class="brush-rows">
+        <div class="brush-row"><span class="brush-row-label">Shape</span>Dome-shaped with loosely-packed, fluffy fibres. The fluffier, the more seamless the blend. This is the most essential eye brush you can own.</div>
+        <div class="brush-row"><span class="brush-row-label">Technique</span>Load with a medium shade from the JADED palette (terracotta or rose brown). Apply to the crease using windshield-wiper motions — side to side above the lid crease. No product is needed for the final blend — use a clean version of this brush just to diffuse edges.</div>
+        <div class="brush-row"><span class="brush-row-label">Gradient</span>Work from lightest to darkest: apply a light transition shade first, blend, then deepen with a darker crease colour. Blending between each adds dimension and avoids harsh lines.</div>
+      </div>
+      <div class="brush-tip-box">💡 <strong>Pro Tip:</strong> "Blending" doesn't mean rubbing — it means back-and-forth diffusing with a light hand. The more you blend, the softer and more professional it looks. Always blend with a clean or lightly-loaded brush for the final pass.</div>
+    </div>
+  </div>
+
+  <div class="brush-card">
+    <div class="brush-icon-col">✏️</div>
+    <div class="brush-body">
+      <div class="brush-name">Small Pencil / Detailing Brush</div>
+      <div class="brush-uses">
+        <span class="brush-use-tag">Inner Corner</span>
+        <span class="brush-use-tag">Lower Lashline</span>
+        <span class="brush-use-tag">Detailed Lid Work</span>
+      </div>
+      <div class="brush-rows">
+        <div class="brush-row"><span class="brush-row-label">Shape</span>Small, tapered, pencil-like tip. Essential for precise placement of highlight shades in the inner corner and detailed shadow work.</div>
+        <div class="brush-row"><span class="brush-row-label">Technique</span>Dip into the champagne or ivory shimmer from your JADED palette. Press into the inner corner of the eye — this instantly brightens and opens up the eye. Also use along the lower lashline to add subtle depth with a medium brown.</div>
+        <div class="brush-row"><span class="brush-row-label">Liner</span>Pack a dark shadow from the palette along the upper lashline using this brush for a soft, smoky liner effect — more forgiving than pencil or liquid liner.</div>
+      </div>
+      <div class="brush-tip-box">💡 <strong>Pro Tip:</strong> Press the brush flat against the inner corner rather than drawing — press-release, press-release — for more controlled, buildable shimmer placement.</div>
+    </div>
+  </div>
+
+  <div class="brush-card">
+    <div class="brush-icon-col">〰️</div>
+    <div class="brush-body">
+      <div class="brush-name">Angled Liner Brush</div>
+      <div class="brush-uses">
+        <span class="brush-use-tag">Shadow Liner</span>
+        <span class="brush-use-tag">Brow Fill</span>
+        <span class="brush-use-tag">Wing Shape</span>
+      </div>
+      <div class="brush-rows">
+        <div class="brush-row"><span class="brush-row-label">Shape</span>Flat, angled tip. The angle allows for sharp lines along the lashline and precise brow definition.</div>
+        <div class="brush-row"><span class="brush-row-label">Eye Use</span>Load with deep burgundy or dark brown from the JADED palette. Draw along the upper lashline from inner corner to outer, pressing close to the roots. Use the tip for a lifted wing shape at the outer corner.</div>
+        <div class="brush-row"><span class="brush-row-label">Brow Use</span>Can also be used to apply and define brow product from your Luxcrime, Azarine, or Hanasui pencil — use after pencil application to blend any harsh strokes.</div>
+      </div>
+      <div class="brush-tip-box">💡 <strong>Pro Tip:</strong> For a softer, lived-in liner look, use this brush with dark eyeshadow rather than pencil. Shadow liner is more forgiving, blendable, and lasts just as long when set with loose powder.</div>
+    </div>
+  </div>
+
+  <div class="brush-card">
+    <div class="brush-icon-col">🌿</div>
+    <div class="brush-body">
+      <div class="brush-name">Spoolie Brush</div>
+      <div class="brush-uses">
+        <span class="brush-use-tag">Brow Grooming</span>
+        <span class="brush-use-tag">Lash Separation</span>
+        <span class="brush-use-tag">Brow Blending</span>
+      </div>
+      <div class="brush-rows">
+        <div class="brush-row"><span class="brush-row-label">Shape</span>Mascara-wand-like with stiff, evenly-spaced bristles. Hanasui Eyebrowtiful Pencil comes with one included — make the most of it.</div>
+        <div class="brush-row"><span class="brush-row-label">Before Brows</span>Always brush brow hairs upward first with the spoolie before applying any pencil. This reveals sparse areas that need filling and sets the direction of your brow hairs, so your pencil strokes follow naturally.</div>
+        <div class="brush-row"><span class="brush-row-label">After Brows</span>Once you've applied your Luxcrime, Azarine, or Hanasui pencil, comb through again to soften any harsh lines and blend the product into the hairs for a feathered, natural finish.</div>
+        <div class="brush-row"><span class="brush-row-label">Lashes</span>Run through lashes before mascara to remove clumps and separate, or after to comb through while still wet.</div>
+      </div>
+      <div class="brush-tip-box">💡 <strong>Pro Tip:</strong> For a soap-brow effect, swipe the spoolie upward through a slightly damp product (setting spray on the tip works) to comb and hold brow hairs in an upswept position all day.</div>
+    </div>
+  </div>
+
+  <!-- LIP BRUSHES -->
+  <div class="brush-category-label">✦ Lip Brushes</div>
+
+  <div class="brush-card">
+    <div class="brush-icon-col">💋</div>
+    <div class="brush-body">
+      <div class="brush-name">Lip Liner / Detail Brush</div>
+      <div class="brush-uses">
+        <span class="brush-use-tag">Lip Stain</span>
+        <span class="brush-use-tag">Precise Edges</span>
+        <span class="brush-use-tag">Ombré Lips</span>
+      </div>
+      <div class="brush-rows">
+        <div class="brush-row"><span class="brush-row-label">Shape</span>Small, firm, pointed or flat tip. Allows for precise lip outlining and controlled application of lip colour — especially useful for bold shades like your Time Phoria Stellar Dust Cherrion or the Ceraplump Valentine.</div>
+        <div class="brush-row"><span class="brush-row-label">Technique</span>Outline the Cupid's bow and lip corners first, then fill inward. For lip stains, use the brush to blot and press colour onto lips rather than dragging — this distributes pigment more evenly and prevents bleeding.</div>
+        <div class="brush-row"><span class="brush-row-label">Ombré</span>Apply a darker shade at the corners and outer lip with the brush, then dab a lighter or glossy product in the centre for a gradient effect that makes lips look fuller.</div>
+      </div>
+      <div class="brush-tip-box">💡 <strong>Pro Tip:</strong> For a clean Cupid's bow, rest your elbow on a flat surface to stabilise your hand. Apply with a single, confident stroke rather than multiple tentative ones — it's sharper and faster.</div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- BRUSH CARE -->
+  <h3 class="gold-label">🧼 Brush Cleaning & Care</h3>
+  <div class="grid-2">
+    <div class="card">
+      <div style="font-weight:600;color:var(--mag2);font-family:'Cormorant Garamond',serif;font-size:1.05rem;margin-bottom:.6rem">Daily Quick Clean</div>
+      <ul class="fancy-list">
+        <li>Spray a brush cleaner or micellar water onto a tissue</li>
+        <li>Swipe the brush back and forth until no colour transfers</li>
+        <li>Do this between switching colours during a makeup session</li>
+        <li>Let air-dry flat for 2–3 minutes before using again</li>
+        <li>Especially important when switching from dark to light eyeshadow shades</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div style="font-weight:600;color:var(--mag2);font-family:'Cormorant Garamond',serif;font-size:1.05rem;margin-bottom:.6rem">Weekly Deep Clean</div>
+      <ul class="fancy-list">
+        <li>Wet bristles with lukewarm water — never hot, which melts the glue holding bristles</li>
+        <li>Swirl gently on a bar of brush soap or baby shampoo in your palm</li>
+        <li>Rinse until water runs clear — repeat if needed for heavily-pigmented brushes</li>
+        <li>Squeeze out excess water gently, reshape bristles by hand</li>
+        <li>Dry lying flat or hanging upside down — never upright, which lets water seep into the ferrule and loosen bristles over time</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="tip-box" style="margin-top:1rem">
+    <span class="tip-icon">🕷️</span>
+    <p class="tip-text"><strong>Brush Storage:</strong> Store brushes upright in a cup or roll in a brush roll — never crammed in a bag which bends and ruins the bristle shape. Keep them away from direct sunlight which fades and dries out natural-hair brushes.</p>
+  </div>
+
+  <!-- QUICK REFERENCE -->
+  <div class="divider"></div>
+  <h3 class="gold-label">📋 Quick Reference — Brush × Product</h3>
+  <div class="card">
+    <div style="display:grid;gap:.55rem">
+      <div class="detail-row"><span class="detail-icon">🔵</span><span class="detail-label" style="min-width:140px">Cushion Puff</span><span class="detail-text">TIRTIR · SKINTIFIC · TIMEPHORIA · ONLYOU BB</span></div>
+      <div class="detail-row"><span class="detail-icon">🟣</span><span class="detail-label" style="min-width:140px">Flat Concealer</span><span class="detail-text">ONLYOU Concealer BB — precise spot coverage</span></div>
+      <div class="detail-row"><span class="detail-icon">⚪</span><span class="detail-label" style="min-width:140px">Fluffy Powder</span><span class="detail-text">Second Date Loose Powder — T-zone set</span></div>
+      <div class="detail-row"><span class="detail-icon">🟤</span><span class="detail-label" style="min-width:140px">Flat Shader</span><span class="detail-text">JADED palette — lid colour, shimmer packing</span></div>
+      <div class="detail-row"><span class="detail-icon">🌸</span><span class="detail-label" style="min-width:140px">Fluffy Blender</span><span class="detail-text">JADED palette — crease, transition, blending</span></div>
+      <div class="detail-row"><span class="detail-icon">✏️</span><span class="detail-label" style="min-width:140px">Pencil Brush</span><span class="detail-text">JADED palette — inner corner highlight, lower lashline</span></div>
+      <div class="detail-row"><span class="detail-icon">〰️</span><span class="detail-label" style="min-width:140px">Angled Brush</span><span class="detail-text">JADED palette liner shades · Luxcrime · Azarine · Hanasui</span></div>
+      <div class="detail-row"><span class="detail-icon">🌿</span><span class="detail-label" style="min-width:140px">Spoolie</span><span class="detail-text">All brow pencils — before & after application</span></div>
+      <div class="detail-row"><span class="detail-icon">💋</span><span class="detail-label" style="min-width:140px">Lip Brush</span><span class="detail-text">Time Phoria Lip Stain · Ceraplump · Cherry Pop · NPure Oil</span></div>
+    </div>
+  </div>
+
 </section>
 
 <!-- ═══════════════════════ PRODUCT CATALOG ═══════════════════════ -->
@@ -1614,6 +2092,10 @@ ul.fancy-list li::before{
       <div class="product-name">Glad2Glow Cherry Blossom Betaine Micellar Water</div>
       <span class="product-badge purp">1st Cleanse</span>
       <div class="product-meta"><span class="tag">Micellar Water</span><span class="tag">Makeup Removal</span><span class="tag">Hydrating</span><span class="tag">Combo ✓</span></div>
+      <div class="price-display price-budget">
+      <span class="price-amount">Rp 25.000 – 38.000</span>
+      <span class="price-cat">Budget</span>
+    </div>
     </div>
     <div class="pc-right">
       <div class="product-details">
@@ -1634,6 +2116,10 @@ ul.fancy-list li::before{
       <div class="product-name">SOME BY MI Snail Truecica Miracle Repair Low pH Gel Cleanser</div>
       <span class="product-badge">Cleanser</span>
       <div class="product-meta"><span class="tag">Low pH</span><span class="tag">Snail Mucin</span><span class="tag">Repair</span><span class="tag">Combo ✓</span></div>
+      <div class="price-display price-mid">
+      <span class="price-amount">Rp 90.000 – 130.000</span>
+      <span class="price-cat">Mid-Range</span>
+    </div>
     </div>
     <div class="pc-right">
       <div class="product-details">
@@ -1653,6 +2139,10 @@ ul.fancy-list li::before{
       <div class="product-name">Somethinc Low pH Gentle Cleanser</div>
       <span class="product-badge">Cleanser</span>
       <div class="product-meta"><span class="tag">Low pH</span><span class="tag">Gentle</span><span class="tag">Barrier-Safe</span></div>
+      <div class="price-display price-mid">
+      <span class="price-amount">Rp 60.000 – 85.000</span>
+      <span class="price-cat">Mid-Range</span>
+    </div>
     </div>
     <div class="pc-right">
       <div class="product-details">
@@ -1671,6 +2161,10 @@ ul.fancy-list li::before{
       <div class="product-name">Pond's Biome Gel Cera-Hyamino Gentle Cleanser</div>
       <span class="product-badge">Cleanser</span>
       <div class="product-meta"><span class="tag">Ceramide</span><span class="tag">Hyaluronic Acid</span><span class="tag">Amino Acids</span><span class="tag">Microbiome</span></div>
+      <div class="price-display price-budget">
+      <span class="price-amount">Rp 35.000 – 50.000</span>
+      <span class="price-cat">Budget</span>
+    </div>
     </div>
     <div class="pc-right">
       <div class="product-details">
@@ -1691,6 +2185,10 @@ ul.fancy-list li::before{
       <div class="product-name">SOME BY MI Snail Truecica Miracle Repair Toner</div>
       <span class="product-badge purp">Toner</span>
       <div class="product-meta"><span class="tag">Snail Mucin</span><span class="tag">Centella</span><span class="tag">Pore-Minimizing</span><span class="tag">Repair</span></div>
+      <div class="price-display price-mid">
+      <span class="price-amount">Rp 105.000 – 145.000</span>
+      <span class="price-cat">Mid-Range</span>
+    </div>
     </div>
     <div class="pc-right">
       <div class="product-details">
@@ -1710,6 +2208,10 @@ ul.fancy-list li::before{
       <div class="product-name">SKIN1004 Madagascar Centella Ampoule</div>
       <span class="product-badge gold">Ampoule</span>
       <div class="product-meta"><span class="tag">Centella Asiatica</span><span class="tag">Calming</span><span class="tag">Barrier Repair</span><span class="tag">Sensitive ✓</span></div>
+      <div class="price-display price-mid">
+      <span class="price-amount">Rp 110.000 – 155.000</span>
+      <span class="price-cat">Mid-Range</span>
+    </div>
     </div>
     <div class="pc-right">
       <div class="product-details">
@@ -1731,6 +2233,10 @@ ul.fancy-list li::before{
       <div class="product-name">Pond's Bright Miracle Ultimate Clarity Serum</div>
       <span class="product-badge">AM/PM Serum</span>
       <div class="product-meta"><span class="tag">Brightening</span><span class="tag">Dark Spots</span></div>
+      <div class="price-display price-mid">
+      <span class="price-amount">Rp 45.000 – 65.000</span>
+      <span class="price-cat">Mid-Range</span>
+    </div>
     </div>
     <div class="pc-right">
       <div class="product-details">
@@ -1749,6 +2255,10 @@ ul.fancy-list li::before{
       <div class="product-name">Pond's Bright Miracle Ultimate Clarity Night Serum</div>
       <span class="product-badge purp">PM Serum</span>
       <div class="product-meta"><span class="tag">Overnight Repair</span><span class="tag">Brightening</span></div>
+      <div class="price-display price-mid">
+      <span class="price-amount">Rp 45.000 – 65.000</span>
+      <span class="price-cat">Mid-Range</span>
+    </div>
     </div>
     <div class="pc-right">
       <div class="product-details">
@@ -1769,6 +2279,10 @@ ul.fancy-list li::before{
       <div class="product-name">Glad2Glow Ceramide Moisturizer</div>
       <span class="product-badge purp">Moisturizer</span>
       <div class="product-meta"><span class="tag">Ceramide</span><span class="tag">Barrier Repair</span><span class="tag">Best for PM</span></div>
+      <div class="price-display price-budget">
+      <span class="price-amount">Rp 28.000 – 42.000</span>
+      <span class="price-cat">Budget</span>
+    </div>
     </div>
     <div class="pc-right">
       <div class="product-details">
@@ -1787,6 +2301,10 @@ ul.fancy-list li::before{
       <div class="product-name">The Originote Hyalucera Moisturizer</div>
       <span class="product-badge">Moisturizer</span>
       <div class="product-meta"><span class="tag">Hyaluronic Acid</span><span class="tag">Ceramide</span><span class="tag">AM/PM</span></div>
+      <div class="price-display price-mid">
+      <span class="price-amount">Rp 45.000 – 65.000</span>
+      <span class="price-cat">Mid-Range</span>
+    </div>
     </div>
     <div class="pc-right">
       <div class="product-details">
@@ -1805,6 +2323,10 @@ ul.fancy-list li::before{
       <div class="product-name">Somethinc Ceramic Skin Moisturizer Gel</div>
       <span class="product-badge">Gel Moisturizer</span>
       <div class="product-meta"><span class="tag">Lightweight Gel</span><span class="tag">Ceramide</span><span class="tag">Best for AM</span><span class="tag">Oily/Combo ✓</span></div>
+      <div class="price-display price-mid">
+      <span class="price-amount">Rp 68.000 – 95.000</span>
+      <span class="price-cat">Mid-Range</span>
+    </div>
     </div>
     <div class="pc-right">
       <div class="product-details">
@@ -1823,6 +2345,10 @@ ul.fancy-list li::before{
       <div class="product-name">Skin1004 Madagascar Centella Tone Brightening Capsule Cream</div>
       <span class="product-badge gold">Moisturizer</span>
       <div class="product-meta"><span class="tag">Centella</span><span class="tag">Brightening</span><span class="tag">Lightweight</span></div>
+      <div class="price-display price-mid">
+      <span class="price-amount">Rp 105.000 – 150.000</span>
+      <span class="price-cat">Mid-Range</span>
+    </div>
     </div>
     <div class="pc-right">
       <div class="product-details">
@@ -1841,6 +2367,10 @@ ul.fancy-list li::before{
       <div class="product-name">Glad2Glow Pomegranate Niacinamide Brightening Moisturizer</div>
       <span class="product-badge">Moisturizer</span>
       <div class="product-meta"><span class="tag">Niacinamide</span><span class="tag">Pomegranate</span><span class="tag">Brightening</span><span class="tag">Combo ✓</span></div>
+      <div class="price-display price-budget">
+      <span class="price-amount">Rp 28.000 – 42.000</span>
+      <span class="price-cat">Budget</span>
+    </div>
     </div>
     <div class="pc-right">
       <div class="product-details">
@@ -1864,6 +2394,10 @@ ul.fancy-list li::before{
       <div class="product-name">YOU Sunbrella Sunscreen SPF 30 PA+++</div>
       <span class="product-badge gold">Sunscreen</span>
       <div class="product-meta"><span class="tag">SPF 30</span><span class="tag">PA+++</span><span class="tag">Daily Use</span></div>
+      <div class="price-display price-mid">
+      <span class="price-amount">Rp 55.000 – 80.000</span>
+      <span class="price-cat">Mid-Range</span>
+    </div>
     </div>
     <div class="pc-right">
       <div class="product-details">
@@ -1882,6 +2416,10 @@ ul.fancy-list li::before{
       <div class="product-name">Bening's Sunscreen Spray by Dr. Oky Pratama</div>
       <span class="product-badge">Spray SPF</span>
       <div class="product-meta"><span class="tag">Spray Formula</span><span class="tag">Reapplication</span><span class="tag">Over Makeup</span></div>
+      <div class="price-display price-mid">
+      <span class="price-amount">Rp 65.000 – 95.000</span>
+      <span class="price-cat">Mid-Range</span>
+    </div>
     </div>
     <div class="pc-right">
       <div class="product-details">
@@ -1900,6 +2438,10 @@ ul.fancy-list li::before{
       <div class="product-name">Pond's UV Miracle Protect &amp; Repair Bright SPF 35 PA+++</div>
       <span class="product-badge gold">Sunscreen</span>
       <div class="product-meta"><span class="tag">SPF 35</span><span class="tag">PA+++</span><span class="tag">Brightening</span><span class="tag">2-in-1</span></div>
+      <div class="price-display price-budget">
+      <span class="price-amount">Rp 32.000 – 52.000</span>
+      <span class="price-cat">Budget</span>
+    </div>
     </div>
     <div class="pc-right">
       <div class="product-details">
@@ -1918,6 +2460,10 @@ ul.fancy-list li::before{
       <div class="product-name">Pond's Bright Miracle Ultimate Clarity Cream</div>
       <span class="product-badge">Night Cream</span>
       <div class="product-meta"><span class="tag">Brightening</span><span class="tag">PM Cream</span></div>
+      <div class="price-display price-budget">
+      <span class="price-amount">Rp 32.000 – 52.000</span>
+      <span class="price-cat">Budget</span>
+    </div>
     </div>
     <div class="pc-right">
       <div class="product-details">
@@ -1938,6 +2484,10 @@ ul.fancy-list li::before{
       <div class="product-name">ONLYOU Concealer Brightening &amp; Isolating BB Cream</div>
       <span class="product-badge">Concealer + BB</span>
       <div class="product-meta"><span class="tag">2-in-1</span><span class="tag">Brightening</span><span class="tag">Coverage</span></div>
+      <div class="price-display price-mid">
+      <span class="price-amount">Rp 55.000 – 88.000</span>
+      <span class="price-cat">Mid-Range</span>
+    </div>
     </div>
     <div class="pc-right">
       <div class="product-details">
@@ -1956,6 +2506,10 @@ ul.fancy-list li::before{
       <div class="product-name">Second Date Loose Powder — Translucent</div>
       <span class="product-badge">Setting Powder</span>
       <div class="product-meta"><span class="tag">Translucent</span><span class="tag">Mattifying</span><span class="tag">★ N00 Translucent</span></div>
+      <div class="price-display price-mid">
+      <span class="price-amount">Rp 85.000 – 125.000</span>
+      <span class="price-cat">Mid-Range</span>
+    </div>
     </div>
     <div class="pc-right">
       <div class="product-details">
@@ -1985,6 +2539,10 @@ ul.fancy-list li::before{
       <div class="product-name">Nivea Rich Care &amp; Color</div>
       <span class="product-badge purp">Tinted Lip Balm</span>
       <div class="product-meta"><span class="tag">Moisturizing</span><span class="tag">Color</span><span class="tag">★ Smoky Rose</span></div>
+      <div class="price-display price-budget">
+      <span class="price-amount">Rp 22.000 – 35.000</span>
+      <span class="price-cat">Budget</span>
+    </div>
     </div>
     <div class="pc-right">
       <div class="product-details">
@@ -2011,6 +2569,10 @@ ul.fancy-list li::before{
       <div class="product-name">NPure Power Series Glow Up Oil</div>
       <span class="product-badge">Lip Oil</span>
       <div class="product-meta"><span class="tag">Glossy</span><span class="tag">Nourishing</span><span class="tag">★ Marigold Peach</span></div>
+      <div class="price-display price-mid">
+      <span class="price-amount">Rp 45.000 – 68.000</span>
+      <span class="price-cat">Mid-Range</span>
+    </div>
     </div>
     <div class="pc-right">
       <div class="product-details">
@@ -2034,6 +2596,10 @@ ul.fancy-list li::before{
       <div class="product-name">SOMETHINC Ceraplump Tinted Lip Balm SPF 25 PA++++</div>
       <span class="product-badge gold">Lip SPF</span>
       <div class="product-meta"><span class="tag">SPF 25 PA++++</span><span class="tag">Plumping</span><span class="tag">★ 06 Valentine</span></div>
+      <div class="price-display price-mid">
+      <span class="price-amount">Rp 68.000 – 98.000</span>
+      <span class="price-cat">Mid-Range</span>
+    </div>
     </div>
     <div class="pc-right">
       <div class="product-details">
@@ -2073,6 +2639,10 @@ ul.fancy-list li::before{
       <div class="product-name">PIXY Aqua-Beauty Protecting Mist Matte-Finish</div>
       <span class="product-badge">Setting Mist</span>
       <div class="product-meta"><span class="tag">Matte Finish</span><span class="tag">Long-Wear</span></div>
+      <div class="price-display price-budget">
+      <span class="price-amount">Rp 32.000 – 52.000</span>
+      <span class="price-cat">Budget</span>
+    </div>
     </div>
     <div class="pc-right">
       <div class="product-details">
@@ -2091,6 +2661,10 @@ ul.fancy-list li::before{
       <div class="product-name">L'ORÉAL Paris Infallible 3-Second Setting Mist</div>
       <span class="product-badge gold">Setting Mist</span>
       <div class="product-meta"><span class="tag">Long-Wear</span><span class="tag">Natural Finish</span></div>
+      <div class="price-display price-mid">
+      <span class="price-amount">Rp 108.000 – 148.000</span>
+      <span class="price-cat">Mid-Range</span>
+    </div>
     </div>
     <div class="pc-right">
       <div class="product-details">
@@ -2109,6 +2683,10 @@ ul.fancy-list li::before{
       <div class="product-name">JADED Nine-Color Butter Cheese Eyeshadow Palette</div>
       <span class="product-badge purp">Eyeshadow</span>
       <div class="product-meta"><span class="tag">9 Pans</span><span class="tag">Warm Neutrals</span><span class="tag">Buildable</span></div>
+      <div class="price-display price-mid">
+      <span class="price-amount">Rp 85.000 – 135.000</span>
+      <span class="price-cat">Mid-Range</span>
+    </div>
     </div>
     <div class="pc-right">
       <div class="product-details">
@@ -2119,6 +2697,34 @@ ul.fancy-list li::before{
       <div class="shop-links">
         <a href="https://www.tokopedia.com/search?st=product&q=jaded+nine+color+butter+cheese+eyeshadow+palette" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
         <a href="https://shopee.co.id/search?keyword=jaded+butter+cheese+eyeshadow+palette" target="_blank" class="shop-btn shopee">🛒 Shopee</a>
+      </div>
+    </div>
+  </div>
+
+
+  <h3 class="gold-label" style="margin-top:1.5rem">🧰 TOOLS &amp; EXTRAS</h3>
+
+  <div class="product-card">
+    <div class="pc-left">
+      <div class="product-name">Johnson &amp; Johnson Clean &amp; Clear Oil Control Film <span style="color:var(--txt2);font-size:.85em">(Blue)</span></div>
+      <span class="product-badge purp">Blotting Film</span>
+      <div class="product-meta"><span class="tag">Oil Control</span><span class="tag">Mid-Day</span><span class="tag">Combo Skin ✓</span></div>
+      <div class="price-display price-budget">
+      <span class="price-amount">Rp 18.000 – 28.000</span>
+      <span class="price-cat">Budget</span>
+    </div>
+    </div>
+    <div class="pc-right">
+      <div class="product-details">
+        <div class="detail-row"><span class="detail-icon">✨</span><span class="detail-label">Benefits</span><span class="detail-text">Instantly absorbs excess sebum from the T-zone without smearing makeup. The distinctive blue film turns translucent as it soaks up oil, giving you a clear visual cue that it's working. Leaves skin matte, fresh, and shine-free within seconds — far more effective than tissue or regular paper.</span></div>
+        <div class="detail-row"><span class="detail-icon">🧪</span><span class="detail-label">How It Works</span><span class="detail-text">The film is coated with a special oil-absorbing layer that binds to sebum on contact. Unlike tissue which only superficially blots, this lifts oil cleanly without dragging or disturbing foundation or powder beneath.</span></div>
+        <div class="detail-row"><span class="detail-icon">📋</span><span class="detail-label">How to Use</span><span class="detail-text">Peel a single film sheet, press gently onto oily areas (forehead, nose, chin). Hold for 2–3 seconds and lift straight up — do not drag or rub. Repeat on any remaining shiny patches. Use before SPF reapplication or powder touch-up for best results.</span></div>
+        <div class="detail-row"><span class="detail-icon">🕐</span><span class="detail-label">When</span><span class="detail-text">Mid-day oil control, always as Step 1 before any reapplication. Also great after gym, commute, or any activity that triggers shine.</span></div>
+        <div class="detail-row"><span class="detail-icon">💡</span><span class="detail-label">Pro Tip</span><span class="detail-text">Keep a few sheets in your wallet or phone case so you always have one on hand. Use one sheet per blotting session max — don't re-use the same sheet or you'll transfer oil back onto skin.</span></div>
+      </div>
+      <div class="shop-links">
+        <a href="https://www.tokopedia.com/search?st=product&q=clean+clear+oil+control+film+blue" target="_blank" class="shop-btn tokped">🛒 Tokopedia</a>
+        <a href="https://shopee.co.id/search?keyword=clean+clear+oil+control+film+blue" target="_blank" class="shop-btn shopee">🛒 Shopee</a>
       </div>
     </div>
   </div>
